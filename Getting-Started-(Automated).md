@@ -2,7 +2,7 @@ Here is a quick guide to help you get started on ElMaven:
 
 ### 1. Installation  
 
-ElMaven is currently available for Windows and Linux. Follow the instruction manual linked below to download and set up ElMaven on your machine.  
+ElMaven is currently available for Windows and Linux platforms. Follow the instruction manual linked below to download and set up ElMaven on your machine.  
 Install on [Windows](https://elucidatainc.github.io/ElMaven/main/2016/02/12/windows-installation.html)
 Install on [Ubuntu](https://elucidatainc.github.io/ElMaven/main/2016/02/12/ubuntu-installation.html)  
 
