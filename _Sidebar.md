@@ -6,4 +6,4 @@
 * [Targeted](https://github.com/ElucidataInc/ElMaven/wiki/Getting-Started-(Targeted))  
 
 **Tutorials**  
-* [Automated LCMS data processing]()
+* [Automated LCMS data processing](https://github.com/ElucidataInc/ElMaven/wiki/Automated-LCMS-Data-Processing)
