@@ -2,8 +2,8 @@
 * [Git Repository](https://github.com/ElucidataInc/ElMaven)  
 
 **Getting Started**  
-* [Automated]()  
-* [Targeted]()  
+* [Automated](https://github.com/ElucidataInc/ElMaven/wiki/Getting-Started-(Automated))  
+* [Targeted](https://github.com/ElucidataInc/ElMaven/wiki/Getting-Started-(Targeted))  
 
 **Tutorials**  
 * [Automated LCMS data processing]()
