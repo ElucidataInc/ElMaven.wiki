@@ -16,7 +16,7 @@ Double-click the ElMaven icon on your Desktop or select it from the Start menu. 
 ![](http://i66.tinypic.com/dc3q5c.png "The log window")  
 *Log window*  
 
-You will work with the application window which has five main components- a menu bar, a toolbar on the top, toolbar on the right (also called the widget bar), loading window on the left and workspace in the middle. Tables and plots will be displayed at the bottom when created.  
+You will work with the application window which has five main components- a menu bar, a toolbar on the top, toolbar on the right (also called the widget bar), loading window on the left and workspace in the middle. Tables and plots will be displayed at the bottom when generated.  
 
 ### 3. Load sample files  
 
