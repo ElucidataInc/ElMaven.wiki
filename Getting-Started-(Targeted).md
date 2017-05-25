@@ -32,7 +32,7 @@ When the samples have been loaded, you should see a sample panel on the left sid
 
 ### 4. Load reference file  
 
-Reference file contains a list of metabolites with known mass/charge ratio and retention time. You can download a test file [here]()  
+Reference file contains a list of metabolites with known mass/charge ratio and retention time. You can download a test file [here](http://s000.tinyupload.com/?file_id=71102501015852986613)  
 
 ![](http://i65.tinypic.com/14lloht.png "Load reference")  
 
@@ -70,4 +70,4 @@ There are multiple options for exporting the data. The first highlighted button 
 
 The last button is the _Export EICs to Json(.json)_ button to export the EICs in Json format.
 
-Now that you are familiar with the basic features of the software, we will advise you to go through the more detailed tutorials on processing [labeled]() and [unlabeled]() LCMS data. 
+Now that you are familiar with the basic features of the software, we suggest you go through the more detailed tutorials on processing [labeled]() and [unlabeled]() LCMS data. 
