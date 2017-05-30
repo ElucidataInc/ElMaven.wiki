@@ -1,7 +1,7 @@
 * [Wiki Home](https://github.com/ElucidataInc/ElMaven/wiki)  
 * [Git Repository](https://github.com/ElucidataInc/ElMaven)  
 
-**Quick-start guide**  
+**Quick-start guides**  
 * [Untargeted Peak Picking](https://github.com/ElucidataInc/ElMaven/wiki/Untargeted-Peak-Picking)  
 * [Targeted Peak Picking](https://github.com/ElucidataInc/ElMaven/wiki/Targeted-Peak-Picking)  
 
