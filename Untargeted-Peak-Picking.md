@@ -3,7 +3,7 @@ Here is a quick guide to help you get started on ElMaven:
 ### 1. Installation  
 
 ElMaven is currently available for Windows and Linux platforms. Follow the instruction manual linked below to download and set up ElMaven on your machine.  
-Install on [Windows](https://elucidatainc.github.io/ElMaven/main/2016/02/12/windows-installation.html)
+Install on [Windows](https://elucidatainc.github.io/ElMaven/main/2016/02/12/windows-installation.html)  
 Install on [Ubuntu](https://elucidatainc.github.io/ElMaven/main/2016/02/12/ubuntu-installation.html)  
 
 ### 2. Launch Application  
@@ -24,15 +24,15 @@ We will use a test dataset through the course of this guide. [Download](http://g
 
 ![](http://i63.tinypic.com/v8k3nq.png "Load sample")  
 
-Click on _Load Samples|Projects|Peaks_ option in the File menu. Navigate to the folder containing test data, select all .mzXML files and click _Open_. A loading bar displays the progress in the right hand corner.  
+Click on _Load Samples|Projects|Peaks_ option in the File menu. Navigate to the folder containing test data, select all .mzXML files and click _Open_. A loading bar displays the progress at the bottom.  
 
 ![](http://i65.tinypic.com/9rofbp.png "Sample Panel")  
 
-When the samples have been loaded, you should see a sample panel on the left side. If it is not displayed automatically, click on the _Show Samples Widget_ button on the toolbar. ElMaven automatically assigns a color to every sample. You can select/deselect any sample(s) by clicking the checkbox on the left of the sample file name.  
+When the samples have loaded, you should see a sample panel on the left side. If it is not displayed automatically, click on the _Show Samples Widget_ button on the toolbar. ElMaven automatically assigns a color to every sample. You can select/deselect any sample by clicking the checkbox on the left of the sample name.  
 
 ### 4. Feature Detection  
 
-Peak-feature detection can be performed by clicking on the _Peaks_ button in the top tool bar which will open the settings dialog.  
+Peak-feature detection can be performed by clicking on the _Peaks_ button in the top tool bar which will open a settings dialog.  
 
 ![](http://i66.tinypic.com/5vcdvm.png "Peak detection settings")  
 
