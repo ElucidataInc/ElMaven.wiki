@@ -1,81 +1,224 @@
-This is a detailed guide for targeted peak picking from unlabeled LCMS data with ElMaven. Using this protocol, you can identify and quantify metabolites with known m/z and retention time values. We advise you to go through our Getting Started guide to learn the basics (loading the sample, exporting data, etc). Following is the general workflow involved in ElMaven:  
+Following is the general workflow involved in ElMaven:  
 
 ![](http://i64.tinypic.com/xkzsrt.png)  
-*ElMaven Workflow. Peak detection, alignment, grouping and scoring are done multiple times for best results. Data from two different sample sets can be compared using visualization tools and easily exported to other formats.*  
+*ElMaven Workflow. Peak detection, alignment, grouping and scoring are done multiple times for best results. Data from different cohorts can be compared using visualisation tools and easily exported to other formats.*  
 
-### 1. Load Sample  
+### 1. Load Sample Files 
 
-Load all the .mzXML files into ElMaven. If your data has blank samples, select them and _Set as a blank sample_ as depicted below. Click on the _Show Samples Widget_ on the right toolbar in case the sample list is not visible.  
+Load ![](https://user-images.githubusercontent.com/28925846/29509582-5c19b986-8676-11e7-9919-0d17ed00a01f.png "Load samples") sample files into ElMaven and click on _Show Samples Widget_ ![](https://user-images.githubusercontent.com/28925846/29509592-61a2d91e-8676-11e7-9873-5423566f0dce.png "Show samples") on the widget bar to show/hide the project space. Blanks will not show up in the sample list if the file names start with 'blan' or 'blank'. You can also select sample files and set them as blanks as depicted below. 
 
-![](http://i63.tinypic.com/2moulnd.png "Setting blanks")  
+![](https://user-images.githubusercontent.com/28925846/29509611-6f1d22d4-8676-11e7-9849-f3473da6a829.png "Setting blanks")  
 
-The dataset provided does not have blanks and this is for demonstration purposes only.  
+There are three columns in the project space:
+- _Sample_: This column has the sample name and the random colour assigned to the sample. You can double-click the sample name to change the colour.
+- _Set_: The set column holds the cohort name for every sample. You can upload a meta file ![](https://user-images.githubusercontent.com/28925846/29509800-0e02c80e-8677-11e7-8546-8991c1bc210e.png "load meta") with sample and set names in a comma separated file (.csv) or double-click to edit.
+- _Scaling_: This column holds the normalisation constant for every sample. For example, all intensities in a sample will be halved if the constant is two. This is done to normalise data if sample volumes are different.
 
-### 2. Load Compound Database  
+### 2. Load Reference File  
 
-Load the compound database file (.csv) into ElMaven. Click on the _Show Compounds Widget_ on the right toolbar to view the compounds panel.  
+Reference file contains a list of metabolites and their properties that are used for peak detection. This is a comma separated (.csv) or tab separated (.tab) file with compound name, id, formula, mass, expected retention time and category. It is preferable but not necessary to have retention time information in the reference file but either mass or formula is required. In case both mass and formula are provided, formula will be used to calculate the m/z. Click on the _Show Compounds Widget_ on the widget toolbar to view the compounds panel. You can upload a new reference file or use any of the default files loaded on start-up.
 
-![](http://i63.tinypic.com/978wp3.png "Compounds panel")  
+![](https://user-images.githubusercontent.com/28925846/29509605-6932f6be-8676-11e7-9925-e1b8413c34be.png "Compounds panel")  
 
-### 3. Alignment  
+### 3. Global Settings
 
-Multiple runs in LCMS can lead to a drift in retention time across samples. Alignment of the samples corrects for that drift. To perform alignment, click on the _Align_ button on the top tool bar as shown.  
+Global Settings can be changed from the Options dialog ![](https://user-images.githubusercontent.com/28925846/29653061-eb224e3a-88c5-11e7-82d1-e57feab4d133.png). Let us look at each of the tabs separately:
 
-![](http://i63.tinypic.com/208w6j7.png "Alignment settings")  
+#### Instrumentation
+![](https://user-images.githubusercontent.com/28925846/29653075-f7c645e2-88c5-11e7-905d-39fa49c65e27.png)
 
-You will see a dialog box for alignment settings. The first panel is for group selection criteria. 'Group' here refers to the set of LCMS peaks caused by a particular metabolic ion in all the samples. Groups with high quality peaks are used for alignment purposes.  
+- _Polarity/Ionization mode_- Polarity information is required for m/z calculation. You can set the polarity of the metabolites in your experiment from the drop-down list or set it to Auto-detect.
 
-The first entry in the panel, _Group must contain at least [X] good peaks_, defines the least number of samples that should have a particular peak to consider that peak group for alignment. Therefore its value should not exceed the number of samples in your experiment. The second input limits the total number of groups in an alignment. Setting too high a number increases the computation time while too low a number might lead to missing important peak groups. The default value of 1000 is considered appropriate for most experiments. Third entry is _Peak Grouping Window_ which controls the number of scans required to get the most accurate peaks. Enter a high number if the reproducibility is low to ensure best results.  
+- _Ionization type_- Ionization methods can affect m/z calculation. Drop-down provides a list of the most popular ionization types.
 
-The next panel is for _Peak Selection_ settings. The _Minimum Peak Intensity_ values depends on the instrumentation. _Minimum peak S/N ratio_ is the minimum signal to noise ratio of your experiment and _Minimum Peak Width_ is the least number of scans to be considered to evaluate the width of any peak. In this tutorial we are performing targeted feature detection, so choose the _Compound Database Search_ algorithm and then choose an appropriate database from the next drop-down menu.
+- _Q1 accuracy_- This is the mass resolution in amu of the first quadrapole
 
-In the _Alignment Algorithm_ panel, fill in the number of times ElMaven should fit a model to the data in order to align it. The polynomial degree is the degree of the non-linear model. Recommended settings are entered by default. Click the _Align_ button at the bottom.  
+- _Q3 accuracy_- This is the mass resolution in amu of the third quadrapole
 
-#### Alignment Analysis  
-![](https://cloud.githubusercontent.com/assets/28699913/26784246/3f4e70aa-4a1a-11e7-813d-b5147fd0d8eb.PNG "Alignment analysis")  
+- _Filterline_- The drop-down lists different mass ranges and allows you to process the data in these ranges separately with different parameters. Primarily used for polarity-switching experiments.
 
-An alignment graph is created after the process is complete that plots the deviation in retention time across samples against the retention time. You can also see the extracted ion chromatogram for all samples at a particular retention time. To make sure the alignment has been done properly, enter an m/z value in the top-right text box and look for peaks in the EIC. If no peak is visible, zoom out by clicking on the magnifying glass icon above the EIC panel. The ppm(parts per million) window beside the m/z text box reflects the mass accuracy of the instrument. Increase the value in the ppm window if there are still no peaks visible. Contrary to this, if there is too much noise in the data, decrease the value in the ppm window and check again.  
+#### File Import
+![](https://user-images.githubusercontent.com/28925846/29655104-65f48a22-88cd-11e7-9096-f2be4aa7c0ed.png)
 
-The circles on top of the EIC indicate the quality of the peak. Greater the size, higher the peak quality.  
+- _Centroid Scans_- Centroid acquisition is an acquisition method where only centroid m/z and intensity are stored. Centroid m/z is calculated based on the average m/z value weighted by the intensity and m/z values are assigned based on a calibration file. Leave the box unchecked if you have centroid data. Check it if you want centroiding to be done.
 
-You can also see a bar graph above the EIC. By default, it shows the Area Top or average intensity of the top three points of a peak. You can also depict the Peak Area, retention time, quality etc of the peak by setting the appropriate option in the drop-down menu in the top-right corner.  
+- _Scan Filter Polarity_- You can choose to import scans based on their polarity. Especially helpful in polarity-switching experiments.
 
-Repeat the process for a few m/z values and look how well the peaks have been aligned. Failing which, you are suggested to change the alignment settings, in particular the grouping window size and peak intensity, and perform the alignment again. After successful alignment of the samples you may save your workspace as a .mzroll file from the File menu for future use.  
+- _Scan Filter MS Level_- You can choose to import only MS1 or MS2 scans. This feature can be used with MS/MS data.
 
-### 4. Peak Detection  
+- _Scan Filter Minimum Intensity_- Set a minimum threshold for reading in intensity values. 
 
-Peak detection is performed after alignment to find more peaks/features. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Click on the _Peaks_ icon on the top toolbar and it will open a Peak Detection settings window.  
+- _Scan Filter Intensity Minimum Quantile Cutoff_- Scans with x% of their intensity values below the threshold will be filtered out during import.
 
-#### EIC Processing and Filtering  
+- _Enable Multiprocessing_- In order to reduce sample load time, El Maven uses multiprocessing. This behavior can be changed by the user.
 
-![](http://i65.tinypic.com/k3yme.png "EIC Processing and Filtering")  
+#### Peak Detection
+![]()
 
-By default, the _EIC Processing and Filtering_ tab is open. Fill in the user settings in the _EIC Processing_ panel. There are three algorithms provided for EIC smoothing: 1)Savitzky-Golay- low-pass filter performs a least square fit for a small set of data to a polynomial and center of the fitted curve as a smoothed data point. It preserves the original shape and features of the signal better than most other filters ([Learn more](https://www.researchgate.net/publication/270819321_Smoothing_and_Differentiation_of_Data_by_Simplified_Least_Squares_Procedures)), 2)Gaussian- reduces noise and detail by averaging over neighborhood with the central pixel having higher weight. 
-([Learn more](https://people.csail.mit.edu/asolar/papers/pldi276-chaudhuri.pdf)), 3)Moving Average- takes the simple average of all points over time therefore only used when there are no trends in the data. Least preferred method for smoothing ([Learn more](https://www.wavemetrics.com/products/igorpro/dataanalysis/signalprocessing/smoothing.htm))  
+**Peak Detection and Grouping Settings**
+- _EIC Smoothing Algorithm_- Smoothing of data points helps in increasing the signal/noise ratio. There are three algorithms provided for EIC smoothing: 
+a) Savitzky-Golay- It preserves the original shape and features of the signal better than most other filters ([Learn more](https://www.researchgate.net/publication/270819321_Smoothing_and_Differentiation_of_Data_by_Simplified_Least_Squares_Procedures))
+b) Gaussian- It reduces noise by averaging over the neighborhood with the central pixel having higher weight but successfully preserves sharp edges.
+([Learn more](https://people.csail.mit.edu/asolar/papers/pldi276-chaudhuri.pdf))
+c) Moving Average- It takes the simple average of all points over time. Signal behavior is not natural. Least preferred method for smoothing ([Learn more](https://www.wavemetrics.com/products/igorpro/dataanalysis/signalprocessing/smoothing.htm))  
 
-Specify the _EIC Smoothing Window_ size where larger values lead to greater smoothing. _Peak Grouping_ is used to define the rt window that should be used when grouping the peaks. The value would depend on the reproducibility of your experiment. Use a larger window size if there is more variability between samples.  
+- _EIC Smoothing Window_- Number of scans used for fitting in the smoothing algorithm can be adjusted here.
 
-Fill in the settings for _Baseline Calculation_. ElMaven calculates a baseline for each EIC for signal/noise ratio and peak area calculations. For this it removes the top x% of data points in the original EIC and then smooths it based on the value of _Baseline Smoothing_. The value of x is input by the user in the _Drop top x% intensities from chromatogram_ text box.  
+- _Max Retention Time Difference Between Peaks_- Set a limit to RT difference between peaks in a group. Increase the value if alignment fails to center peaks satisfactorily.
 
-Fill in the settings for _Peak Scoring_. As mentioned earlier, a machine learning algorithm in ElMaven assigns a quality score to every peak based on the probability that it represents a genuine analyte. The parameters can be redefined to allow the user to modify the scoring without retraining the algorithm. If there is a training model file available for the data, you can load it as a _Peak Classifier Model File_. Enter the _Min Peak Intensity_ below which the peaks cannot be quantified reliably. For _Peak Width_, enter the desired scanning rate to distinguish peak from baseline and noise. Higher value leads to broader peaks. _Min Signal/Blank Ratio_ helps reduce noise by eliminating peaks that are also present in the blank. Similarly, _Min Signal/Baseline Ratio_ is to eliminate noise in the signal itself. For _Min Good Peak/Group_, enter a value less than or equal to the number of samples being analyzed. It defines the minimum number of samples in a group that have a peak at a particular m/z and rt combination.  
+**Baseline Calculation**
+- _Drop top x% intensities from chromatogram_- Set the baseline for every peak. Baseline is obtained once x% of the highest intensities in a peak are removed from consideration. Baseline should be set high when there is more noise in the data.
 
-#### Feature Detection Selection  
+- _Baseline Smoothing_- Number of scans used for fitting in the smoothing algorithm can be adjusted here.
 
-![](https://cloud.githubusercontent.com/assets/28699913/26775008/9502403c-49f0-11e7-9c1b-b5a64d6faa7b.PNG)  
+**Peak Filtering**
 
-Open the _Feature Detection Selection_ tab and check the box next to _Compound Database Search_. Choose the appropriate file from the _Select Database_ drop-down list to be used for identification of compounds. Use the _EIC Extraction Window +/- PPM_ and _Match Retention Times_ options to set the allowed deviation from m/z and rt values provided in the compounds file. The EIC Extraction value should be set according to the instrument's resolving power.The Rt value should be set to adjust for day to day variability in the chromatography. You can provide a higher limit to the number of groups identified for a particular compound using the _Limit Number of Reported Groups per Compound_ option. Make sure to keep the number less than the number of samples files.  
+- _Min. Signal Baseline Difference_- Set the minimum difference between intensity and baseline to detect any signal as a valid peak.
 
-The _Match Fragmentation_ panel is currently under work for LC/MS/MS data processing.  
+#### Isotope Detection
+![]()
 
-Check the _Report Isotopic Peaks_ box if you have labeled data. We will cover Isotope detection in a future tutorial. Click on _Find Peaks_ to perform Peak Detection.  
+**Sample Are Labeled?**
+- _Bookmarks, peak detection, file export_- Select the labeled atoms that should be used in bookmarking, peak detection and export. D2: Deuterium, C13: Labeled carbon, N15: Labeled nitrogen, S34: Labeled sulphur.
 
-#### Manual verification  
+- _Isotopic barplot_- Select the labeled atoms that should be displayed in the isotopic barplot. D2: Deuterium, C13: Labeled carbon, N15: Labeled nitrogen, S34: Labeled sulphur.
 
-![](http://i66.tinypic.com/10yi7bl.png)  
-*Peak table generated has compound names with their observed and expected m/z and retention time values. Values in the rt delta column depend on _Match Retention Time_ value (2 min in this example) provided in the settings. The dashed red line depicts the expected retention time for that compound*  
+- _Isotopic widget_- Select the labeled atoms that should be displayed in the isotopic widget. D2: Deuterium, C13: Labeled carbon, N15: Labeled nitrogen, S34: Labeled sulphur.
 
-Multiple peak groups are frequently reported for one compound. These groups vary in their m/z and rt values from the compound database. The peaks need to be manually scored as 'good' or 'bad' after inspection of their EIC.  
+- _Number of M+n isotopes_- Set the maximum number of labeled atoms per ion in the experiment. 
 
-Sort the table by compound name and view the EIC for every compound. ElMaven will automatically zoom into close to the expected retention time (marked by a dashed red line). You can zoom out by clicking on the magnifying glass icon above the EIC window. For every low-quality peak group, select the group and click on the orange X above the peak table to mark the group as 'bad' to avoid using it for subsequent analysis. Conversely, click on the blue check mark above the peak table to mark high-quality peak groups as 'good'. The control will automatically fall onto the next row and the corresponding EIC will be displayed to make the scoring process faster.  
+- _Abundance Threshold_- Set the minimum threshold for isotopic abundance. Isotopic abundance is the ratio of intensity of isotopic peak over the parent peak.
+
+**Filter Isotopic Peaks based on these criteria**
+- _Minimum Isotope-Parent Correlation_- Set the minimum threshold for isotope-parent peak correlation. This correlation is a measure of how often they appear together.
+
+- _Isotope is within [X] scans of parent_- Set the maximum scan difference between isotopic and parent peaks. This is a measure of how closely they appear together on the RT scale. 
+
+- _Maximum % Error to Natural Abundance_- Set the maximum natural abundance error expected. Natural abundance of an isotope is the expected ratio of amount of isotope over the amount of parent molecule in nature. Error is the difference between observed and natural abundance as a fraction of natural abundance.
+
+- _Correct for Natural C13 Isotope Abundance_- Check the box to correct for natural C13 abundance.
+
+#### EIC (XIC) [BETA]
+
+- _EIC Type_- Select a method to merge EICs over m/z. There are two options:
+a) MAX- Merged EIC is created by taking the maximum intensity across the m/z window at a particular scan.
+b) SUM- Merged EIC is created by taking the sum of intensities across the m/z window at a particular scan.
+
+#### Peak Grouping
+![]()
+
+- _Peak Grouping Score_ - Peaks are assigned a grouping score to determine whether they should be grouped together. There are two formulae for grouping score calculation:
+a) score = 1.0/((distX*A)+0.01)/((distY*B)+0.01)*(C*overlap)
+b) score = 1.0/((distX*A)+0.01)/((distY*B)+0.01)
+
+The score depends on the following 3 parameters and their weights:
+
+a) RT difference or DistX- Difference in RT between the peaks under comparison. Closer peaks are assigned a higher score.
+b) Intensity difference or DistY- Difference in intensity between peaks under comparison. Smaller difference accounts for a higher score.
+c) Overlap- Fraction of RT overlap between the peaks under comparison. Greater overlap accounts for a higher score. 
+
+- _Consider Overlap_- Uncheck this box to calculate grouping score without overlap. 
+Sliders are provided to adjust the weights attached to each of the three parameters. 
+
+### 4. Alignment  
+
+Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak RTs in every sample to correct for this drift and brings the peaks closer to median RT of the group. 
+
+Click on the _Align_ button ![](https://user-images.githubusercontent.com/28925846/29511344-9741e6cc-867c-11e7-8c85-e8a4cee544f6.png "align") and adjust the settings.  
+
+![](https://user-images.githubusercontent.com/28925846/29511584-313a3bc6-867d-11e7-9182-f11300029bc7.png "Alignment settings")  
+
+The first panel in Alignment options is for Group Selection criteria. 'Group' here refers to a set of peaks across samples that is annotated as a particular ion.  
+
+- _Group must contain at least [X] good peaks_ : The value of x is set to filter out groups that do not have at least x good peaks from the alignment process. As there is only one peak per sample for a group, this value should not exceed the number of samples in your project. This option allows you to discard groups with very few good peaks under the assumption that those could be stray peaks.
+- _Limit total number of groups in alignment to_ : You can change the number of groups being used for alignment in case there are too many groups detected after the peak detection process. 
+- _Peak Grouping Window_ : This value controls the number of scans required to get the most accurate peaks. Enter a high number if the reproducibility is low to ensure best results.  
+
+The next panel is for _Peak Selection_ settings:
+
+- _Minimum Peak Intensity_ : The intensity value can be adjusted to only look at high or low intensity peaks in case you have prior information about the concentration of metabolite you are looking for. 
+- _Minimum peak S/N ratio_ : This is the minimum signal to noise ratio of your experiment. Increase the value if you see too much noise in the data.
+- _Minimum Peak Width_ : This is the least number of scans to be considered to evaluate the width of any peak. -
+- _Peak Detection Algorithm_ : Select the _Compound Database Search_ algorithm and then choose an appropriate database from the next drop-down menu.
+
+The _Alignment Algorithm_ panel provides the following options:
+- _Alignment Algorithm_ : You can choose between two alignment algorithms available in ElMaven- Poly fit and Loess fit. Loess fit has been released as a beta feature for now.
+- _Maximum number of Iterations_ : This parameter is only required for Poly fit algorithm. Enter the number of times ElMaven should fit a model to the data in order to align it. 
+- _Polynomial Degree_ : This is the degree of the non-linear model we are trying to fit. Recommended settings are entered by default. 
+
+Click on _Align_ at the bottom.  
+
+#### Alignment Visualisations  
+
+ElMaven provides three visualisations for alignment analysis.
+- Show Alignment Visualisation: Click on ![](https://user-images.githubusercontent.com/28925846/29519321-9d41d366-869a-11e7-8b66-858af8c2a42a.png) in the widget bar to open this visualisation. Click on any grouped peak to look at its delta Rt vs Rt graph as shown.
+
+![](https://user-images.githubusercontent.com/28925846/29519320-9d3e3fc6-869a-11e7-97d2-b0794d8533c2.png) 
+
+- Show Alignment Visualisation (For All Groups): Click on ![](https://user-images.githubusercontent.com/28925846/29521026-51eac178-86a1-11e7-8050-7be9c8293676.png) in the widget bar for this visualisation.  
+
+![](https://user-images.githubusercontent.com/28925846/29552115-8a5ef94c-8733-11e7-9560-8b676ffaf45c.png)
+
+- Show Alignment Polynomial Fit: Click on ![](https://user-images.githubusercontent.com/28925846/29552113-89fe53bc-8733-11e7-8e37-0b2a6979633a.png) in the widget bar for Poly fit alignment.
+
+![](https://user-images.githubusercontent.com/28925846/29552114-8a2dfda6-8733-11e7-874f-9a443d3eea3c.png)
+
+The above graphs give a clear indication of how aligned/misaligned the peaks are. You can run alignment again with different parameters if required (or with a different algorithm).
+
+### 5. Peak Detection  
+
+Peak detection algorithm pulls the EICs, detects peaks and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Click on the _Peaks_ icon ![](https://user-images.githubusercontent.com/28925846/29552508-527c771e-8735-11e7-93a9-1b37029eb072.png) on the top to open the settings dialog.
+
+There are 3 tabs for setting Peak Detection parameters:
+
+#### Feature Detection Selection
+![](https://user-images.githubusercontent.com/28925846/29555027-e954df92-873e-11e7-9b1e-b9d172c2e6fc.png "Feature Detection Selection")  
+
+Let us look at the first panel here:
+
+**Automated Feature Detection**- This is one of the two strategies for finding peaks. Automated search creates thousands of mass slices across the whole m/z and retention time space to find all peaks present in the sample. This strategy is used when looking for new/unknown metabolites in the samples.
+
+- Mass Domain Resolution- This value defines the m/z range of every mass slice in parts per million
+- Time Domain Resolution- This value defines the scan range (or retention time range) of every mass slice
+- Limit Mass Range- You can limit the automated search to a range of m/z according to your requirements
+- Limit Time Range- You can limit the automated search to a retention time range according to your requirements
+
+**Compound Database Search**- Database search is used to search for compounds listed in the reference file using their m/z information. For better accuracy, retention time information can also be used for the search. 
+
+- Select database- Select a desired reference file for the search from the drop-down list
+- EIC Extraction Window- Provide a ppm buffer range to all compound masses. A larger window is useful for processing low resolution data. The window should be smaller for high resolution data to reduce noise.
+- Match Retention time- Enable/disable use of retention time information along with m/z to perform database search. Compounds can have different retention times in every experiment, therefore this option should only be checked if you are using a reference file specific to your experiment. Enter the time buffer in the accompanying box.
+- Limit Number of Reported Groups Per Compound- Multiple groups can be annotated as the same compound, especially when retention time is not taken into consideration for the search. You can set the value to only report X best groups according to their rank. The group rank formula will be discussed later in the tutorial.
+
+**Match Fragmentation**- This panel is activated for MS/MS data
+
+**Report Isotopic Peaks**- Check this box to find and report isotopic peaks for labelled data.
+
+To perform peak detection with reference, check the box next to _Compound Database Search_ and choose the appropriate database. The _EIC Extraction Window_ should be set according to the instrument's resolving power. Select the _Match Retention Time_ option if you wish to search for compounds using both the m/z ratio and rt value given in the database. In case you are using a generic database, searching by retention time is not recommended.   
+
+#### Group Filtering  
+![](https://user-images.githubusercontent.com/28925846/29605758-b727d166-8809-11e7-8d78-d10eabc52895.png "Group Filtering")
+
+After grouping is done, groups that do not fulfill the criteria shown above are filtered out.
+
+- Minimum Peak Intensity- Groups with no peak intensities above this threshold are filtered out. The drop-down list beside the input box defines how intensity is calculated. Different methods of intensity calculation are known as quantitation types. The slider below can be adjusted to change the minimum percentage of peaks per group that must pass the threshold (minimum number of peaks is 1).
+
+- Minimum Quality- Quality of peaks is calculated using a machine learning algorithm. Groups with no peak qualities above this threshold are filtered out. The slider below can be adjusted to change the minimum percentage of peaks per group that must pass the threshold (minimum number of peaks is 1).
+
+- Minimum Signal/Blank Ratio- Signal/Blank ratio is the ratio of peak intensity over maximum intensity observed in blanks. Groups with no peaks above this threshold are filtered out. The slider can be adjusted to change the minimum percentage of peaks per group that must pass the threshold (minimum number of peaks is 1). This helps in filtering out peaks that are also present in blanks. 
+
+- Minimum Signal/Baseline Ratio- Signal/Baseline ratio is the ratio of peak intensity over baseline value for that peak. Baseline calculation is used to filter out noise in the signal and will be discussed later in the tutorial. The slider can be adjusted to change the minimum percentage of peaks per group that must pass the threshold (minimum number of peaks is 1). 
+
+- Minimum Peak Width- Peak width is equal to the number of scans that a peak is spread over. Groups with no peak widths above this threshold are filtered out. Spurious signals can be filtered out using this option.
+
+- Peak Classifier Model File- This is the default model that is used by the machine learning algorithm for classifying peaks according to their quality.
+
+Change the settings according to your data and click on _Find Peaks_ to run peak detection. You can also perform peak detection with default values at first and adjust your settings depending on the results.
+
+#### Peak Picking  
+
+![]()
+
+A new peak table is created after Peak Detection with every row representing one group. Usually, multiple groups are annotated as the same compound based on their m/z when RT information is not available or when samples are misaligned. In the case of misaligned samples, 
 
 There are multiple export options available for storing peak data as shown above. You can either generate a PDF report to save the EIC for every metabolite, export data for a particular group in .csv format, or export the EICs to a Json file. Another option is to export the peak data in .mzroll format that can be directly loaded into ElMaven by clicking on the _Load Samples|Projects|Peaks_ option in the _File_ menu. The _Export Groups to CSV_ option lets you save the 'good'/'bad' labels along with the peak table. You also have the option to filter out rows that have a certain label while exporting the table.
