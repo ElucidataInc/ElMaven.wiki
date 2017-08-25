@@ -1,4 +1,4 @@
-This is a detailed guide for automated processing of unlabeled LCMS data with ElMaven. We advise you to go through our Getting Started guide to learn the basics (loading the sample, exporting data, etc). Following is the general workflow involved in ElMaven:  
+This is a detailed guide for processing unlabelled LCMS data with ElMaven. We advise you to go through Getting started with ElMaven. Following is the general workflow involved in ElMaven:  
 
 ![](http://i64.tinypic.com/xkzsrt.png)  
 *ElMaven Workflow. Peak detection, alignment, grouping and scoring are done multiple times for best results. Data from two different sample sets can be compared using visualization tools and easily exported to other formats.*  
