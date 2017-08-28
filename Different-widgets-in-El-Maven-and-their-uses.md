@@ -2,30 +2,15 @@ Following is the general workflow involved in ElMaven:
 
 ![](http://i64.tinypic.com/xkzsrt.png)  
 *ElMaven Workflow. Peak detection, alignment, grouping and scoring are done multiple times for best results. Data from different cohorts can be compared using visualisation tools and easily exported to other formats.*  
+### 1. Main Window
+![](https://user-images.githubusercontent.com/28925846/29772497-b16a4040-8c16-11e7-9a0c-1316991c8413.png "Main Window")
 
-### 1. Load Sample Files 
+### 1. Global Settings
 
-Load ![](https://user-images.githubusercontent.com/28925846/29509582-5c19b986-8676-11e7-9919-0d17ed00a01f.png "Load samples") sample files into ElMaven and click on _Show Samples Widget_ ![](https://user-images.githubusercontent.com/28925846/29509592-61a2d91e-8676-11e7-9873-5423566f0dce.png "Show samples") on the widget bar to show/hide the project space. Blanks will not show up in the sample list if the file names start with 'blan' or 'blank'. You can also select sample files and set them as blanks as depicted below. 
-
-![](https://user-images.githubusercontent.com/28925846/29509611-6f1d22d4-8676-11e7-9849-f3473da6a829.png "Setting blanks")  
-
-There are three columns in the project space:
-- _Sample_: This column has the sample name and the random colour assigned to the sample. You can double-click the sample name to change the colour.
-- _Set_: The set column holds the cohort name for every sample. You can upload a meta file ![](https://user-images.githubusercontent.com/28925846/29509800-0e02c80e-8677-11e7-8546-8991c1bc210e.png "load meta") with sample and set names in a comma separated file (.csv) or double-click to edit.
-- _Scaling_: This column holds the normalisation constant for every sample. For example, all intensities in a sample will be halved if the constant is two. This is done to normalise data if sample volumes are different.
-
-### 2. Load Reference File  
-
-Reference file contains a list of metabolites and their properties that are used for peak detection. This is a comma separated (.csv) or tab separated (.tab) file with compound name, id, formula, mass, expected retention time and category. It is preferable but not necessary to have retention time information in the reference file but either mass or formula is required. In case both mass and formula are provided, formula will be used to calculate the m/z. Click on the _Show Compounds Widget_ on the widget toolbar to view the compounds panel. You can upload a new reference file or use any of the default files loaded on start-up.
-
-![](https://user-images.githubusercontent.com/28925846/29509605-6932f6be-8676-11e7-9925-e1b8413c34be.png "Compounds panel")  
-
-### 3. Global Settings
-
-Global Settings can be changed from the Options dialog ![](https://user-images.githubusercontent.com/28925846/29653061-eb224e3a-88c5-11e7-82d1-e57feab4d133.png). Let us look at each of the tabs separately:
+Global Settings can be changed from the Options dialog ![]().
 
 #### Instrumentation
-![](https://user-images.githubusercontent.com/28925846/29653075-f7c645e2-88c5-11e7-905d-39fa49c65e27.png)
+![](https://user-images.githubusercontent.com/28925846/29772499-b16d721a-8c16-11e7-89d6-0f0d0e2f111e.png "Instrumentation")
 
 - _Polarity/Ionization mode_- Polarity information is required for m/z calculation. You can set the polarity of the metabolites in your experiment from the drop-down list or set it to Auto-detect.
 
@@ -38,7 +23,7 @@ Global Settings can be changed from the Options dialog ![](https://user-images.g
 - _Filterline_- The drop-down lists different mass ranges and allows you to process the data in these ranges separately with different parameters. Primarily used for polarity-switching experiments.
 
 #### File Import
-![](https://user-images.githubusercontent.com/28925846/29655104-65f48a22-88cd-11e7-9096-f2be4aa7c0ed.png)
+![](https://user-images.githubusercontent.com/28925846/29772500-b16e6850-8c16-11e7-952e-6b7a3551c18f.png "File Import")
 
 - _Centroid Scans_- Centroid acquisition is an acquisition method where only centroid m/z and intensity are stored. Centroid m/z is calculated based on the average m/z value weighted by the intensity and m/z values are assigned based on a calibration file. Leave the box unchecked if you have centroid data. Check it if you want centroiding to be done.
 
@@ -53,7 +38,7 @@ Global Settings can be changed from the Options dialog ![](https://user-images.g
 - _Enable Multiprocessing_- In order to reduce sample load time, El Maven uses multiprocessing. This behavior can be changed by the user.
 
 #### Peak Detection
-![]()
+![](https://user-images.githubusercontent.com/28925846/29772498-b16c2c16-8c16-11e7-8ada-783f974307c0.png "Peak Detection")
 
 **Peak Detection and Grouping Settings**
 - _EIC Smoothing Algorithm_- Smoothing of data points helps in increasing the signal/noise ratio. There are three algorithms provided for EIC smoothing: 
@@ -76,7 +61,7 @@ c) Moving Average- It takes the simple average of all points over time. Signal b
 - _Min. Signal Baseline Difference_- Set the minimum difference between intensity and baseline to detect any signal as a valid peak.
 
 #### Isotope Detection
-![]()
+![](https://user-images.githubusercontent.com/28925846/29772496-b1680ec4-8c16-11e7-81ea-2308c552a30d.png "Isotope Detection")
 
 **Sample Are Labeled?**
 - _Bookmarks, peak detection, file export_- Select the labeled atoms that should be used in bookmarking, peak detection and export. D2: Deuterium, C13: Labeled carbon, N15: Labeled nitrogen, S34: Labeled sulphur.
@@ -99,13 +84,14 @@ c) Moving Average- It takes the simple average of all points over time. Signal b
 - _Correct for Natural C13 Isotope Abundance_- Check the box to correct for natural C13 abundance.
 
 #### EIC (XIC) [BETA]
+![](https://user-images.githubusercontent.com/28925846/29772495-b1675da8-8c16-11e7-9263-ff7d355cfc15.png "EIC (XIC) [BETA]")
 
 - _EIC Type_- Select a method to merge EICs over m/z. There are two options:
 a) MAX- Merged EIC is created by taking the maximum intensity across the m/z window at a particular scan.
 b) SUM- Merged EIC is created by taking the sum of intensities across the m/z window at a particular scan.
 
 #### Peak Grouping
-![]()
+![](https://user-images.githubusercontent.com/28925846/29772494-b1392604-8c16-11e7-8b9e-94323ca93b27.png "Peak Grouping")
 
 - _Peak Grouping Score_ - Peaks are assigned a grouping score to determine whether they should be grouped together. There are two formulae for grouping score calculation:
 a) score = 1.0/((distX*A)+0.01)/((distY*B)+0.01)*(C*overlap)
@@ -120,13 +106,53 @@ c) Overlap- Fraction of RT overlap between the peaks under comparison. Greater o
 - _Consider Overlap_- Uncheck this box to calculate grouping score without overlap. 
 Sliders are provided to adjust the weights attached to each of the three parameters. 
 
+#### Group Rank
+![](https://user-images.githubusercontent.com/28925846/29772493-b10d2dce-8c16-11e7-8712-06558f025c14.png "Group Rank")
+
+- _Group Rank Formula_- Group rank is one of the parameters for group filtering. There are two formulas below for group rank calculation:
+
+a) Group Rank = ((1.1 - Q)^A) * (1 /( log(I + 1))^B) 
+b) Group Rank = ((1.1 - Q)^A) * (1 /( log(I + 1))^B) * (dRT)^(2*C)
+
+The score depends on the following 3 parameters and their respective weights A, B and C:
+
+i) Q or Group Quality- Maximum peak quality of a group. Peaks are assigned a quality score by a machine learning algorithm in El Maven. Better quality leads to a higher rank.
+ii) I or Group Intensity- Maximum intensity of a group. Better intensity leads to a higher rank.
+iii) dRT or RT difference- Difference between expected RT and group mean RT. 
+
+- _Consider Retention Time_- Check the box to use formula (b) for group rank calculation. Formula (a) is used by default.
+
+- _Quality Weight_- Adjust slider to set weight for group quality in group rank calculation.
+
+- _Intensity Weight_- Adjust slider to set weight for group intensity in group rank calculation.
+
+- _dRT Weight_- Adjust slider to set weight for RT difference in group rank calculation. The slider is disabled if _Consider Retention Time_ is unchecked.
+
+### 2. Load Sample Files 
+
+Load ![](https://user-images.githubusercontent.com/28925846/29509582-5c19b986-8676-11e7-9919-0d17ed00a01f.png "Load samples") sample files into ElMaven and click on _Show Samples Widget_ ![](https://user-images.githubusercontent.com/28925846/29509592-61a2d91e-8676-11e7-9873-5423566f0dce.png "Show samples") on the widget bar to show/hide the project space. Blanks will not show up in the sample list if the file names start with 'blan' or 'blank'. You can also select sample files and set them as blanks as depicted below. 
+
+![](https://user-images.githubusercontent.com/28925846/29772956-baffd280-8c18-11e7-9229-e1eca977ee4c.png "Setting blanks")  
+
+There are three columns in the project space:
+- _Sample_: This column has the sample name and the random color assigned to the sample. You can double-click the sample name to change the color.
+- _Set_: The set column holds the cohort name for every sample. You can upload a meta file ![](https://user-images.githubusercontent.com/28925846/29509800-0e02c80e-8677-11e7-8546-8991c1bc210e.png "load meta") with sample and set names in a comma separated file (.csv) or double-click to edit.
+- _Scaling_: This column holds the normalization constant for every sample. For example, all intensities in a sample will be halved if the constant is two. This is done to normalize data if sample volumes are different.
+
+### 3. Load Reference File  
+![](https://user-images.githubusercontent.com/28925846/29772955-bafcf4fc-8c18-11e7-861c-7214a750c5f3.png "Reference File")
+
+Reference file contains a list of metabolites and their properties that are used for peak detection. This is a comma separated (.csv) or tab separated (.tab) file with compound name, id, formula, mass, expected retention time and category. It is preferable but not necessary to have retention time information in the reference file but either mass or formula is required. In case both mass and formula are provided, formula will be used to calculate the m/z. Click on the _Show Compounds Widget_ on the widget toolbar to view the compounds panel. You can upload a new reference file or use any of the default files loaded on start-up.
+
+![](https://user-images.githubusercontent.com/28925846/29772957-bb006dc6-8c18-11e7-9a52-0e8b5cf323e8.png "Compounds panel")  
+
 ### 4. Alignment  
 
 Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak RTs in every sample to correct for this drift and brings the peaks closer to median RT of the group. 
 
 Click on the _Align_ button ![](https://user-images.githubusercontent.com/28925846/29511344-9741e6cc-867c-11e7-8c85-e8a4cee544f6.png "align") and adjust the settings.  
 
-![](https://user-images.githubusercontent.com/28925846/29511584-313a3bc6-867d-11e7-9182-f11300029bc7.png "Alignment settings")  
+![](https://user-images.githubusercontent.com/28925846/29772954-bafb7f3c-8c18-11e7-8a86-50aadee6298e.png "Alignment settings")  
 
 The first panel in Alignment options is for Group Selection criteria. 'Group' here refers to a set of peaks across samples that is annotated as a particular ion.  
 
@@ -148,20 +174,20 @@ The _Alignment Algorithm_ panel provides the following options:
 
 Click on _Align_ at the bottom.  
 
-#### Alignment Visualisations  
+#### Alignment Visualizations  
 
-ElMaven provides three visualisations for alignment analysis.
-- Show Alignment Visualisation: Click on ![](https://user-images.githubusercontent.com/28925846/29519321-9d41d366-869a-11e7-8b66-858af8c2a42a.png) in the widget bar to open this visualisation. Click on any grouped peak to look at its delta Rt vs Rt graph as shown.
+ElMaven provides three visualizations for alignment analysis.
+- Show Alignment Visualization: Click on ![](https://user-images.githubusercontent.com/28925846/29519321-9d41d366-869a-11e7-8b66-858af8c2a42a.png) in the widget bar to open this visualization. Click on any grouped peak to look at its delta Rt vs Rt graph as shown.
 
-![](https://user-images.githubusercontent.com/28925846/29519320-9d3e3fc6-869a-11e7-97d2-b0794d8533c2.png) 
+![](https://user-images.githubusercontent.com/28925846/29772958-bb02c3fa-8c18-11e7-8efb-2763fc64535a.png) 
 
-- Show Alignment Visualisation (For All Groups): Click on ![](https://user-images.githubusercontent.com/28925846/29521026-51eac178-86a1-11e7-8050-7be9c8293676.png) in the widget bar for this visualisation.  
+- Show Alignment Visualization (For All Groups): Click on ![](https://user-images.githubusercontent.com/28925846/29521026-51eac178-86a1-11e7-8050-7be9c8293676.png) in the widget bar for this visualization.  
 
-![](https://user-images.githubusercontent.com/28925846/29552115-8a5ef94c-8733-11e7-9560-8b676ffaf45c.png)
+![](https://user-images.githubusercontent.com/28925846/29772953-bad88ef0-8c18-11e7-83bb-818adbf7d86c.png)
 
 - Show Alignment Polynomial Fit: Click on ![](https://user-images.githubusercontent.com/28925846/29552113-89fe53bc-8733-11e7-8e37-0b2a6979633a.png) in the widget bar for Poly fit alignment.
 
-![](https://user-images.githubusercontent.com/28925846/29552114-8a2dfda6-8733-11e7-874f-9a443d3eea3c.png)
+![](https://user-images.githubusercontent.com/28925846/29772952-ba8b43d4-8c18-11e7-852d-34db2bf20ac6.png)
 
 The above graphs give a clear indication of how aligned/misaligned the peaks are. You can run alignment again with different parameters if required (or with a different algorithm).
 
