@@ -1,17 +1,7 @@
 MAVEN
 
-
-
-
-
-
-MAVEN HomeHow-to articlesTargeted Unlabeled LCMS Data: Peak Picking MethodLC/MS Workflowrestrictions.nonemetadata.attachmentsUNPUBLISHED CHANGES
- Watching Watching
-LC/MS Workflow
-User icon
-Kanika Sori
-Last modified 28 minutes ago
 This guide will help you process LC/MS data files through El-Maven.
+
 Convert files to mzml/mzxml format using msConvert
 msConvert is a command-line/ GUI tool that is used to convert between various mass spectroscopy data formats. It is a tool that is developed and maintained by proteoWizard.
 Input
