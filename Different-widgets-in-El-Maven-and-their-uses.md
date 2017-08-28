@@ -4,7 +4,8 @@ Following is the general workflow involved in El Maven:
 *El Maven Workflow. Peak detection, alignment, grouping and scoring are done multiple times for best results. Data from different cohorts can be compared using visualisation tools and easily exported to other formats.*  
 ### 1. El Maven UI
 ![Important spaces in El Maven UI](https://user-images.githubusercontent.com/28925846/29776240-a784fee4-8c25-11e7-95bd-079bda3bddbe.png "Main Window")
-### 1. Global Settings
+
+### 2. Global Settings
 
 Global Settings can be changed from the Options dialog ![]().
 
@@ -128,25 +129,59 @@ iii) dRT or RT difference- Difference between expected RT and group mean RT.
 
 - _dRT Weight_- Adjust slider to set weight for RT difference in group rank calculation. The slider is disabled if _Consider Retention Time_ is unchecked.
 
-### 2. Load Sample Files 
+### 3. Load Sample Files 
 
 Load ![](https://user-images.githubusercontent.com/28925846/29509582-5c19b986-8676-11e7-9919-0d17ed00a01f.png "Load samples") sample files into ElMaven and click on _Show Samples Widget_ ![](https://user-images.githubusercontent.com/28925846/29509592-61a2d91e-8676-11e7-9873-5423566f0dce.png "Show samples") on the widget bar to show/hide the project space. Blanks will not show up in the sample list if the file names start with 'blan' or 'blank'. User can also select sample files and set them as blanks as depicted below. 
 
-![](https://user-images.githubusercontent.com/28925846/29772956-baffd280-8c18-11e7-9229-e1eca977ee4c.png "Setting blanks")  
+![](https://user-images.githubusercontent.com/28925846/29777176-af64cc0e-8c28-11e7-9aad-0d06af69c331.png "Setting blanks")  
 
 There are three columns in the project space:
 - _Sample_: This column has the sample name and the random color assigned to the sample. Double-click the sample name to change the color.
 - _Set_: The set column holds the cohort name for every sample. User may upload a meta file ![](https://user-images.githubusercontent.com/28925846/29509800-0e02c80e-8677-11e7-8546-8991c1bc210e.png "load meta") with sample and set names in a comma separated file (.csv) or double-click to edit.
 - _Scaling_: This column holds the normalization constant for every sample. For example, all intensities in a sample will be halved if the constant is two. This is done to normalize data if sample volumes are different.
 
-### 3. Load Reference File  
+### 4. Load Reference File  
 ![](https://user-images.githubusercontent.com/28925846/29772955-bafcf4fc-8c18-11e7-861c-7214a750c5f3.png "Reference File")
 
 Reference file contains a list of metabolites and their properties that are used for peak detection. This is a comma separated (.csv) or tab separated (.tab) file with compound name, id, formula, mass, expected retention time and category. It is preferable but not necessary to have retention time information in the reference file but either mass or formula is required. In case both mass and formula are provided, formula will be used to calculate the m/z. Click on the _Show Compounds Widget_ on the widget toolbar to view the compounds panel. User may upload a new reference file or use any of the default files loaded on start-up.
 
 ![](https://user-images.githubusercontent.com/28925846/29772957-bb006dc6-8c18-11e7-9a52-0e8b5cf323e8.png "Compounds panel")  
 
-### 4. Alignment  
+### 5. EIC Window
+![](https://user-images.githubusercontent.com/28925846/29777350-5f5f2bcc-8c29-11e7-8f70-d1fd87146fb8.png "EIC Window)
+
+An Extracted Ion Chromatogram  is a graph of Intensity vs. RT for a certain m/z range. EIC window displays the EIC for every group/compound selected or m/z range provided. The group name and/or the m/z range is displayed at the top. Following are the different menu options on top of the EIC window:
+
+- Zoom out ![](https://user-images.githubusercontent.com/28925846/29777565-236791c6-8c2a-11e7-92fe-69df2fb9e3b1.png)- The EIC is initially zoomed-in to display the region near the expected RT of a group. This button will zoom out and display the whole RT range for the selected m/z range. User may zoom into a region by right dragging the mouse over it. Left-dragging will zoom-out.
+- Copy Group Information to Clipboard ![](https://user-images.githubusercontent.com/28925846/29777566-23689864-8c2a-11e7-9e51-9e80ceee97d3.png)- On clicking this button, group information is copied to the clipboard with every row representing a different sample. 
+- Bookmark as Good group ![](https://user-images.githubusercontent.com/28925846/29777567-2369d526-8c2a-11e7-9ec6-ecf8c51834ae.png)- User can manually curate a group as 'good' and store it in the bookmark table using this button. (Manual curation of groups has been covered [here]())
+![](https://user-images.githubusercontent.com/28925846/29778005-8d56eb4e-8c2b-11e7-9fba-e1fe91b6601c.png)
+- Bookmark as Bad group ![](https://user-images.githubusercontent.com/28925846/29777569-238061f6-8c2a-11e7-9b39-cafbe5dc6bc0.png)- User can manually curate a group as 'bad' and store it in the bookmark table using this button. (Manual curation of groups has been covered [here]())
+![](https://user-images.githubusercontent.com/28925846/29778007-8d5cf476-8c2b-11e7-9a7e-a083f9df3fba.png)
+- History Back ![](https://user-images.githubusercontent.com/28925846/29778008-8d5dcd88-8c2b-11e7-91fe-4c8f59e4c632.png)- EIC window display history is recorded. Clicking this button will display the previous state of the window.
+- History Forward ![](https://user-images.githubusercontent.com/28925846/29778006-8d5ccc62-8c2b-11e7-9174-ccb7192e627e.png)- EIC window display history is recorded. Clicking this button will display the next state of the window if available. 
+- Save EIC image to PDF file ![](https://user-images.githubusercontent.com/28925846/29777568-2369d5d0-8c2a-11e7-90e0-26e1e59fc0ae.png)- Saves the current EIC window display in a PDF file. 
+- Copy EIC image to clipboard ![](https://user-images.githubusercontent.com/28925846/29777563-233be40e-8c2a-11e7-93a6-7ef11c690eae.png)- Current EIC window display is copied to clipboard.
+- Print EIC ![](https://user-images.githubusercontent.com/28925846/29777562-2339e83e-8c2a-11e7-92c5-a04f763e302d.png)- Current EIC window display can be directly printed out.
+- Auto Zoom ![](https://user-images.githubusercontent.com/28925846/29777559-233867ac-8c2a-11e7-9e4b-6242ab66863d.png)- Auto Zoom is selected by default. It zooms-in and centers the EIC to the expected retention time. The expected retention time is depicted as a dashed red line.
+![]()
+- Show TICs ![](https://user-images.githubusercontent.com/28925846/29777564-233daa82-8c2a-11e7-917e-e74752141853.png)- Displays the Total Ion Current. TIC is the sum of all intensities in a scan.
+- Show Bar plot ![](https://user-images.githubusercontent.com/28925846/29777560-2338f0d2-8c2a-11e7-916f-11077adb5e4a.png)- Displays the peak intensity for a group in every sample. Intensity can be calculated by various methods known as quantitation types in El Maven. User can change the quantitation type from the drop-down list on the top right or choose to display other parameters like retention time and peak quality.
+![]()
+- Show Isotope Plot ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png)- Displays the isotope plot for a group. The isotope plot shows the percentage of different isotopic species of that group in a sample.
+- Show Box plot ![](https://user-images.githubusercontent.com/28925846/29778091-caab440e-8c2b-11e7-81ba-0c16107af759.png)- Displays the boxplot for a group. The box plot shows the spread of intensities in the group and where each peak lies in relation to the median. Median of the intensities is the vertical line between the boxes.
+
+Apart from the top menu, there are other features in the EIC window. Right-click anywhere in the window and go to Options. 
+![]()
+Some of the important options are:
+
+- Show Peaks- Peaks are marked by the colored circles that represent the quality score of the peak. Bigger the circle, better the peak quality. This option allows the user to show/hide the peak quality score.
+- Group Peaks Automatically- Peak grouping happens automatically when grouping parameters are changed. To prevent automatic grouping, user can uncheck this option.
+- Show Baseline- Hide/Show the baseline for every peak. (Read more about baseline [here]())
+- Show Merged EIC- Merged EIC is the sum average of EICs across samples. It smoothens the data and helps in grouping peaks. 
+- Show EIC as lines- In case of large number of samples, it can get difficult to look at short individual peaks as they are obscured by larger peaks. Showing EIC as lines cleans up the display window and allows the user to look at small peaks.
+
+### 6. Alignment  
 
 Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak RTs in every sample to correct for this drift and brings the peaks closer to median RT of the group. 
 
