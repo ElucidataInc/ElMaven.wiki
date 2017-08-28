@@ -243,9 +243,25 @@ Following are the different features/columns in a peak table:
 
 Multiple groups can be annotated as the same compound especially when retention time information is not used during Database search. The peak table provides options for filtering, comparing or exporting data from the table. Following are the different menu options available in the peak table:
 
-- _Mark as Good_- is used to manually curate peaks as 'good'. Select a group and click on ![]() to mark it as good. User can also press 'G' on their keyboard for the same. Manual curation has been described [here]().
-- _Mark as Bad_- is used to manually reject peaks by marking them 'bad'. Select a group and click on ![]() to mark it as bad. User can also press 'B' on their keyboard for the same. Manual curation has been described [here]().
-- _Delete Group_- deletes the selected group(s) from the peak table. 
-A new peak table is created after Peak Detection with every row representing one group. Usually, multiple groups are annotated as the same compound based on their m/z when RT information is not available or when samples are misaligned. In the case of misaligned samples, 
+- ![]()- This is the 'Switch between group and peak views' button. Switching to Peak view displays only Peak information. This includes group number, group ID, Expected m/z, Observed m/z, rt and intensity of all peaks in the group with sample names as the respective column headers. Peak intensity cells are colored based on their relative values in a group. Highest intensity value has the lightest color and vice-versa.
+![]()
+- ![]()- 'Mark Group as Good' is used to manually curate selected peaks as 'good'. User can also press 'G' on their keyboard for the same. Manual curation has been described [here]().
+![]()
+- ![]()- 'Mark Group as Bad' is used to manually reject peaks by marking them as 'bad'. User can also press 'B' on their keyboard for the same. Manual curation has been described [here](). 
+![]()
+- ![]()- 'Train Neural Net' is used to retrain the neural net algorithm to recognize good/bad peaks. User manually curates 100 peaks to train the algorithm.
+- ![]()- 'Delete Group' deletes the selected group(s) from the peak table. 
+- ![]()- 'Show Scatter Plot' opens the Scatter plot widget used to compare different cohorts via Scatter plot and Volcano plot.
 
-There are multiple export options available for storing peak data as shown above. You can either generate a PDF report to save the EIC for every metabolite, export data for a particular group in .csv format, or export the EICs to a Json file. Another option is to export the peak data in .mzroll format that can be directly loaded into ElMaven by clicking on the _Load Samples|Projects|Peaks_ option in the _File_ menu. The _Export Groups to CSV_ option lets you save the 'good'/'bad' labels along with the peak table. You also have the option to filter out rows that have a certain label while exporting the table.
+The remaining are export options and will be detailed in the next segment.
+
+#### Export options
+
+User can either save the state of the project or export only relevant data from the peak table. These are the different export options available in El Maven:
+
+- _Save Project As_- This option is available in the File menu. It saves all peak tables and current settings in a .mzroll file. On loading the .mzroll file, all sample files are uploaded and the peak tables and EIC are available. If the user wishes to save only certain Peak Tables, they can click ![]() on top of the Peak table(s). This will only store that specific peak table instead of all.
+![]()
+- _Generate PDF Report_- This option is available on top of the Peak Table ![](). It saves all EICs with their corresponding bar plots in a PDF file.
+- _Export Groups to SpreadSheet(.csv)_- This option is available on top of the Peak Table ![](). You can choose to export the whole table or a subset of the data. There are 4 possible selections- export only selected groups, export all groups, export only good groups or export only bad groups. The data is stored in a comma separated file.
+![]()
+- _Export EICs to Json'_- This option is available on top of the Peak Table ![](). It exports all EICs to a Json file. 
