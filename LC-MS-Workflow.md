@@ -38,7 +38,7 @@ To know more about the functionality of different tabs and their settings, pleas
 ### Load Samples
 
 Go to File in the Menu. Click on Load Samples|Projects|Peaks option in the File menu. Navigate to the folder containing the experimental TIC data, select all .mzXML files and click Open. A loading bar displays the progress at the bottom.
-![]((https://user-images.githubusercontent.com/31105033/29779454-3b31519c-8c30-11e7-9a5f-4f2c35380c4a.JPG)
+![](https://user-images.githubusercontent.com/31105033/29779454-3b31519c-8c30-11e7-9a5f-4f2c35380c4a.JPG)
 
 When the samples have loaded, you should see a sample panel on the left side. If it is not displayed automatically, click on the Show Samples Widget button on the toolbar. El-Maven automatically assigns a color to every sample. You can select/deselect any sample by clicking the checkbox on the left of the sample name.
 ![](https://user-images.githubusercontent.com/31105033/29779455-3b3d85c0-8c30-11e7-89ef-027a7b36bf32.png)
@@ -74,7 +74,7 @@ The above graphs give a clear indication of how aligned/misaligned the peaks are
 ### Perform Peak Detection
 
 Peak detection algorithm pulls the EICs, detects peaks and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Click on the Peaks icon ![]() on the top to open the settings dialog.
-![]((https://user-images.githubusercontent.com/31105033/29779463-3b8a4c0c-8c30-11e7-8e1a-9889f5af305e.png)
+![](https://user-images.githubusercontent.com/31105033/29779463-3b8a4c0c-8c30-11e7-8e1a-9889f5af305e.png)
 
 Go to tab ‘Feature Detection Selection’. Check on ‘Compound Database Search..’, if not already checked. Set ‘Limit Number of Reported Groups per Compound’ to ‘3 best’. This will give you the best 3 (or less) peaks in any group for a single compound. See image above for reference. Finally, click on ‘Find Peaks’.
 ![](https://user-images.githubusercontent.com/31105033/29779464-3b8b3de2-8c30-11e7-8da8-b358867413d3.png)
@@ -82,7 +82,7 @@ Go to tab ‘Feature Detection Selection’. Check on ‘Compound Database Searc
 For more details on Peak Detection settings, read this [Widgets page](https://user-images.githubusercontent.com/31105033/29779465-3b9a6c18-8c30-11e7-84a4-4bc33f6cd006.png).
 
 This will display the extracted ion chromatogram (EIC) with peaks marked by empty circles and a table at the bottom with observed mass/charge (m/z) values, number of peaks, annotations, etc., for different m/z-retention time pairs present across samples.
-![]((https://user-images.githubusercontent.com/31105033/29779466-3bb4d2d8-8c30-11e7-9c4c-9015d977d8c4.png)
+![](https://user-images.githubusercontent.com/31105033/29779466-3bb4d2d8-8c30-11e7-9c4c-9015d977d8c4.png)
 
 ### Peak Curation
 
@@ -125,7 +125,7 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 ### Guidelines for Peak Picking
 
 1. Peak’s width and shape are two very crucial things to look at while classifying a peak as good or bad. Peak’s shape should have a Gaussian distribution and width should not be spread across a wide range of RT.
-![]((https://user-images.githubusercontent.com/31105033/29779464-3b8b3de2-8c30-11e7-8da8-b358867413d3.png)
+![](https://user-images.githubusercontent.com/31105033/29779464-3b8b3de2-8c30-11e7-8da8-b358867413d3.png)
 
 2. Peak Intensities for a group are plotted as bar plots for all the samples. These bar plots have heights relative to the other samples.Thus, for a good peak the intensities should be high.
 ![](https://user-images.githubusercontent.com/31105033/29779465-3b9a6c18-8c30-11e7-84a4-4bc33f6cd006.png)
@@ -149,7 +149,7 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 ### Exporting data files out of El-Maven
 
 There are multiple export options available for storing marked peak data. You can either generate a PDF report to save the EIC for every metabolite, export data for a particular group in .csv format, or export the EICs to a Json file as shown below.
-![](https://user-images.githubusercontent.com/31105033/29779467-3bb5c422-8c30-11e7-8ac4-c2d4896f7839.png)
+![](https://user-images.githubusercontent.com/31105033/29780575-e9373970-8c33-11e7-9807-31d4a06306f3.png)
 
 You can select All, Good, Bad or Selected peaks to export.
 ![](https://user-images.githubusercontent.com/31105033/29779468-3bc6e28e-8c30-11e7-9489-2dfca3ef8cae.png)
@@ -157,4 +157,4 @@ You can select All, Good, Bad or Selected peaks to export.
 The Export Groups to CSV option lets you save the 'good'/'bad' labels along with the peak table. You also have the option to filter out rows that have a certain label while exporting the table.
 Another option is to export the peak data in .mzroll format that can be directly loaded into ElMaven by clicking on the Load Samples|Projects|Peaksoption in the File menu. For this, go the File option in the menu bar. Click on 'Save Project'.
 
-![](https://user-images.githubusercontent.com/31105033/29779470-3bde4e56-8c30-11e7-9157-de5748902dd0.JPG)
+![](https://user-images.githubusercontent.com/31105033/29780576-e93d083c-8c33-11e7-9c44-db900946a36c.png)
