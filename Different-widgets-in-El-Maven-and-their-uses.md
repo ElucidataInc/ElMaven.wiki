@@ -116,8 +116,8 @@ b) Group Rank = ((1.1 - Q)^A) * (1 /( log(I + 1))^B) * (dRT)^(2*C)
 
 The score depends on the following 3 parameters and their respective weights A, B and C:
 
-i) Q or Group Quality- Maximum peak quality of a group. Peaks are assigned a quality score by a machine learning algorithm in El Maven. Better quality leads to a higher rank.
-ii) I or Group Intensity- Maximum intensity of a group. Better intensity leads to a higher rank.
+i) Q or Group Quality- Maximum peak quality of a group. Peaks are assigned a quality score by a machine learning algorithm in El Maven. Better quality leads to a higher rank.  
+ii) I or Group Intensity- Maximum intensity of a group. Better intensity leads to a higher rank.  
 iii) dRT or RT difference- Difference between expected RT and group mean RT. 
 
 - _Consider Retention Time_- Check the box to use formula (b) for group rank calculation. Formula (a) is used by default.
@@ -198,7 +198,7 @@ Peak detection algorithm pulls the EICs, detects peaks and performs grouping and
 There are 3 tabs for setting Peak Detection parameters:
 
 #### Feature Detection Selection
-![](https://user-images.githubusercontent.com/28925846/29555027-e954df92-873e-11e7-9b1e-b9d172c2e6fc.png "Feature Detection Selection")  
+![](https://user-images.githubusercontent.com/28925846/29773647-f8a92dea-8c1b-11e7-8bab-65733fa07fd4.png "Feature Detection Selection")  
 
 Let us look at the first panel here:
 
@@ -223,7 +223,7 @@ Let us look at the first panel here:
 To perform peak detection with reference, check the box next to _Compound Database Search_ and choose the appropriate database. The _EIC Extraction Window_ should be set according to the instrument's resolving power. Select the _Match Retention Time_ option if you wish to search for compounds using both the m/z ratio and rt value given in the database. In case you are using a generic database, searching by retention time is not recommended.   
 
 #### Group Filtering  
-![](https://user-images.githubusercontent.com/28925846/29605758-b727d166-8809-11e7-8d78-d10eabc52895.png "Group Filtering")
+![](https://user-images.githubusercontent.com/28925846/29773646-f89a8786-8c1b-11e7-9347-5dd7ff0ef7bf.png "Group Filtering")
 
 After grouping is done, groups that do not fulfill the criteria shown above are filtered out.
 
@@ -243,9 +243,9 @@ Change the settings according to your data and click on _Find Peaks_ to run peak
 
 #### Peak Table
 
-![]()
+![](https://user-images.githubusercontent.com/28925846/29775112-8ff05c46-8c21-11e7-8132-15588a3829c3.png "Peak Table")
 
-Groups information obtained after Peak Detection is stored and displayed in the form of a Peak table with a row representing a group and its corresponding features in columns.
+Groups information obtained after Peak Detection is stored and displayed in the form of a Peak table with a row representing a group and its corresponding features in columns. User can show/hide the peak table by clicking on ![](https://user-images.githubusercontent.com/28925846/29773645-f87137d2-8c1b-11e7-9435-108f4cfa6cd7.png) on the widget bar.
 
 **Peak Table Features**
 Following are the different features/columns in a peak table:
@@ -265,19 +265,19 @@ Following are the different features/columns in a peak table:
 - _Rank_- is the group rank. The formula and parameters involved have been explained [here]().
 
 **Peak table Menu Bar**
-![]()
+![](https://user-images.githubusercontent.com/28925846/29775111-8fd4a1ae-8c21-11e7-9290-6a96a5655b8d.png)
 
 Multiple groups can be annotated as the same compound especially when retention time information is not used during Database search. The peak table provides options for filtering, comparing or exporting data from the table. Following are the different menu options available in the peak table:
 
-- ![]()- This is the 'Switch between group and peak views' button. Switching to Peak view displays only Peak information. This includes group number, group ID, Expected m/z, Observed m/z, rt and intensity of all peaks in the group with sample names as the respective column headers. Peak intensity cells are colored based on their relative values in a group. Highest intensity value has the lightest color and vice-versa.
+- ![](https://user-images.githubusercontent.com/28925846/29773641-f86b52d6-8c1b-11e7-963c-270cba56b802.png) - This is the 'Switch between group and peak views' button. Switching to Peak view displays only Peak information. This includes group number, group ID, Expected m/z, Observed m/z, rt and intensity of all peaks in the group with sample names as the respective column headers. Peak intensity cells are colored based on their relative values in a group. Highest intensity value has the lightest color and vice-versa.
+![](https://user-images.githubusercontent.com/28925846/29775258-1a42b114-8c22-11e7-9952-ed6f69f089d3.png)
+- ![](https://user-images.githubusercontent.com/28925846/29773640-f86b261c-8c1b-11e7-95ae-6d03796a2094.png "Mark Group as Good") - 'Mark Group as Good' is used to manually curate selected peaks as 'good'. User can also press 'G' on their keyboard for the same. Manual curation has been described [here]().
 ![]()
-- ![]()- 'Mark Group as Good' is used to manually curate selected peaks as 'good'. User can also press 'G' on their keyboard for the same. Manual curation has been described [here]().
+- ![](https://user-images.githubusercontent.com/28925846/29773644-f86cd37c-8c1b-11e7-85e9-41809b405f77.png "Mark Group as Bad") - 'Mark Group as Bad' is used to manually reject peaks by marking them as 'bad'. User can also press 'B' on their keyboard for the same. Manual curation has been described [here](). 
 ![]()
-- ![]()- 'Mark Group as Bad' is used to manually reject peaks by marking them as 'bad'. User can also press 'B' on their keyboard for the same. Manual curation has been described [here](). 
-![]()
-- ![]()- 'Train Neural Net' is used to retrain the neural net algorithm to recognize good/bad peaks. User manually curates 100 peaks to train the algorithm.
-- ![]()- 'Delete Group' deletes the selected group(s) from the peak table. 
-- ![]()- 'Show Scatter Plot' opens the Scatter plot widget used to compare different cohorts via Scatter plot and Volcano plot.
+- ![](https://user-images.githubusercontent.com/28925846/29773642-f86b8008-8c1b-11e7-92c8-311cf5dc8be5.png "Train Neural Net") - 'Train Neural Net' is used to retrain the neural net algorithm to recognize good/bad peaks. User manually curates 100 peaks to train the algorithm.
+- ![](https://user-images.githubusercontent.com/28925846/29773639-f83cfada-8c1b-11e7-8d61-06de71daaf42.png "Delete Group") - 'Delete Group' deletes the selected group(s) from the peak table. 
+- ![](https://user-images.githubusercontent.com/28925846/29773638-f810ad18-8c1b-11e7-8c48-7b028249b36d.png "Scatter Plot") - 'Show Scatter Plot' opens the Scatter plot widget used to compare different cohorts via Scatter plot and Volcano plot.
 
 The remaining are export options and will be detailed in the next segment.
 
@@ -285,9 +285,9 @@ The remaining are export options and will be detailed in the next segment.
 
 User can either save the state of the project or export only relevant data from the peak table. These are the different export options available in El Maven:
 
-- _Save Project As_- This option is available in the File menu. It saves all peak tables and current settings in a .mzroll file. On loading the .mzroll file, all sample files are uploaded and the peak tables and EIC are available. If the user wishes to save only certain Peak Tables, they can click ![]() on top of the Peak table(s). This will only store that specific peak table instead of all.
-![]()
-- _Generate PDF Report_- This option is available on top of the Peak Table ![](). It saves all EICs with their corresponding bar plots in a PDF file.
-- _Export Groups to SpreadSheet(.csv)_- This option is available on top of the Peak Table ![](). You can choose to export the whole table or a subset of the data. There are 4 possible selections- export only selected groups, export all groups, export only good groups or export only bad groups. The data is stored in a comma separated file.
-![]()
-- _Export EICs to Json'_- This option is available on top of the Peak Table ![](). It exports all EICs to a Json file. 
+![](https://user-images.githubusercontent.com/28925846/29774399-edf408fe-8c1e-11e7-90d8-07640c60f734.png)
+- _Save Project As_- This option is available in the File menu. It saves all peak tables and current settings in a .mzroll file. On loading the .mzroll file, all sample files are uploaded and the peak tables and EIC are available. If the user wishes to save only certain Peak Tables, they can click ![](https://user-images.githubusercontent.com/28925846/29774397-edf1f3de-8c1e-11e7-8f93-0e4313656c93.png) on top of the Peak table(s). This will only store that specific peak table instead of all.
+- _Generate PDF Report_- This option is available on top of the Peak Table ![](https://user-images.githubusercontent.com/28925846/29774398-edf2ece4-8c1e-11e7-9d12-663fd692c925.png). It saves all EICs with their corresponding bar plots in a PDF file.
+- _Export Groups to SpreadSheet(.csv)_- This option is available on top of the Peak Table ![](https://user-images.githubusercontent.com/28925846/29774400-edf6a348-8c1e-11e7-9afd-993c0c5cffdc.png). You can choose to export the whole table or a subset of the data. There are 4 possible selections- export only selected groups, export all groups, export only good groups or export only bad groups. The data is stored in a comma separated file.
+![](https://user-images.githubusercontent.com/28925846/29774396-edf1b3a6-8c1e-11e7-84d6-a4b286557bf9.png)
+- _Export EICs to Json'_- This option is available on top of the Peak Table ![](https://user-images.githubusercontent.com/28925846/29774395-edf0fd1c-8c1e-11e7-8669-70ad1d08ccb7.png). It exports all EICs to a Json file. 
