@@ -64,25 +64,25 @@ Click on Align at the bottom.
 **Alignment**
 
 UTP Group before alignment has peaks at seemingly different Rts.
-![]()
+![](https://user-images.githubusercontent.com/31105033/29779459-3b64d6fc-8c30-11e7-86d8-41892a011795.png)
 
 Post-alignment the group appears at the same Rt.
-![]()
+![](https://user-images.githubusercontent.com/31105033/29779460-3b6dc8b6-8c30-11e7-83a0-836febc48136.png)
 
 The above graphs give a clear indication of how aligned/misaligned the peaks are. You can run alignment again with different parameters if required (or with a different algorithm).
 
 ### Perform Peak Detection
 
 Peak detection algorithm pulls the EICs, detects peaks and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Click on the Peaks icon ![]() on the top to open the settings dialog.
-![]()
+![]((https://user-images.githubusercontent.com/31105033/29779462-3b772a64-8c30-11e7-9113-a7682f42d9b2.png)
 
 Go to tab ‘Feature Detection Selection’. Check on ‘Compound Database Search..’, if not already checked. Set ‘Limit Number of Reported Groups per Compound’ to ‘3 best’. This will give you the best 3 (or less) peaks in any group for a single compound. See image above for reference. Finally, click on ‘Find Peaks’.
-![]()
+![](https://user-images.githubusercontent.com/31105033/29779463-3b8a4c0c-8c30-11e7-8e1a-9889f5af305e.png)
 
 For more details on Peak Detection settings, read this [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
 
 This will display the extracted ion chromatogram (EIC) with peaks marked by empty circles and a table at the bottom with observed mass/charge (m/z) values, number of peaks, annotations, etc., for different m/z-retention time pairs present across samples.
-![]()
+![]((https://user-images.githubusercontent.com/31105033/29779464-3b8b3de2-8c30-11e7-8da8-b358867413d3.png)
 
 ### Peak Curation
 
@@ -125,10 +125,10 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 ### Guidelines for Peak Picking
 
 1. Peak’s width and shape are two very crucial things to look at while classifying a peak as good or bad. Peak’s shape should have a Gaussian distribution and width should not be spread across a wide range of RT.
-![]()
+![]((https://user-images.githubusercontent.com/31105033/29779464-3b8b3de2-8c30-11e7-8da8-b358867413d3.png)
 
 2. Peak Intensities for a group are plotted as bar plots for all the samples. These bar plots have heights relative to the other samples.Thus, for a good peak the intensities should be high.
-![]()
+![](https://user-images.githubusercontent.com/31105033/29779465-3b9a6c18-8c30-11e7-84a4-4bc33f6cd006.png)
          
 3. Intensity Barplot heights should be higher for all the samples than Blank samples. We use intensities of Blank samples to set our group baseline.
 4. A good peak should have standards with varying intensity in a particular fashion (increasing or decreasing).
@@ -137,7 +137,7 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 7. For a particular metabolite, let’s say if it has n number of groups, then the group which is much closer to the above guidelines should be selected as good peak. Multiple groups can also be selected in case of ambiguity (if RT information is not provided).
 
 **A good peak would look similar to the following peak:**
-![]()
+![](https://user-images.githubusercontent.com/31105033/29779466-3bb4d2d8-8c30-11e7-9c4c-9015d977d8c4.png)
 
 - Gaussian shape
 - Perfect grouping, narrow Rt
@@ -149,12 +149,12 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 ### Exporting data files out of El-Maven
 
 There are multiple export options available for storing marked peak data. You can either generate a PDF report to save the EIC for every metabolite, export data for a particular group in .csv format, or export the EICs to a Json file as shown below.
-![]()
+![](https://user-images.githubusercontent.com/31105033/29779467-3bb5c422-8c30-11e7-8ac4-c2d4896f7839.png)
 
 You can select All, Good, Bad or Selected peaks to export.
-![]()
+![](https://user-images.githubusercontent.com/31105033/29779468-3bc6e28e-8c30-11e7-9489-2dfca3ef8cae.png)
 
 The Export Groups to CSV option lets you save the 'good'/'bad' labels along with the peak table. You also have the option to filter out rows that have a certain label while exporting the table.
 Another option is to export the peak data in .mzroll format that can be directly loaded into ElMaven by clicking on the Load Samples|Projects|Peaksoption in the File menu. For this, go the File option in the menu bar. Click on 'Save Project'.
 
-![]()
+![](https://user-images.githubusercontent.com/31105033/29779470-3bde4e56-8c30-11e7-9157-de5748902dd0.JPG)
