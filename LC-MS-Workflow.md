@@ -26,7 +26,7 @@ It is important to note that Zlib compression is enabled by default in msConvert
 msConvert can convert to an array of different formats but El-MAVEN primarily uses .mzXML and .mzML formats.
 
 ### Launch Maven
-![](https://user-images.githubusercontent.com/31105033/29779469-3bde19d6-8c30-11e7-9e21-24c803f050bb.JPG)
+![](https://user-images.githubusercontent.com/31105033/29779453-3b2fe6d6-8c30-11e7-9b7e-ae95a0952af8.png)
 
 ### Set Global Settings
 
