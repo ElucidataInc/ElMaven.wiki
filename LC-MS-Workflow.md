@@ -1,72 +1,102 @@
-MAVEN
-
 This guide will help you process LC/MS data files through El-Maven.
 
-Convert files to mzml/mzxml format using msConvert
-msConvert is a command-line/ GUI tool that is used to convert between various mass spectroscopy data formats. It is a tool that is developed and maintained by proteoWizard.
-Input
-A description of the formats supported by msConvert is here. Some of them are:
-mzxml
-mxml
-.RAW Thermofisher
-.RAW Walters
-.d Agilent
-.wifff format ABSciex
+### Convert files to mzml/mzxml format using msConvert
+
+msConvert is a command-line/ GUI tool that is used to convert between various mass spectroscopy data formats, developed and maintained by proteoWizard.
+
+**Input**
+
+msConvert supports the following formats:
+
+- .mzXML
+- .mzML
+- .RAW Thermofisher
+- .RAW Walters
+- .d Agilent
+- .wiff format ABSciex
+
 The settings used for msConvert as a GUI tool are captured in the following screenshots:
-  
+![]()
+![]()
 
+It is important to note that Zlib compression is enabled by default in msConvert. El-MAVEN in its current form does not support Zlib compression. Make sure to uncheck "Use Zlib compression" box.
 
-It is important to note that Zlib compression is enabled by default in msConvert. El-MAVEN in its current form doesn't support Zlib compression. So make sure to unmark the "Use Zlib compression box".
-Output
-msConvert can convert to an array of different formats. The formats which we are currently interested are .mzxml and .mzml. These are our format of interest because El-MAVEN which is the ms data process tool that we are using can process those two file formats.
-Launch Maven
+**Output**
 
+msConvert can convert to an array of different formats but El-MAVEN primarily uses .mzXML and .mzML formats.
 
-Set Global Settings
-Global Settings can be changed from the Options dialog . You will see different tabs like Instrumentation, File Import, Peak Detection, Isotope Detection etc.
+### Launch Maven
+![]()
 
-To know more about the functionality of different tabs and their settings, please see Widgets page. Please be sure to set the desired settings before processing an input file.
-Load Samples
+### Set Global Settings
+
+Global Settings can be changed from the Options dialog ![](). You will see different tabs like Instrumentation, File Import, Peak Detection, Isotope Detection etc.
+![]()
+
+To know more about the functionality of different tabs and their settings, please see [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses). Please be sure to set the desired settings before processing an input file.
+
+### Load Samples
+
 Go to File in the Menu. Click on Load Samples|Projects|Peaks option in the File menu. Navigate to the folder containing the experimental TIC data, select all .mzXML files and click Open. A loading bar displays the progress at the bottom.
+![]()
 
 When the samples have loaded, you should see a sample panel on the left side. If it is not displayed automatically, click on the Show Samples Widget button on the toolbar. El-Maven automatically assigns a color to every sample. You can select/deselect any sample by clicking the checkbox on the left of the sample name.
+![]()
 
 Click on Compounds option in the leftmost menu. Navigate to the folder containing the standard database file, select the appropriate .csv file and click Open.
+![]()
+![]()
 
+### Compound Database
 
-
-Compund Database
 This is a sample Compound Database:
+![]()
 
-Perform Alignment of the peak Rts
+### Perform Alignment of the peak Rts
+
 Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak Rts in every sample to correct for this drift and brings the peaks closer to median RT of the group.
-Click on the Align button  and adjust the settings.
+Click on the Align button ![]() and adjust the settings.
+![]()
 
-For more details on Alignment settings, read this Widgets page.
+For more details on Alignment settings, read this [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
 Click on Align at the bottom.
-Alignment
+
+**Alignment**
+
 UTP Group before alignment has peaks at seemingly different Rts.
+![]()
 
 Post-alignment the group appears at the same Rt.
+![]()
 
 The above graphs give a clear indication of how aligned/misaligned the peaks are. You can run alignment again with different parameters if required (or with a different algorithm).
 
-Perform Peak Detection
-Peak detection algorithm pulls the EICs, detects peaks and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Click on the Peaks icon  on the top to open the settings dialog.
+### Perform Peak Detection
+
+Peak detection algorithm pulls the EICs, detects peaks and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Click on the Peaks icon ![]() on the top to open the settings dialog.
+![]()
 
 Go to tab ‘Feature Detection Selection’. Check on ‘Compound Database Search..’, if not already checked. Set ‘Limit Number of Reported Groups per Compound’ to ‘3 best’. This will give you the best 3 (or less) peaks in any group for a single compound. See image above for reference. Finally, click on ‘Find Peaks’.
+![]()
 
-For more details on Peak Detection settings, read this Widgets page.
+For more details on Peak Detection settings, read this [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
+
 This will display the extracted ion chromatogram (EIC) with peaks marked by empty circles and a table at the bottom with observed mass/charge (m/z) values, number of peaks, annotations, etc., for different m/z-retention time pairs present across samples.
+![]()
 
-Peak Curation
+### Peak Curation
+
 There are multiple ways to curate peaks in El-Maven, though, following are the two broad workflows:
- Manual Peak Curation using Compound DB widget
- Automated Peak Curation
-Manual Peak Curation using Compound DB widget
+- Manual Peak Curation using Compound DB widget
+- Automated Peak Curation
+
+**Manual Peak Curation using Compound DB widget**
+
 To use manual curation using the compound DB widget, the user has to iterate over all the compounds in the compound DB on the extreme left of the window, as highlighted in the image below.
+![]()
 
 Once on a compound, El-Maven shows the highest ranked group for that M/Z. The user can now choose a group or reject it. There are two ways to do this.
+![]()
 
 In the first workflow, the user needs to double click on the peak group of his choice. This will get the RT line to the median of the group and also add the metabolite to the bookmarks table (as shown in the image below). You can read more about the bookmarks table here.
 
@@ -78,38 +108,50 @@ The other sub-workflow is to mark peaks good or bad from the top of the EIC as s
 
 
 Qualifying peaks as good or bad is explained in the next few sections.
-Automated Peak Curation
+
+**Automated Peak Curation**
 
 ElMaven can automatically select high intensity and high quality groups. This workflow is called automatic peak curation. To enable this workflow the user has to click on the peak detection widget present in the top left of the window. Upon clicking the widget the user will see the following dialogue box.
+![]() 
 
 This dialogue box is the peak detection widget. You can read more about it here. Upon selecting the most default parameters, the user can click on Find peaks to select the most important peaks. Once the peak detection is completed a peak table shows up on the bottom of the window.
-
+![]()
 
 The user can now iterate over these peaks by marking them as good or bad by clicking on the good or bad buttons present in the peaks table as shown below.
 
-Guidelines for Peak Picking
-Peak’s width and shape are two very crucial things to look at while classifying a peak as good or bad. Peak’s shape should have a gaussian distribution and width should not be spread across a wide range of RT.
-            
+### Guidelines for Peak Picking
+
+1. Peak’s width and shape are two very crucial things to look at while classifying a peak as good or bad. Peak’s shape should have a Gaussian distribution and width should not be spread across a wide range of RT.
+![]()
+
 2. Peak Intensities for a group are plotted as bar plots for all the samples. These bar plots have heights relative to the other samples.Thus, for a good peak the intensities should be high.
-           
+![]()
+         
 3. Intensity Barplot heights should be higher for all the samples than Blank samples. We use intensities of Blank samples to set our group baseline.
 4. A good peak should have standards with varying intensity in a particular fashion (increasing or decreasing).
 5. Quality Control samples give us information about the quality of the data, i.e., it assesses reproducibility and software performance.
 6. If peak groups of a particular metabolite are separated apart (Not aligned well) then we should use stringent alignment parameters to overcome this problem.
 7. For a particular metabolite, let’s say if it has n number of groups, then the group which is much closer to the above guidelines should be selected as good peak. Multiple groups can also be selected in case of ambiguity (if RT information is not provided).
-A good peak would look similar to the following peak:
 
-Gaussian shape
-Perfect grouping, narrow Rt
-Good sample intensities
-Low blank intensities
-QCs look good
-An observable trend in intensity bars of standards, as well as samples.
-Exporting data files out of El-Maven
+**A good peak would look similar to the following peak:**
+![]()
+
+- Gaussian shape
+- Perfect grouping, narrow Rt
+- Good sample intensities
+- Low blank intensities
+- QCs look good
+- An observable trend in intensity bars of standards, as well as samples.
+
+### Exporting data files out of El-Maven
+
 There are multiple export options available for storing marked peak data. You can either generate a PDF report to save the EIC for every metabolite, export data for a particular group in .csv format, or export the EICs to a Json file as shown below.
+![]()
 
 You can select All, Good, Bad or Selected peaks to export.
+![]()
 
 The Export Groups to CSV option lets you save the 'good'/'bad' labels along with the peak table. You also have the option to filter out rows that have a certain label while exporting the table.
 Another option is to export the peak data in .mzroll format that can be directly loaded into ElMaven by clicking on the Load Samples|Projects|Peaksoption in the File menu. For this, go the File option in the menu bar. Click on 'Save Project'.
 
+![]()
