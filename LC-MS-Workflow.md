@@ -74,15 +74,15 @@ The above graphs give a clear indication of how aligned/misaligned the peaks are
 ### Perform Peak Detection
 
 Peak detection algorithm pulls the EICs, detects peaks and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Click on the Peaks icon ![]() on the top to open the settings dialog.
-![]((https://user-images.githubusercontent.com/31105033/29779462-3b772a64-8c30-11e7-9113-a7682f42d9b2.png)
+![]((https://user-images.githubusercontent.com/31105033/29779463-3b8a4c0c-8c30-11e7-8e1a-9889f5af305e.png)
 
 Go to tab ‘Feature Detection Selection’. Check on ‘Compound Database Search..’, if not already checked. Set ‘Limit Number of Reported Groups per Compound’ to ‘3 best’. This will give you the best 3 (or less) peaks in any group for a single compound. See image above for reference. Finally, click on ‘Find Peaks’.
-![](https://user-images.githubusercontent.com/31105033/29779463-3b8a4c0c-8c30-11e7-8e1a-9889f5af305e.png)
+![](https://user-images.githubusercontent.com/31105033/29779464-3b8b3de2-8c30-11e7-8da8-b358867413d3.png)
 
-For more details on Peak Detection settings, read this [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
+For more details on Peak Detection settings, read this [Widgets page](https://user-images.githubusercontent.com/31105033/29779465-3b9a6c18-8c30-11e7-84a4-4bc33f6cd006.png).
 
 This will display the extracted ion chromatogram (EIC) with peaks marked by empty circles and a table at the bottom with observed mass/charge (m/z) values, number of peaks, annotations, etc., for different m/z-retention time pairs present across samples.
-![]((https://user-images.githubusercontent.com/31105033/29779464-3b8b3de2-8c30-11e7-8da8-b358867413d3.png)
+![]((https://user-images.githubusercontent.com/31105033/29779466-3bb4d2d8-8c30-11e7-9c4c-9015d977d8c4.png)
 
 ### Peak Curation
 
