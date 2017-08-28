@@ -1,10 +1,9 @@
-Following is the general workflow involved in ElMaven:  
+Following is the general workflow involved in El Maven:  
 
 ![](http://i64.tinypic.com/xkzsrt.png)  
-*ElMaven Workflow. Peak detection, alignment, grouping and scoring are done multiple times for best results. Data from different cohorts can be compared using visualisation tools and easily exported to other formats.*  
-### 1. Main Window
-![](https://user-images.githubusercontent.com/28925846/29772497-b16a4040-8c16-11e7-9a0c-1316991c8413.png "Main Window")
-
+*El Maven Workflow. Peak detection, alignment, grouping and scoring are done multiple times for best results. Data from different cohorts can be compared using visualisation tools and easily exported to other formats.*  
+### 1. El Maven UI
+![Important spaces in El Maven UI](https://user-images.githubusercontent.com/28925846/29776240-a784fee4-8c25-11e7-95bd-079bda3bddbe.png "Main Window")
 ### 1. Global Settings
 
 Global Settings can be changed from the Options dialog ![]().
