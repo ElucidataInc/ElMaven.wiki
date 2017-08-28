@@ -12,7 +12,7 @@ Global Settings can be changed from the Options dialog ![]().
 #### Instrumentation
 ![](https://user-images.githubusercontent.com/28925846/29772499-b16d721a-8c16-11e7-89d6-0f0d0e2f111e.png "Instrumentation")
 
-- _Polarity/Ionization mode_- Polarity information is required for m/z calculation. You can set the polarity of the metabolites in your experiment from the drop-down list or set it to Auto-detect.
+- _Polarity/Ionization mode_- Polarity information is required for m/z calculation. User can set the polarity of the metabolites in their experiment from the drop-down list or set it to Auto-detect.
 
 - _Ionization type_- Ionization methods can affect m/z calculation. Drop-down provides a list of the most popular ionization types.
 
@@ -20,16 +20,16 @@ Global Settings can be changed from the Options dialog ![]().
 
 - _Q3 accuracy_- This is the mass resolution in amu of the third quadrapole
 
-- _Filterline_- The drop-down lists different mass ranges and allows you to process the data in these ranges separately with different parameters. Primarily used for polarity-switching experiments.
+- _Filterline_- The drop-down lists different mass ranges and allows the user to process the data in these ranges separately with different parameters. Primarily used for polarity-switching experiments.
 
 #### File Import
 ![](https://user-images.githubusercontent.com/28925846/29772500-b16e6850-8c16-11e7-952e-6b7a3551c18f.png "File Import")
 
-- _Centroid Scans_- Centroid acquisition is an acquisition method where only centroid m/z and intensity are stored. Centroid m/z is calculated based on the average m/z value weighted by the intensity and m/z values are assigned based on a calibration file. Leave the box unchecked if you have centroid data. Check it if you want centroiding to be done.
+- _Centroid Scans_- Centroid acquisition is an acquisition method where only centroid m/z and intensity are stored. Centroid m/z is calculated based on the average m/z value weighted by the intensity and m/z values are assigned based on a calibration file. User may leave the box unchecked if they have centroid data. Check the box if centroiding has to be done in El Maven.
 
-- _Scan Filter Polarity_- You can choose to import scans based on their polarity. Especially helpful in polarity-switching experiments.
+- _Scan Filter Polarity_- User may choose to import scans based on the polarity of ions in the scan. Especially helpful in polarity-switching experiments.
 
-- _Scan Filter MS Level_- You can choose to import only MS1 or MS2 scans. This feature can be used with MS/MS data.
+- _Scan Filter MS Level_- User may choose to import only MS1 or MS2 scans. This feature can be used with MS/MS data.
 
 - _Scan Filter Minimum Intensity_- Set a minimum threshold for reading in intensity values. 
 
@@ -88,12 +88,12 @@ c) Moving Average- It takes the simple average of all points over time. Signal b
 
 - _EIC Type_- Select a method to merge EICs over m/z. There are two options:
 a) MAX- Merged EIC is created by taking the maximum intensity across the m/z window at a particular scan.
-b) SUM- Merged EIC is created by taking the sum of intensities across the m/z window at a particular scan.
+b) SUM- Merged EIC is created by taking the sum average of intensities across the m/z window at a particular scan.
 
 #### Peak Grouping
 ![](https://user-images.githubusercontent.com/28925846/29772494-b1392604-8c16-11e7-8b9e-94323ca93b27.png "Peak Grouping")
 
-- _Peak Grouping Score_ - Peaks are assigned a grouping score to determine whether they should be grouped together. There are two formulae for grouping score calculation:
+- _Peak Grouping Score_ - Peaks are assigned a grouping score to determine whether they should be grouped together. There are two formulas for grouping score calculation:
 a) score = 1.0/((distX*A)+0.01)/((distY*B)+0.01)*(C*overlap)
 b) score = 1.0/((distX*A)+0.01)/((distY*B)+0.01)
 
@@ -104,6 +104,7 @@ b) Intensity difference or DistY- Difference in intensity between peaks under co
 c) Overlap- Fraction of RT overlap between the peaks under comparison. Greater overlap accounts for a higher score. 
 
 - _Consider Overlap_- Uncheck this box to calculate grouping score without overlap. 
+
 Sliders are provided to adjust the weights attached to each of the three parameters. 
 
 #### Group Rank
@@ -130,19 +131,19 @@ iii) dRT or RT difference- Difference between expected RT and group mean RT.
 
 ### 2. Load Sample Files 
 
-Load ![](https://user-images.githubusercontent.com/28925846/29509582-5c19b986-8676-11e7-9919-0d17ed00a01f.png "Load samples") sample files into ElMaven and click on _Show Samples Widget_ ![](https://user-images.githubusercontent.com/28925846/29509592-61a2d91e-8676-11e7-9873-5423566f0dce.png "Show samples") on the widget bar to show/hide the project space. Blanks will not show up in the sample list if the file names start with 'blan' or 'blank'. You can also select sample files and set them as blanks as depicted below. 
+Load ![](https://user-images.githubusercontent.com/28925846/29509582-5c19b986-8676-11e7-9919-0d17ed00a01f.png "Load samples") sample files into ElMaven and click on _Show Samples Widget_ ![](https://user-images.githubusercontent.com/28925846/29509592-61a2d91e-8676-11e7-9873-5423566f0dce.png "Show samples") on the widget bar to show/hide the project space. Blanks will not show up in the sample list if the file names start with 'blan' or 'blank'. User can also select sample files and set them as blanks as depicted below. 
 
 ![](https://user-images.githubusercontent.com/28925846/29772956-baffd280-8c18-11e7-9229-e1eca977ee4c.png "Setting blanks")  
 
 There are three columns in the project space:
-- _Sample_: This column has the sample name and the random color assigned to the sample. You can double-click the sample name to change the color.
-- _Set_: The set column holds the cohort name for every sample. You can upload a meta file ![](https://user-images.githubusercontent.com/28925846/29509800-0e02c80e-8677-11e7-8546-8991c1bc210e.png "load meta") with sample and set names in a comma separated file (.csv) or double-click to edit.
+- _Sample_: This column has the sample name and the random color assigned to the sample. Double-click the sample name to change the color.
+- _Set_: The set column holds the cohort name for every sample. User may upload a meta file ![](https://user-images.githubusercontent.com/28925846/29509800-0e02c80e-8677-11e7-8546-8991c1bc210e.png "load meta") with sample and set names in a comma separated file (.csv) or double-click to edit.
 - _Scaling_: This column holds the normalization constant for every sample. For example, all intensities in a sample will be halved if the constant is two. This is done to normalize data if sample volumes are different.
 
 ### 3. Load Reference File  
 ![](https://user-images.githubusercontent.com/28925846/29772955-bafcf4fc-8c18-11e7-861c-7214a750c5f3.png "Reference File")
 
-Reference file contains a list of metabolites and their properties that are used for peak detection. This is a comma separated (.csv) or tab separated (.tab) file with compound name, id, formula, mass, expected retention time and category. It is preferable but not necessary to have retention time information in the reference file but either mass or formula is required. In case both mass and formula are provided, formula will be used to calculate the m/z. Click on the _Show Compounds Widget_ on the widget toolbar to view the compounds panel. You can upload a new reference file or use any of the default files loaded on start-up.
+Reference file contains a list of metabolites and their properties that are used for peak detection. This is a comma separated (.csv) or tab separated (.tab) file with compound name, id, formula, mass, expected retention time and category. It is preferable but not necessary to have retention time information in the reference file but either mass or formula is required. In case both mass and formula are provided, formula will be used to calculate the m/z. Click on the _Show Compounds Widget_ on the widget toolbar to view the compounds panel. User may upload a new reference file or use any of the default files loaded on start-up.
 
 ![](https://user-images.githubusercontent.com/28925846/29772957-bb006dc6-8c18-11e7-9a52-0e8b5cf323e8.png "Compounds panel")  
 
@@ -156,8 +157,8 @@ Click on the _Align_ button ![](https://user-images.githubusercontent.com/289258
 
 The first panel in Alignment options is for Group Selection criteria. 'Group' here refers to a set of peaks across samples that is annotated as a particular ion.  
 
-- _Group must contain at least [X] good peaks_ : The value of x is set to filter out groups that do not have at least x good peaks from the alignment process. As there is only one peak per sample for a group, this value should not exceed the number of samples in your project. This option allows you to discard groups with very few good peaks under the assumption that those could be stray peaks.
-- _Limit total number of groups in alignment to_ : You can change the number of groups being used for alignment in case there are too many groups detected after the peak detection process. 
+- _Group must contain at least [X] good peaks_ : The value of x is set to filter out groups that do not have at least x good peaks from the alignment process. As there is only one peak per sample for a group, this value should not exceed the number of samples in your project. This option allows the user to discard groups with very few good peaks under the assumption that those could be stray peaks.
+- _Limit total number of groups in alignment to_ : User can change the number of groups being used for alignment in case there are too many groups detected after the peak detection process. 
 - _Peak Grouping Window_ : This value controls the number of scans required to get the most accurate peaks. Enter a high number if the reproducibility is low to ensure best results.  
 
 The next panel is for _Peak Selection_ settings:
@@ -168,7 +169,7 @@ The next panel is for _Peak Selection_ settings:
 - _Peak Detection Algorithm_ : Select the _Compound Database Search_ algorithm and then choose an appropriate database from the next drop-down menu.
 
 The _Alignment Algorithm_ panel provides the following options:
-- _Alignment Algorithm_ : You can choose between two alignment algorithms available in ElMaven- Poly fit and Loess fit. Loess fit has been released as a beta feature for now.
+- _Alignment Algorithm_ : There are alignment algorithms available in ElMaven- Poly fit and Loess fit. Loess fit has been released as a beta feature for now.
 - _Maximum number of Iterations_ : This parameter is only required for Poly fit algorithm. Enter the number of times ElMaven should fit a model to the data in order to align it. 
 - _Polynomial Degree_ : This is the degree of the non-linear model we are trying to fit. Recommended settings are entered by default. 
 
@@ -189,7 +190,7 @@ ElMaven provides three visualizations for alignment analysis.
 
 ![](https://user-images.githubusercontent.com/28925846/29772952-ba8b43d4-8c18-11e7-852d-34db2bf20ac6.png)
 
-The above graphs give a clear indication of how aligned/misaligned the peaks are. You can run alignment again with different parameters if required (or with a different algorithm).
+The above graphs give a clear indication of how aligned/misaligned the peaks are. User may run alignment again with different parameters if required (or with a different algorithm).
 
 ### 5. Peak Detection  
 
@@ -200,27 +201,27 @@ There are 3 tabs for setting Peak Detection parameters:
 #### Feature Detection Selection
 ![](https://user-images.githubusercontent.com/28925846/29773647-f8a92dea-8c1b-11e7-8bab-65733fa07fd4.png "Feature Detection Selection")  
 
-Let us look at the first panel here:
+First panel has the following parameters:
 
 **Automated Feature Detection**- This is one of the two strategies for finding peaks. Automated search creates thousands of mass slices across the whole m/z and retention time space to find all peaks present in the sample. This strategy is used when looking for new/unknown metabolites in the samples.
 
 - Mass Domain Resolution- This value defines the m/z range of every mass slice in parts per million
 - Time Domain Resolution- This value defines the scan range (or retention time range) of every mass slice
-- Limit Mass Range- You can limit the automated search to a range of m/z according to your requirements
-- Limit Time Range- You can limit the automated search to a retention time range according to your requirements
+- Limit Mass Range- User can limit the automated search to a range of m/z according to their requirements
+- Limit Time Range- User can limit the automated search to a retention time range according to their requirements
 
 **Compound Database Search**- Database search is used to search for compounds listed in the reference file using their m/z information. For better accuracy, retention time information can also be used for the search. 
 
 - Select database- Select a desired reference file for the search from the drop-down list
 - EIC Extraction Window- Provide a ppm buffer range to all compound masses. A larger window is useful for processing low resolution data. The window should be smaller for high resolution data to reduce noise.
-- Match Retention time- Enable/disable use of retention time information along with m/z to perform database search. Compounds can have different retention times in every experiment, therefore this option should only be checked if you are using a reference file specific to your experiment. Enter the time buffer in the accompanying box.
-- Limit Number of Reported Groups Per Compound- Multiple groups can be annotated as the same compound, especially when retention time is not taken into consideration for the search. You can set the value to only report X best groups according to their rank. The group rank formula will be discussed later in the tutorial.
+- Match Retention time- Enable/disable use of retention time information along with m/z to perform database search. Compounds can have different retention times in every experiment, therefore this option should only be checked if the reference file is specific to the experiment and the sampled used. Enter the time buffer in the accompanying box.
+- Limit Number of Reported Groups Per Compound- Multiple groups can be annotated as the same compound, especially when retention time is not taken into consideration for the search. User can set the value to only report X best groups according to their rank. The group rank formula will be discussed later in the tutorial.
 
 **Match Fragmentation**- This panel is activated for MS/MS data
 
 **Report Isotopic Peaks**- Check this box to find and report isotopic peaks for labelled data.
 
-To perform peak detection with reference, check the box next to _Compound Database Search_ and choose the appropriate database. The _EIC Extraction Window_ should be set according to the instrument's resolving power. Select the _Match Retention Time_ option if you wish to search for compounds using both the m/z ratio and rt value given in the database. In case you are using a generic database, searching by retention time is not recommended.   
+To perform peak detection with reference, check the box next to _Compound Database Search_ and choose the appropriate database. The _EIC Extraction Window_ should be set according to the instrument's resolving power. Select the _Match Retention Time_ option if you wish to search for compounds using both the m/z ratio and rt value given in the database. In case of a generic database, searching by retention time is not recommended.   
 
 #### Group Filtering  
 ![](https://user-images.githubusercontent.com/28925846/29773646-f89a8786-8c1b-11e7-9347-5dd7ff0ef7bf.png "Group Filtering")
@@ -239,7 +240,7 @@ After grouping is done, groups that do not fulfill the criteria shown above are 
 
 - Peak Classifier Model File- This is the default model that is used by the machine learning algorithm for classifying peaks according to their quality.
 
-Change the settings according to your data and click on _Find Peaks_ to run peak detection. You can also perform peak detection with default values at first and adjust your settings depending on the results.
+Change the settings according to the data and click on _Find Peaks_ to run peak detection. For beginners, performing peak detection with default values at first is recommended. User may then adjust the settings depending on their results.
 
 #### Peak Table
 
