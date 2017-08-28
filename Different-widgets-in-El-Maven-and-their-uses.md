@@ -215,10 +215,37 @@ After grouping is done, groups that do not fulfill the criteria shown above are 
 
 Change the settings according to your data and click on _Find Peaks_ to run peak detection. You can also perform peak detection with default values at first and adjust your settings depending on the results.
 
-#### Peak Picking  
+#### Peak Table
 
 ![]()
 
+Groups information obtained after Peak Detection is stored and displayed in the form of a Peak table with a row representing a group and its corresponding features in columns.
+
+**Peak Table Features**
+Following are the different features/columns in a peak table:
+
+- _#_- is the serial number for a group
+- _ID_- Group ID is assigned according to the search mode used during peak detection. In case of Automated search, groups are named by their m/z and RT values separated by '@' sign. For example, ID for a group with 230.2 m/z and 1.89 RT will be given as '230.2@1.89'. In case of Database search, groups are annotated as a compound from the reference file. For example, 'malate'.
+- _Observed m/z_- is the median m/z of the group.
+- _Expected m/z_- is the m/z value provided in the reference file for the compound represented by the group. This field is populated only in case of Database search.
+- _rt_- is the median RT of the group.
+- _rt delta_- is the difference between expected RT from the reference file and the observed RT. This field is set to -1 in case of Automated Search.
+- _#peaks_- is the number of peaks in the group.
+- _#good_- is the number of good peaks in a group. A good peak is defined as one with its quality score above the defined threshold in Peak Detection dialog.
+- _Max Width_- is the maximum peak width in a group. Peak width is defined as the number of scans over which a peak is spread.
+- _Max AreaTop_- is the maximum peak AreaTop intensity in a group. AreaTop is one of the quantitation types used to represent peak intensity in El Maven. Read more about the different quantitation types [here](). 
+- _Max S/N_- is the maximum peak signal/noise ratio in a group.
+- _Max Quality_- is the maximum peak quality score in a group.
+- _Rank_- is the group rank. The formula and parameters involved have been explained [here]().
+
+**Peak table Menu Bar**
+![]()
+
+Multiple groups can be annotated as the same compound especially when retention time information is not used during Database search. The peak table provides options for filtering, comparing or exporting data from the table. Following are the different menu options available in the peak table:
+
+- _Mark as Good_- is used to manually curate peaks as 'good'. Select a group and click on ![]() to mark it as good. User can also press 'G' on their keyboard for the same. Manual curation has been described [here]().
+- _Mark as Bad_- is used to manually reject peaks by marking them 'bad'. Select a group and click on ![]() to mark it as bad. User can also press 'B' on their keyboard for the same. Manual curation has been described [here]().
+- _Delete Group_- deletes the selected group(s) from the peak table. 
 A new peak table is created after Peak Detection with every row representing one group. Usually, multiple groups are annotated as the same compound based on their m/z when RT information is not available or when samples are misaligned. In the case of misaligned samples, 
 
 There are multiple export options available for storing peak data as shown above. You can either generate a PDF report to save the EIC for every metabolite, export data for a particular group in .csv format, or export the EICs to a Json file. Another option is to export the peak data in .mzroll format that can be directly loaded into ElMaven by clicking on the _Load Samples|Projects|Peaks_ option in the _File_ menu. The _Export Groups to CSV_ option lets you save the 'good'/'bad' labels along with the peak table. You also have the option to filter out rows that have a certain label while exporting the table.
