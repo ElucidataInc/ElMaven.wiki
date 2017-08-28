@@ -16,8 +16,8 @@ msConvert supports the following formats:
 - .wiff format ABSciex
 
 The settings used for msConvert as a GUI tool are captured in the following screenshots:
-![]()
-![]()
+![](https://user-images.githubusercontent.com/31105033/29779451-3b0c590a-8c30-11e7-9af2-43e0aca512da.PNG)
+![](https://user-images.githubusercontent.com/31105033/29779461-3b746464-8c30-11e7-86fb-2d039524ce1c.png)
 
 It is important to note that Zlib compression is enabled by default in msConvert. El-MAVEN in its current form does not support Zlib compression. Make sure to uncheck "Use Zlib compression" box.
 
@@ -26,37 +26,37 @@ It is important to note that Zlib compression is enabled by default in msConvert
 msConvert can convert to an array of different formats but El-MAVEN primarily uses .mzXML and .mzML formats.
 
 ### Launch Maven
-![]()
+![](https://user-images.githubusercontent.com/31105033/29779469-3bde19d6-8c30-11e7-9e21-24c803f050bb.JPG)
 
 ### Set Global Settings
 
 Global Settings can be changed from the Options dialog ![](). You will see different tabs like Instrumentation, File Import, Peak Detection, Isotope Detection etc.
-![]()
+![](https://user-images.githubusercontent.com/31105033/29779452-3b2f8db2-8c30-11e7-9ab7-a0ed577ef473.JPG)
 
 To know more about the functionality of different tabs and their settings, please see [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses). Please be sure to set the desired settings before processing an input file.
 
 ### Load Samples
 
 Go to File in the Menu. Click on Load Samples|Projects|Peaks option in the File menu. Navigate to the folder containing the experimental TIC data, select all .mzXML files and click Open. A loading bar displays the progress at the bottom.
-![]()
+![]((https://user-images.githubusercontent.com/31105033/29779454-3b31519c-8c30-11e7-9a5f-4f2c35380c4a.JPG)
 
 When the samples have loaded, you should see a sample panel on the left side. If it is not displayed automatically, click on the Show Samples Widget button on the toolbar. El-Maven automatically assigns a color to every sample. You can select/deselect any sample by clicking the checkbox on the left of the sample name.
-![]()
+![](https://user-images.githubusercontent.com/31105033/29779455-3b3d85c0-8c30-11e7-89ef-027a7b36bf32.png)
 
 Click on Compounds option in the leftmost menu. Navigate to the folder containing the standard database file, select the appropriate .csv file and click Open.
-![]()
-![]()
+![](https://user-images.githubusercontent.com/31105033/29779456-3b4defbe-8c30-11e7-9aea-666635e64e49.png)
+![](user-images.githubusercontent.com/31105033/29779457-3b5a5c2c-8c30-11e7-9973-f7837259ecc6.png)
 
 ### Compound Database
 
 This is a sample Compound Database:
-![]()
+![](https://user-images.githubusercontent.com/31105033/29779458-3b5f975a-8c30-11e7-81af-39759bc883e8.png)
 
 ### Perform Alignment of the peak Rts
 
 Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak Rts in every sample to correct for this drift and brings the peaks closer to median RT of the group.
 Click on the Align button ![]() and adjust the settings.
-![]()
+![](https://user-images.githubusercontent.com/31105033/29779459-3b64d6fc-8c30-11e7-86d8-41892a011795.png)
 
 For more details on Alignment settings, read this [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
 Click on Align at the bottom.
