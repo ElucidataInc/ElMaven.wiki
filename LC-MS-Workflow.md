@@ -94,27 +94,27 @@ To use manual curation using the compound DB widget, the user has to iterate ove
 ![](https://user-images.githubusercontent.com/31105033/29808058-3af31268-8cb4-11e7-86a3-7ee5371af359.png)
 
 Once on a compound, El-Maven shows the highest ranked group for that M/Z. The user can now choose a group or reject it. There are two ways to do this.
-![](https://user-images.githubusercontent.com/31105033/29808059-3af422c0-8cb4-11e7-9d30-e81247912d4b.png)
 
 In the first workflow, the user needs to double click on the peak group of his choice. This will get the RT line to the median of the group and also add the metabolite to the bookmarks table (as shown in the image below). You can read more about the bookmarks table here.
-![](https://user-images.githubusercontent.com/31105033/29808057-3af1ec76-8cb4-11e7-98e0-db73d80e4639.png)
+![](https://user-images.githubusercontent.com/31105033/29808059-3af422c0-8cb4-11e7-9d30-e81247912d4b.png)
 
 When the user selects the first group she would be asked if she would like to auto-save the state of the application. This feature allows the user to go back to his curated peaks if she so wishes in future.
-![](https://user-images.githubusercontent.com/31105033/29808061-3afa21e8-8cb4-11e7-9fcf-9fba7f8a4021.png)
+![](https://user-images.githubusercontent.com/31105033/29808057-3af1ec76-8cb4-11e7-98e0-db73d80e4639.png)
 
 The other sub-workflow is to mark peaks good or bad from the top of the EIC as shown in the screenshots below.
+![](https://user-images.githubusercontent.com/31105033/29808061-3afa21e8-8cb4-11e7-9fcf-9fba7f8a4021.png)
 ![](https://user-images.githubusercontent.com/31105033/29808062-3afb10f8-8cb4-11e7-8a7d-8afc5e324188.png)
-![](https://user-images.githubusercontent.com/31105033/29808060-3af5beaa-8cb4-11e7-9ee8-b561e96f0baf.png)
+
 Qualifying peaks as good or bad is explained in the next few sections.
-![](https://user-images.githubusercontent.com/31105033/29808065-3b21ffc4-8cb4-11e7-8e4b-921b87dd468a.png)
+![](https://user-images.githubusercontent.com/31105033/29808060-3af5beaa-8cb4-11e7-9ee8-b561e96f0baf.png)
 
 **Automated Peak Curation**
 
 ElMaven can automatically select high intensity and high quality groups. This workflow is called automatic peak curation. To enable this workflow the user has to click on the peak detection widget present in the top left of the window. Upon clicking the widget the user will see the following dialog box.
-![](https://user-images.githubusercontent.com/31105033/29808064-3b211e24-8cb4-11e7-9602-7d1b4246849a.png) 
+![](https://user-images.githubusercontent.com/31105033/29808065-3b21ffc4-8cb4-11e7-8e4b-921b87dd468a.png)
 
 This dialog box is the peak detection widget. You can read more about it here. Upon selecting the most default parameters, the user can click on Find peaks to select the most important peaks. Once the peak detection is completed a peak table shows up on the bottom of the window.
-![](https://user-images.githubusercontent.com/31105033/29779400-116175ae-8c30-11e7-8924-cf44e4dca25c.png)
+![](https://user-images.githubusercontent.com/31105033/29808064-3b211e24-8cb4-11e7-9602-7d1b4246849a.png) 
 
 The user can now iterate over these peaks by marking them as good or bad by clicking on the good or bad buttons present in the peaks table as shown below.
 ![](https://user-images.githubusercontent.com/31105033/29779400-116175ae-8c30-11e7-8924-cf44e4dca25c.png)
