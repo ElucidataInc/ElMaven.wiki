@@ -18,7 +18,7 @@ msConvert supports the following formats:
 The settings used for msConvert as a GUI tool are captured in the following screenshots:
 ![](https://user-images.githubusercontent.com/31105033/29806555-76a41a08-8c7f-11e7-8801-24a47a992118.png)
 
-NOTE: It is important to note that Zlib compression is enabled by default in msConvert. El-MAVEN in its current form does not support Zlib compression. Make sure to uncheck "Use Zlib compression" box.
+NOTE: It is important that Zlib compression is enabled by default in msConvert. El-MAVEN in its current form does not support Zlib compression. Make sure to uncheck "Use Zlib compression" box.
 
 **Output**
 
@@ -177,13 +177,13 @@ On zooming, the user will be able to make a decision on peak quality
 
 ### Exporting data files out of El-Maven
 
-There are multiple export options available for storing marked peak data. You can either generate a PDF report to save the EIC for every metabolite, export data for a particular group in .csv format, or export the EICs to a Json file as shown below.
+There are multiple export options available for storing marked peak data. User can either generate a PDF report to save the EIC for every metabolite, export data for a particular group in .csv format, or export the EICs to a Json file as shown below.
 ![](https://user-images.githubusercontent.com/31105033/29780575-e9373970-8c33-11e7-9807-31d4a06306f3.png)
 
-You can select All, Good, Bad or Selected peaks to export.
+User can select All, Good, Bad or Selected peaks to export.
 ![](https://user-images.githubusercontent.com/31105033/29779468-3bc6e28e-8c30-11e7-9489-2dfca3ef8cae.png)
 
-The Export Groups to CSV option lets you save the 'good'/'bad' labels along with the peak table. You also have the option to filter out rows that have a certain label while exporting the table.
-Another option is to export the peak data in .mzroll format that can be directly loaded into ElMaven by clicking on the Load Samples|Projects|Peaksoption in the File menu. For this, go the File option in the menu bar. Click on 'Save Project'.
+The _Export Groups to CSV_ option lets you save the 'good'/'bad' labels along with the peak table. User also has the option to filter out rows that have a certain label while exporting the table.
+Another option is to export the peak data in .mzroll format that can be directly loaded into ElMaven by clicking on the Load _Samples|Projects|Peaksoption_ in the File menu. For this, user go the File option in the menu bar, and click on 'Save Project'.
 
 ![](https://user-images.githubusercontent.com/31105033/29780576-e93d083c-8c33-11e7-9c44-db900946a36c.png)
