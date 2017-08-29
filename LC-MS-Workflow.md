@@ -16,50 +16,40 @@ msConvert supports the following formats:
 - .wiff format ABSciex
 
 The settings used for msConvert as a GUI tool are captured in the following screenshots:
-![](https://user-images.githubusercontent.com/31105033/29779451-3b0c590a-8c30-11e7-9af2-43e0aca512da.PNG)
-![](https://user-images.githubusercontent.com/31105033/29779461-3b746464-8c30-11e7-86fb-2d039524ce1c.png)
+![](https://user-images.githubusercontent.com/31105033/29806555-76a41a08-8c7f-11e7-8801-24a47a992118.png)
 
-It is important to note that Zlib compression is enabled by default in msConvert. El-MAVEN in its current form does not support Zlib compression. Make sure to uncheck "Use Zlib compression" box.
+NOTE: It is important to note that Zlib compression is enabled by default in msConvert. El-MAVEN in its current form does not support Zlib compression. Make sure to uncheck "Use Zlib compression" box.
 
 **Output**
 
 msConvert can convert to an array of different formats but El-MAVEN primarily uses .mzXML and .mzML formats.
 
 ### Launch Maven
-![](https://user-images.githubusercontent.com/31105033/29779453-3b2fe6d6-8c30-11e7-9b7e-ae95a0952af8.png)
+![](https://user-images.githubusercontent.com/31105033/29806556-76aa79b6-8c7f-11e7-97b0-1c000742698b.JPG)
 
 ### Set Global Settings
 
-Global Settings can be changed from the Options dialog ![](). You will see different tabs like Instrumentation, File Import, Peak Detection, Isotope Detection etc.
+Global Settings can be changed from the Options dialog ![](). User will find different tabs like Instrumentation, File Import, Peak Detection, Isotope Detection etc.
 ![](https://user-images.githubusercontent.com/31105033/29779452-3b2f8db2-8c30-11e7-9ab7-a0ed577ef473.JPG)
 
-To know more about the functionality of different tabs and their settings, please see [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses). Please be sure to set the desired settings before processing an input file.
+To know more about the functionality of different tabs and their settings, user can see the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses). Please be sure to set the desired settings before processing an input file.
 
 ### Load Samples
 
-Go to File in the Menu. Click on Load Samples|Projects|Peaks option in the File menu. Navigate to the folder containing the experimental TIC data, select all .mzXML files and click Open. A loading bar displays the progress at the bottom.
+Go to File in the Menu. Click on _Load Samples|Projects|Peaks_ option in the File menu. Navigate to the folder containing the sample data, select all .mzXML or .mzml files and click Open. A loading bar displays the progress at the bottom.
 ![](https://user-images.githubusercontent.com/31105033/29779454-3b31519c-8c30-11e7-9a5f-4f2c35380c4a.JPG)
 
 When the samples have loaded, you should see a sample panel on the left side. If it is not displayed automatically, click on the Show Samples Widget button on the toolbar. El-Maven automatically assigns a color to every sample. You can select/deselect any sample by clicking the checkbox on the left of the sample name.
 ![](https://user-images.githubusercontent.com/31105033/29779455-3b3d85c0-8c30-11e7-89ef-027a7b36bf32.png)
 
-Click on Compounds option in the leftmost menu. Navigate to the folder containing the standard database file, select the appropriate .csv file and click Open.
+Click on _Compounds_ option in the leftmost menu. Navigate to the folder containing the standard database file, select the appropriate .csv file and click _Open_.
 ![](https://user-images.githubusercontent.com/31105033/29779456-3b4defbe-8c30-11e7-9aea-666635e64e49.png)
 ![](user-images.githubusercontent.com/31105033/29779457-3b5a5c2c-8c30-11e7-9973-f7837259ecc6.png)
 
 ### Compound Database
 
 This is a sample Compound Database:
-![](https://user-images.githubusercontent.com/31105033/29779458-3b5f975a-8c30-11e7-81af-39759bc883e8.png)
-
-### Perform Alignment of the peak Rts
-
-Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak Rts in every sample to correct for this drift and brings the peaks closer to median RT of the group.
-Click on the Align button ![]() and adjust the settings.
-![](https://user-images.githubusercontent.com/31105033/29779459-3b64d6fc-8c30-11e7-86d8-41892a011795.png)
-
-For more details on Alignment settings, read this [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
-Click on Align at the bottom.
+![](https://user-images.githubusercontent.com/31105033/29806679-2cf6b7de-8c80-11e7-95e6-3eb6dcc4caa6.JPG)
 
 **Alignment**
 
@@ -71,22 +61,31 @@ Post-alignment the group appears at the same Rt.
 
 The above graphs give a clear indication of how aligned/misaligned the peaks are. You can run alignment again with different parameters if required (or with a different algorithm).
 
+### Perform Alignment of the peak Rts
+
+Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak Rts in every sample to correct for this drift and brings the peaks closer to median Rt of the group.
+User can click on the Align button ![]() and adjust the settings.
+![](https://user-images.githubusercontent.com/31105033/29779459-3b64d6fc-8c30-11e7-86d8-41892a011795.png)
+
+For more details on Alignment settings, user can read this [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
+Click on _Align_ at the bottom.
+
 ### Perform Peak Detection
 
-Peak detection algorithm pulls the EICs, detects peaks and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Click on the Peaks icon ![]() on the top to open the settings dialog.
+Peak detection algorithm pulls the EICs, detects peaks and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Clicking on the Peaks icon ![]() on the top opens the settings dialog.
 ![](https://user-images.githubusercontent.com/31105033/29779463-3b8a4c0c-8c30-11e7-8e1a-9889f5af305e.png)
 
-Go to tab ‘Feature Detection Selection’. Check on ‘Compound Database Search..’, if not already checked. Set ‘Limit Number of Reported Groups per Compound’ to ‘3 best’. This will give you the best 3 (or less) peaks in any group for a single compound. See image above for reference. Finally, click on ‘Find Peaks’.
+User should go to tab _‘Feature Detection Selection’_. Check on _‘Compound Database Search..’_, if not already checked. Set _‘Limit Number of Reported Groups per Compound’_ to _‘3 best’_. This will give the user the best 3 (or less) peaks in any group for a single compound. See image above for reference. Finally, click on _‘Find Peaks’_.
 ![](https://user-images.githubusercontent.com/31105033/29779464-3b8b3de2-8c30-11e7-8da8-b358867413d3.png)
-
-For more details on Peak Detection settings, read this [Widgets page](https://user-images.githubusercontent.com/31105033/29779465-3b9a6c18-8c30-11e7-84a4-4bc33f6cd006.png).
 
 This will display the extracted ion chromatogram (EIC) with peaks marked by empty circles and a table at the bottom with observed mass/charge (m/z) values, number of peaks, annotations, etc., for different m/z-retention time pairs present across samples.
 ![](https://user-images.githubusercontent.com/31105033/29779466-3bb4d2d8-8c30-11e7-9c4c-9015d977d8c4.png)
 
+For more details on Peak Detection settings, read this [Widgets page](https://user-images.githubusercontent.com/31105033/29779465-3b9a6c18-8c30-11e7-84a4-4bc33f6cd006.png).
+
 ### Peak Curation
 
-There are multiple ways to curate peaks in El-Maven, though, following are the two broad workflows:
+There are multiple ways to curate peaks in El-Maven, though following are the two broad workflows:
 - Manual Peak Curation using Compound DB widget
 - Automated Peak Curation
 
@@ -134,7 +133,7 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 4. A good peak should have standards with varying intensity in a particular fashion (increasing or decreasing).
 5. Quality Control samples give us information about the quality of the data, i.e., it assesses reproducibility and software performance.
 6. If peak groups of a particular metabolite are separated apart (Not aligned well) then we should use stringent alignment parameters to overcome this problem.
-7. For a particular metabolite, let’s say if it has n number of groups, then the group which is much closer to the above guidelines should be selected as good peak. Multiple groups can also be selected in case of ambiguity (if RT information is not provided).
+7. For a particular metabolite, let’s say if it has n number of groups, then the group which is much closer to the above guidelines should be selected as good peak. Multiple groups can also be selected in case of ambiguity (if Rt information is not provided).
 
 **A good peak would look similar to the following peaks:**
 ![](https://user-images.githubusercontent.com/31105033/29779466-3bb4d2d8-8c30-11e7-9c4c-9015d977d8c4.png)
@@ -162,10 +161,19 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 ![](https://user-images.githubusercontent.com/31105033/29805578-1e11de8e-8c7a-11e7-8b3f-a01d60422534.JPG)
 
 5. This is a noisy peak. There are no clear peaks. The X-axis is crowded. The peak shape is sharp, triangular, or line-like.
-![](https://user-images.githubusercontent.com/31105033/29805580-1e13fdd6-8c7a-11e7-9e56-08574b5f7290.JPG)                                                                  
+![](https://user-images.githubusercontent.com/31105033/29805580-1e13fdd6-8c7a-11e7-9e56-08574b5f7290.JPG)
+Another noisy peak:
+![](https://user-images.githubusercontent.com/31105033/29805824-804ed1fa-8c7b-11e7-8ea2-a6d0894044cf.JPG)                                                                
 
 6. The peak doesn’t have a Gaussian shape, is a little noisy, but the intensity bar plots look good. This is an ambiguous case. The user can mark all such peaks as good, and can review all ambiguous peaks later in the process.
 ![](https://user-images.githubusercontent.com/31105033/29805583-1e14c41e-8c7a-11e7-8c96-045c9d143232.JPG)
+
+7. For low intensity groups like this:
+![](https://user-images.githubusercontent.com/31105033/29805586-1e2a11ca-8c7a-11e7-8688-accd599b052e.JPG)
+Use the cursor to select the area of the peak as shown below
+![](https://user-images.githubusercontent.com/31105033/29805587-1e2cca8c-8c7a-11e7-936c-c7de9cdfdd32.JPG)
+On zooming, the user will be able to make a decision on peak quality
+![](https://user-images.githubusercontent.com/31105033/29805585-1e276754-8c7a-11e7-98ef-8cd40416f27d.JPG)
 
 
 ### Exporting data files out of El-Maven
