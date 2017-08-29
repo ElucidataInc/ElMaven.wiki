@@ -53,7 +53,7 @@ This is a sample Compound Database:
 **Alignment**
 
 UTP Group before alignment has peaks at seemingly different Rts.
-![](https://user-images.githubusercontent.com/31105033/29779459-3b64d6fc-8c30-11e7-86d8-41892a011795.png)
+![]()
 
 Post-alignment the group appears at the same Rt.
 ![](https://user-images.githubusercontent.com/31105033/29779460-3b6dc8b6-8c30-11e7-83a0-836febc48136.png)
