@@ -136,15 +136,37 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 6. If peak groups of a particular metabolite are separated apart (Not aligned well) then we should use stringent alignment parameters to overcome this problem.
 7. For a particular metabolite, let’s say if it has n number of groups, then the group which is much closer to the above guidelines should be selected as good peak. Multiple groups can also be selected in case of ambiguity (if RT information is not provided).
 
-**A good peak would look similar to the following peak:**
+**A good peak would look similar to the following peaks:**
 ![](https://user-images.githubusercontent.com/31105033/29779466-3bb4d2d8-8c30-11e7-9c4c-9015d977d8c4.png)
+![]()
 
 - Gaussian shape
 - Perfect grouping, narrow Rt
 - Good sample intensities
 - Low blank intensities
 - QCs look good
-- An observable trend in intensity bars of standards, as well as samples.
+- An observable trend in intensity bars of standards, as well as samples. 
+
+## Some examples of bad peaks:
+
+1. The sample intensities are too low (near noise level), and the shape is poor. Sample intensities are in the range of 10^2, QC intensities are in the range of 10^4.
+![]()
+
+2. The blank intensity bars are higher than all the sample intensities in the following peak. This peak is most likely noise.
+![]()
+
+3. This one is a bad peak, but it could have been a good one with improved alignment and grouping.
+![]()
+
+4. Many sample intensities are missing in this group.
+![]()
+
+5. This is a noisy peak. There are no clear peaks. The X-axis is crowded. The peak shape is sharp, triangular, or line-like.
+![](                                                                  
+
+6. The peak doesn’t have a Gaussian shape, is a little noisy, but the intensity bar plots look good. This is an ambiguous case. The user can mark all such peaks as good, and can review all ambiguous peaks later in the process.
+![]()
+
 
 ### Exporting data files out of El-Maven
 
