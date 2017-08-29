@@ -76,8 +76,10 @@ Post-alignment:
 
 The difference in Rt deviation from median Rt is clearly visible in the above images. User can run alignment again with different parameters if required (or with a different algorithm). Further details on Alignment settings are available on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
 
-### Grouping parameters
+### Peak Grouping
 
+Grouping parameters can be changed from the Options button ![]()
+![](https://user-images.githubusercontent.com/31105033/29818505-29a51bda-8cac-11e7-90e4-3c203e550701.JPG)
 
 
 ### Perform Peak Detection
