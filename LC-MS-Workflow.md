@@ -43,8 +43,7 @@ When the samples have loaded, you should see a sample panel on the left side. If
 ![](https://user-images.githubusercontent.com/31105033/29779455-3b3d85c0-8c30-11e7-89ef-027a7b36bf32.png)
 
 Click on _Compounds_ option in the leftmost menu. Navigate to the folder containing the standard database file, select the appropriate .csv file and click _Open_.
-![](https://user-images.githubusercontent.com/31105033/29779456-3b4defbe-8c30-11e7-9aea-666635e64e49.png)
-![](user-images.githubusercontent.com/31105033/29779457-3b5a5c2c-8c30-11e7-9973-f7837259ecc6.png)
+![](https://user-images.githubusercontent.com/31105033/29807262-b271e616-8c82-11e7-9136-43020c18a2fa.JPG)
 
 ### Compound Database
 
