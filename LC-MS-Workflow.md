@@ -55,11 +55,6 @@ This is a sample Compound Database:
 UTP Group before alignment has peaks at seemingly different Rts.
 ![](https://user-images.githubusercontent.com/31105033/29779460-3b6dc8b6-8c30-11e7-83a0-836febc48136.png)
 
-Post-alignment the group appears at the same Rt.
-![](https://user-images.githubusercontent.com/31105033/29779462-3b772a64-8c30-11e7-9113-a7682f42d9b2.png)
-
-The above graphs give a clear indication of how aligned/misaligned the peaks are. You can run alignment again with different parameters if required (or with a different algorithm).
-
 ### Perform Alignment of the peak Rts
 
 Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak Rts in every sample to correct for this drift and brings the peaks closer to median Rt of the group.
@@ -68,6 +63,11 @@ User can click on the Align button ![]() and adjust the settings.
 
 For more details on Alignment settings, user can read this [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
 Click on _Align_ at the bottom.
+
+Post-alignment the group appears at the same Rt.
+![](https://user-images.githubusercontent.com/31105033/29779462-3b772a64-8c30-11e7-9113-a7682f42d9b2.png)
+
+The above graphs give a clear indication of how aligned/misaligned the peaks are. You can run alignment again with different parameters if required (or with a different algorithm).
 
 ### Perform Peak Detection
 
@@ -181,7 +181,7 @@ On zooming, the user will be able to make a decision on peak quality
 There are multiple export options available for storing marked peak data. User can either generate a PDF report to save the EIC for every metabolite, export data for a particular group in .csv format, or export the EICs to a Json file as shown below.
 ![](https://user-images.githubusercontent.com/31105033/29780575-e9373970-8c33-11e7-9807-31d4a06306f3.png)
 
-User can select All, Good, Bad or Selected peaks to export.
+User can select _All, Good, Bad or Selected peaks_ to export.
 ![](https://user-images.githubusercontent.com/31105033/29779468-3bc6e28e-8c30-11e7-9489-2dfca3ef8cae.png)
 
 The _Export Groups to CSV_ option lets you save the 'good'/'bad' labels along with the peak table. User also has the option to filter out rows that have a certain label while exporting the table.
