@@ -138,7 +138,7 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 
 **A good peak would look similar to the following peaks:**
 ![](https://user-images.githubusercontent.com/31105033/29779466-3bb4d2d8-8c30-11e7-9c4c-9015d977d8c4.png)
-![]()
+![](https://user-images.githubusercontent.com/31105033/29805584-1e258524-8c7a-11e7-836f-11634cd61287.JPG)
 
 - Gaussian shape
 - Perfect grouping, narrow Rt
@@ -147,25 +147,25 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 - QCs look good
 - An observable trend in intensity bars of standards, as well as samples. 
 
-## Some examples of bad peaks:
+## Some examples of bad peaks are given below:
 
 1. The sample intensities are too low (near noise level), and the shape is poor. Sample intensities are in the range of 10^2, QC intensities are in the range of 10^4.
-![]()
+![](https://user-images.githubusercontent.com/31105033/29805581-1e146f0a-8c7a-11e7-961e-a86fd2b2a0a5.JPG)
 
 2. The blank intensity bars are higher than all the sample intensities in the following peak. This peak is most likely noise.
-![]()
+![](https://user-images.githubusercontent.com/31105033/29805582-1e14bd5c-8c7a-11e7-8970-2323f0bd8340.JPG)
 
 3. This one is a bad peak, but it could have been a good one with improved alignment and grouping.
-![]()
+![](https://user-images.githubusercontent.com/31105033/29805579-1e133ee6-8c7a-11e7-975c-8f336a05b7ec.JPG)
 
 4. Many sample intensities are missing in this group.
-![]()
+![](https://user-images.githubusercontent.com/31105033/29805578-1e11de8e-8c7a-11e7-8b3f-a01d60422534.JPG)
 
 5. This is a noisy peak. There are no clear peaks. The X-axis is crowded. The peak shape is sharp, triangular, or line-like.
-![](                                                                  
+![](https://user-images.githubusercontent.com/31105033/29805580-1e13fdd6-8c7a-11e7-9e56-08574b5f7290.JPG)                                                                  
 
 6. The peak doesn’t have a Gaussian shape, is a little noisy, but the intensity bar plots look good. This is an ambiguous case. The user can mark all such peaks as good, and can review all ambiguous peaks later in the process.
-![]()
+![](https://user-images.githubusercontent.com/31105033/29805583-1e14c41e-8c7a-11e7-8c96-045c9d143232.JPG)
 
 
 ### Exporting data files out of El-Maven
