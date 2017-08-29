@@ -78,9 +78,16 @@ The difference in Rt deviation from median Rt is clearly visible in the above im
 
 ### Peak Grouping
 
+![](https://user-images.githubusercontent.com/21240516/28222406-0183c6d2-68e5-11e7-8e29-514f434491f4.png)
+The peaks that are highlighted (solid circles) belong to one group. The peaks to its left with empty circles belong to another group. The short peaks in the highlighted group are extremely close to the baseline. At the same time, the peaks on the left of the highlighted group come from the same samples as the short highlighted peaks. It is very likely that the non-highlighted peaks have been wrongly classified as a separate group because of high weightage given to difference in Rt range in calculating the _group score_. Grouping parameters such as difference in RT, intensities and extent of overlap can be adjusted for better grouping.
+
 Grouping parameters can be changed from the Options button ![]()
 ![](https://user-images.githubusercontent.com/31105033/29818505-29a51bda-8cac-11e7-90e4-3c203e550701.JPG)
 
+Group score is formulated in a way that a large difference in RT or intensity decreases the chance of two peaks being grouped together whereas larger extent of overlap increases the likelihood of the peaks being grouped together.
+
+With this in mind the parameter weightages can be increased or decreased to alter peak grouping.
+![](https://user-images.githubusercontent.com/21240516/28223065-8959ab38-68e7-11e7-8f44-cfef38840111.png)
 
 ### Perform Peak Detection
 
