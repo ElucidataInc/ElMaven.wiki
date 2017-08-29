@@ -106,18 +106,19 @@ The other sub-workflow is to mark peaks good or bad from the top of the EIC as s
 ![](https://user-images.githubusercontent.com/31105033/29808062-3afb10f8-8cb4-11e7-8a7d-8afc5e324188.png)
 
 Qualifying peaks as good or bad is explained in the next few sections.
-![](https://user-images.githubusercontent.com/31105033/29808060-3af5beaa-8cb4-11e7-9ee8-b561e96f0baf.png)
+
 
 **Automated Peak Curation**
 
 ElMaven can automatically select high intensity and high quality groups. This workflow is called automatic peak curation. To enable this workflow the user has to click on the peak detection widget present in the top left of the window. Upon clicking the widget the user will see the following dialog box.
+![](https://user-images.githubusercontent.com/31105033/29808060-3af5beaa-8cb4-11e7-9ee8-b561e96f0baf.png)
+
+
+This dialog box is the peak detection widget. You can read more about it here. Upon selecting the most default parameters, the user can click on _Find peaks_ to select the most important peaks. Once the peak detection is completed a peak table shows up on the bottom of the window.
 ![](https://user-images.githubusercontent.com/31105033/29808065-3b21ffc4-8cb4-11e7-8e4b-921b87dd468a.png)
 
-This dialog box is the peak detection widget. You can read more about it here. Upon selecting the most default parameters, the user can click on Find peaks to select the most important peaks. Once the peak detection is completed a peak table shows up on the bottom of the window.
-![](https://user-images.githubusercontent.com/31105033/29808064-3b211e24-8cb4-11e7-9602-7d1b4246849a.png) 
-
 The user can now iterate over these peaks by marking them as good or bad by clicking on the good or bad buttons present in the peaks table as shown below.
-![](https://user-images.githubusercontent.com/31105033/29779400-116175ae-8c30-11e7-8924-cf44e4dca25c.png)
+![](https://user-images.githubusercontent.com/31105033/29808064-3b211e24-8cb4-11e7-9602-7d1b4246849a.png)
 ![](https://user-images.githubusercontent.com/31105033/29808063-3b1e5e96-8cb4-11e7-901a-f8e1e41d11fa.png)
 
 ### Guidelines for Peak Picking
