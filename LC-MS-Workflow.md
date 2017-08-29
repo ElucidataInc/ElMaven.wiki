@@ -50,31 +50,32 @@ User can click on _Compounds_ option in the leftmost menu, navigate to the folde
 This is a sample Compound Database:
 ![](https://user-images.githubusercontent.com/31105033/29806679-2cf6b7de-8c80-11e7-95e6-3eb6dcc4caa6.JPG)
 
-**Alignment**
-
-UTP Group before alignment has peaks at seemingly different Rts.
-![](https://user-images.githubusercontent.com/31105033/29779460-3b6dc8b6-8c30-11e7-83a0-836febc48136.png)
-
-### Perform Alignment of the peak Rts
+### Alignment
 
 Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak Rts in every sample to correct for this drift and brings the peaks closer to median Rt of the group.
-User can click on the Align button ![]() and adjust the settings.
+
+![](https://user-images.githubusercontent.com/31105033/29779460-3b6dc8b6-8c30-11e7-83a0-836febc48136.png)
+
+In the above image, EIC for a UTP group is displayed. If the samples were aligned, all peaks would lie at the same RT. Since this is not the case the samples need to be aligned.
+
+**Perform Alignment**
+
+Alignment settings can be adjusted using the Align button ![]().
 ![](https://user-images.githubusercontent.com/31105033/29779459-3b64d6fc-8c30-11e7-86d8-41892a011795.png)
 
-For more details on Alignment settings, user can read this [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
-Click on _Align_ at the bottom.
-
-Post-alignment the group appears at the same Rt.
+Post-alignment the peaks in the group should appear closer to the median Rt of the group.
 ![](https://user-images.githubusercontent.com/31105033/29779462-3b772a64-8c30-11e7-9113-a7682f42d9b2.png)
 
-The above graphs give a clear indication of how aligned/misaligned the peaks are. User can run alignment again with different parameters if required (or with a different algorithm).
+
+
+The above graphs give a clear indication of how aligned/misaligned the peaks are. User can run alignment again with different parameters if required (or with a different algorithm). Further details on Alignment settings are available on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
 
 ### Perform Peak Detection
 
-Peak detection algorithm pulls the EICs, detects peaks and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Clicking on the Peaks icon ![]() on the top opens the settings dialog.
+Peak detection algorithm pulls the EICs, detects peaks, and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Clicking the _Peaks_ icon ![]() on the top opens the settings dialog.
 ![](https://user-images.githubusercontent.com/31105033/29779463-3b8a4c0c-8c30-11e7-8e1a-9889f5af305e.png)
 
-User should go to tab _‘Feature Detection Selection’_. Check on _‘Compound Database Search..’_, if not already checked. Set _‘Limit Number of Reported Groups per Compound’_ to _‘3 best’_. This will give the user the best 3 (or less) peaks in any group for a single compound. See image above for reference. Finally, click on _‘Find Peaks’_.
+User can go to tab _‘Feature Detection Selection’_. Check on _‘Compound Database Search..’_, if not already checked. Set _‘Limit Number of Reported Groups per Compound’_ to _‘10 best’_. This will give the best 10 (or less) peaks in any group for a single compound. See image above for reference. Finally, click on _‘Find Peaks’_.
 ![](https://user-images.githubusercontent.com/31105033/29779464-3b8b3de2-8c30-11e7-8da8-b358867413d3.png)
 
 This will display the extracted ion chromatogram (EIC) with peaks marked by empty circles and a table at the bottom with observed mass/charge (m/z) values, number of peaks, annotations, etc., for different m/z-retention time pairs present across samples.
