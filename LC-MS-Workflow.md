@@ -1,4 +1,4 @@
-This guide will help you process LC/MS data files through El-Maven.
+This is a tutorial for processing LC/MS data files through El-Maven.
 
 ### Convert files to mzml/mzxml format using msConvert
 
@@ -39,7 +39,7 @@ To know more about the functionality of different tabs and their settings, user 
 User can go to File in the Menu, click on _Load Samples|Projects|Peaks_ option in the File menu. Then navigate to the folder containing the sample data, select all .mzXML or .mzml files and click Open. A loading bar displays the progress at the bottom.
 ![](https://user-images.githubusercontent.com/31105033/29779454-3b31519c-8c30-11e7-9a5f-4f2c35380c4a.JPG)
 
-When the samples have loaded, you should see a sample panel on the left side. If it is not displayed automatically, click on the Show Samples Widget button on the toolbar. El-Maven automatically assigns a color to every sample. You can select/deselect any sample by clicking the checkbox on the left of the sample name.
+When the samples have loaded, user should see a sample panel on the left side. If it is not displayed automatically, click on the Show Samples Widget button on the toolbar. El-Maven automatically assigns a color to every sample. User can select/deselect any sample by clicking the checkbox on the left of the sample name.
 ![](https://user-images.githubusercontent.com/31105033/29779455-3b3d85c0-8c30-11e7-89ef-027a7b36bf32.png)
 
 User can click on _Compounds_ option in the leftmost menu, navigate to the folder containing the standard database file, select the appropriate .csv file and click _Open_.
@@ -67,7 +67,7 @@ Click on _Align_ at the bottom.
 Post-alignment the group appears at the same Rt.
 ![](https://user-images.githubusercontent.com/31105033/29779462-3b772a64-8c30-11e7-9113-a7682f42d9b2.png)
 
-The above graphs give a clear indication of how aligned/misaligned the peaks are. You can run alignment again with different parameters if required (or with a different algorithm).
+The above graphs give a clear indication of how aligned/misaligned the peaks are. User can run alignment again with different parameters if required (or with a different algorithm).
 
 ### Perform Peak Detection
 
@@ -95,7 +95,7 @@ To use manual curation using the compound DB widget, the user has to iterate ove
 
 Once on a compound, El-Maven shows the highest ranked group for that M/Z. The user can now choose a group or reject it. There are two ways to do this.
 
-In the first workflow, the user needs to double click on the peak group of his choice. This will get the RT line to the median of the group and also add the metabolite to the bookmarks table (as shown in the image below). You can read more about the bookmarks table here.
+In the first workflow, the user needs to double click on the peak group of his choice. This will get the RT line to the median of the group and also add the metabolite to the bookmarks table (as shown in the image below). User can read more about the bookmarks table here.
 ![](https://user-images.githubusercontent.com/31105033/29808059-3af422c0-8cb4-11e7-9d30-e81247912d4b.png)
 
 When the user selects the first group she would be asked if she would like to auto-save the state of the application. This feature allows the user to go back to his curated peaks if she so wishes in future.
@@ -114,7 +114,7 @@ ElMaven can automatically select high intensity and high quality groups. This wo
 ![](https://user-images.githubusercontent.com/31105033/29808060-3af5beaa-8cb4-11e7-9ee8-b561e96f0baf.png)
 
 
-This dialog box is the peak detection widget. You can read more about it here. Upon selecting the most default parameters, the user can click on _Find peaks_ to select the most important peaks. Once the peak detection is completed a peak table shows up on the bottom of the window.
+This dialog box is the peak detection widget. The user can read more about it here. Upon selecting the most default parameters, the user can click on _Find peaks_ to select the most important peaks. Once the peak detection is completed a peak table shows up on the bottom of the window.
 ![](https://user-images.githubusercontent.com/31105033/29808065-3b21ffc4-8cb4-11e7-8e4b-921b87dd468a.png)
 
 The user can now iterate over these peaks by marking them as good or bad by clicking on the good or bad buttons present in the peaks table as shown below.
@@ -184,7 +184,7 @@ There are multiple export options available for storing marked peak data. User c
 User can select _All, Good, Bad or Selected peaks_ to export.
 ![](https://user-images.githubusercontent.com/31105033/29779468-3bc6e28e-8c30-11e7-9489-2dfca3ef8cae.png)
 
-The _Export Groups to CSV_ option lets you save the 'good'/'bad' labels along with the peak table. User also has the option to filter out rows that have a certain label while exporting the table.
+The _Export Groups to CSV_ option lets the user save the 'good'/'bad' labels along with the peak table. User also has the option to filter out rows that have a certain label while exporting the table.
 Another option is to export the peak data in .mzroll format that can be directly loaded into ElMaven by clicking on the Load _Samples|Projects|Peaksoption_ in the File menu. For this, user go the File option in the menu bar, and click on 'Save Project'.
 
 ![](https://user-images.githubusercontent.com/31105033/29780576-e93d083c-8c33-11e7-9c44-db900946a36c.png)
