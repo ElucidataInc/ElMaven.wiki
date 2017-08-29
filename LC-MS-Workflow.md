@@ -57,18 +57,28 @@ Prolonged use of the LC column can lead to a drift in retention time across samp
 ![](https://user-images.githubusercontent.com/31105033/29779460-3b6dc8b6-8c30-11e7-83a0-836febc48136.png)
 
 In the above image, EIC for a UTP group is displayed. If the samples were aligned, all peaks would lie at the same RT. Since this is not the case the samples need to be aligned.
-
+ 
 **Perform Alignment**
 
-Alignment settings can be adjusted using the Align button ![]().
+Alignment settings can be adjusted using the Align button ![](). This example was aligned with _Loess fit_ algorithm with default parameters.
 ![](https://user-images.githubusercontent.com/31105033/29779459-3b64d6fc-8c30-11e7-86d8-41892a011795.png)
 
 Post-alignment the peaks in the group should appear closer to the median Rt of the group.
 ![](https://user-images.githubusercontent.com/31105033/29779462-3b772a64-8c30-11e7-9113-a7682f42d9b2.png)
 
+The alignment visualization ![]() helps judge the extent of deviation from median Rt.
+
+Pre-alignment:
+![](https://user-images.githubusercontent.com/31105033/29817378-4ab73876-8ca7-11e7-9ccc-51cddf7675d9.JPG)
+
+Post-alignment:
+![](https://user-images.githubusercontent.com/31105033/29817379-4ab90a70-8ca7-11e7-987c-53990b5e265d.JPG)
+
+The difference in Rt deviation from median Rt is clearly visible in the above images. User can run alignment again with different parameters if required (or with a different algorithm). Further details on Alignment settings are available on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
+
+### Grouping parameters
 
 
-The above graphs give a clear indication of how aligned/misaligned the peaks are. User can run alignment again with different parameters if required (or with a different algorithm). Further details on Alignment settings are available on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
 
 ### Perform Peak Detection
 
