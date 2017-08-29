@@ -36,13 +36,13 @@ To know more about the functionality of different tabs and their settings, user 
 
 ### Load Samples
 
-Go to File in the Menu. Click on _Load Samples|Projects|Peaks_ option in the File menu. Navigate to the folder containing the sample data, select all .mzXML or .mzml files and click Open. A loading bar displays the progress at the bottom.
+User can go to File in the Menu, click on _Load Samples|Projects|Peaks_ option in the File menu. Then navigate to the folder containing the sample data, select all .mzXML or .mzml files and click Open. A loading bar displays the progress at the bottom.
 ![](https://user-images.githubusercontent.com/31105033/29779454-3b31519c-8c30-11e7-9a5f-4f2c35380c4a.JPG)
 
 When the samples have loaded, you should see a sample panel on the left side. If it is not displayed automatically, click on the Show Samples Widget button on the toolbar. El-Maven automatically assigns a color to every sample. You can select/deselect any sample by clicking the checkbox on the left of the sample name.
 ![](https://user-images.githubusercontent.com/31105033/29779455-3b3d85c0-8c30-11e7-89ef-027a7b36bf32.png)
 
-Click on _Compounds_ option in the leftmost menu. Navigate to the folder containing the standard database file, select the appropriate .csv file and click _Open_.
+User can click on _Compounds_ option in the leftmost menu, navigate to the folder containing the standard database file, select the appropriate .csv file and click _Open_.
 ![](https://user-images.githubusercontent.com/31105033/29807262-b271e616-8c82-11e7-9136-43020c18a2fa.JPG)
 
 ### Compound Database
@@ -53,10 +53,10 @@ This is a sample Compound Database:
 **Alignment**
 
 UTP Group before alignment has peaks at seemingly different Rts.
-![](https://user-images.githubusercontent.com/31105033/29807776-f4aaa34a-8c84-11e7-81e8-9fcecf91675b.JPG)
+![](https://user-images.githubusercontent.com/31105033/29779460-3b6dc8b6-8c30-11e7-83a0-836febc48136.png)
 
 Post-alignment the group appears at the same Rt.
-![](https://user-images.githubusercontent.com/31105033/29779460-3b6dc8b6-8c30-11e7-83a0-836febc48136.png)
+![](https://user-images.githubusercontent.com/31105033/29779462-3b772a64-8c30-11e7-9113-a7682f42d9b2.png)
 
 The above graphs give a clear indication of how aligned/misaligned the peaks are. You can run alignment again with different parameters if required (or with a different algorithm).
 
