@@ -25,12 +25,12 @@ NOTE: It is important to note that Zlib compression is enabled by default in msC
 msConvert can convert to an array of different formats but El-MAVEN primarily uses .mzXML and .mzML formats.
 
 ### Launch Maven
-![](https://user-images.githubusercontent.com/31105033/29806556-76aa79b6-8c7f-11e7-97b0-1c000742698b.JPG)
+![](https://user-images.githubusercontent.com/31105033/29807145-1c7de60a-8c82-11e7-86c1-f53d8c6f308c.JPG)
 
 ### Set Global Settings
 
 Global Settings can be changed from the Options dialog ![](). User will find different tabs like Instrumentation, File Import, Peak Detection, Isotope Detection etc.
-![](https://user-images.githubusercontent.com/31105033/29779452-3b2f8db2-8c30-11e7-9ab7-a0ed577ef473.JPG)
+![](https://user-images.githubusercontent.com/31105033/29807196-5be60dd6-8c82-11e7-8280-dd0071ddc5e8.JPG)
 
 To know more about the functionality of different tabs and their settings, user can see the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses). Please be sure to set the desired settings before processing an input file.
 
