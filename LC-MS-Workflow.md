@@ -1,4 +1,4 @@
-This is a tutorial for processing LC/MS data files through El-Maven.
+This is a tutorial for processing LC/MS data files through ElMaven.
 
 ### Convert files to mzml/mzxml format using msConvert
 
@@ -18,11 +18,11 @@ msConvert supports the following formats:
 The settings used for msConvert as a GUI tool are captured in the following screenshots:
 ![](https://user-images.githubusercontent.com/31105033/29806555-76a41a08-8c7f-11e7-8801-24a47a992118.png)
 
-NOTE: It is important that Zlib compression is enabled by default in msConvert. El-MAVEN in its current form does not support Zlib compression. Make sure to uncheck "Use Zlib compression" box.
+NOTE: It is important that Zlib compression is enabled by default in msConvert. ElMAVEN in its current form does not support Zlib compression. Make sure to uncheck "Use Zlib compression" box.
 
 **Output**
 
-msConvert can convert to an array of different formats but El-MAVEN primarily uses .mzXML and .mzML formats.
+msConvert can convert to an array of different formats but ElMaven primarily uses .mzXML and .mzML formats.
 
 ### Launch Maven
 ![](https://user-images.githubusercontent.com/31105033/29807145-1c7de60a-8c82-11e7-86c1-f53d8c6f308c.JPG)
@@ -39,7 +39,7 @@ To know more about the functionality of different tabs and their settings, user 
 User can go to File in the Menu, click on _Load Samples|Projects|Peaks_ option in the File menu. Then navigate to the folder containing the sample data, select all .mzXML or .mzml files and click Open. A loading bar displays the progress at the bottom.
 ![](https://user-images.githubusercontent.com/31105033/29779454-3b31519c-8c30-11e7-9a5f-4f2c35380c4a.JPG)
 
-When the samples have loaded, user should see a sample panel on the left side. If it is not displayed automatically, click on the Show Samples Widget button on the toolbar. El-Maven automatically assigns a color to every sample. User can select/deselect any sample by clicking the checkbox on the left of the sample name.
+When the samples have loaded, user should see a sample panel on the left side. If it is not displayed automatically, click on the Show Samples Widget button on the toolbar. ElMaven automatically assigns a color to every sample. User can select/deselect any sample by clicking the checkbox on the left of the sample name.
 ![](https://user-images.githubusercontent.com/31105033/29779455-3b3d85c0-8c30-11e7-89ef-027a7b36bf32.png)
 
 User can click on _Compounds_ option in the leftmost menu, navigate to the folder containing the standard database file, select the appropriate .csv file and click _Open_.
@@ -83,7 +83,7 @@ Pre-alignment, the peaks were considerably scattered while the aligned peaks lie
 
 ### Peak Grouping
 
-Peak grouping is an integral part of the El-MAVEN workflow that categorizes all detected peaks into groups on the basis of certain user-controlled parameters. A group score is calculated for every peak during the process. The formula for this score takes into account the difference in Rt and intensities between peaks (smaller difference leads to a better score) and any existing overlap between them (higher extent of overlap leads to better score). All three parameters have certain weights attached to them that can be controlled by the user. The formula for the score can be found on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
+Peak grouping is an integral part of the ElMaven workflow that categorizes all detected peaks into groups on the basis of certain user-controlled parameters. A group score is calculated for every peak during the process. The formula for this score takes into account the difference in Rt and intensities between peaks (smaller difference leads to a better score) and any existing overlap between them (higher extent of overlap leads to better score). All three parameters have certain weights attached to them that can be controlled by the user. The formula for the score can be found on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
 ![](https://user-images.githubusercontent.com/21240516/28222428-181bd7ea-68e5-11e7-875a-e77318a978c0.png)
 ![](https://user-images.githubusercontent.com/31105033/29827628-150cfd68-8cf8-11e7-82d0-90c3698f7de0.png)
 
@@ -118,7 +118,7 @@ The _[m/z]_ option scans the groups to find any specific m/z value. The _+/-_opt
 
 ### Peak Curation
 
-There are multiple ways to curate peaks in El-Maven, though following are the two broad workflows:
+There are multiple ways to curate peaks in ElMaven, though following are the two broad workflows:
 - Manual Peak Curation using Compound DB widget
 - Automated Peak Curation
 
@@ -127,7 +127,7 @@ There are multiple ways to curate peaks in El-Maven, though following are the tw
 To use manual curation using the compound DB widget, the user has to iterate over all the compounds in the compound DB on the extreme left of the window, as highlighted in the image below.
 ![](https://user-images.githubusercontent.com/31105033/29808058-3af31268-8cb4-11e7-86a3-7ee5371af359.png)
 
-Once on a compound, El-Maven shows the highest ranked group for that M/Z. The user can now choose a group or reject it. There are two ways to do this.
+Once on a compound, ElMaven shows the highest ranked group for that M/Z. The user can now choose a group or reject it. There are two ways to do this.
 
 In the first workflow, the user needs to double click on the peak group of his choice. This will get the Rt line to the median of the group and also add the metabolite to the bookmarks table (as shown in the image below). User can read more about the bookmarks table here.
 ![](https://user-images.githubusercontent.com/31105033/29808059-3af422c0-8cb4-11e7-9d30-e81247912d4b.png)
@@ -216,7 +216,7 @@ On zooming, it will be easy to make a decision on peak quality
 
 NOTE: The user can mark any ambiguous peaks as good, and can review all such peaks later in the process.
 
-### Exporting data files out of El-Maven
+### Exporting data files out of ElMaven
 
 There are multiple export options available for storing marked peak data. User can either generate a PDF report to save the EIC for every metabolite, export data for a particular group in .csv format, or export the EICs to a Json file as shown below.
 ![](https://user-images.githubusercontent.com/31105033/29780575-e9373970-8c33-11e7-9807-31d4a06306f3.png)
