@@ -199,7 +199,12 @@ Some of the important options are:
 - Show Merged EIC- Merged EIC is the sum average of EICs across samples. It smoothens the data and helps in grouping peaks. 
 - Show EIC as lines- In case of large number of samples, it can get difficult to look at short individual peaks as they are obscured by larger peaks. Showing EIC as lines cleans up the display window and allows the user to look at small peaks.
 
-### 6. Alignment  
+### 6. Mass Spectra
+
+Mass Spectra Widget displays each peak, its mass, and intensity for a scan. As the widget shows all detected masses in a scan, the ppm window for the EIC and consequently grouping can be adjusted accordingly. This feature is especially useful for MS/MS data and isotopic detection. 
+![](https://user-images.githubusercontent.com/28925846/29877841-5dc3e7a8-8dbe-11e7-804c-a897c15fe763.JPG)
+
+### 7. Alignment  
 
 Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak RTs in every sample to correct for this drift and brings the peaks closer to median RT of the group. 
 
@@ -244,7 +249,7 @@ ElMaven provides three visualizations for alignment analysis.
 
 The above graphs give a clear indication of how aligned/misaligned the peaks are. User may run alignment again with different parameters if required (or with a different algorithm).
 
-### 5. Peak Detection  
+### 8. Peak Detection  
 
 Peak detection algorithm pulls the EICs, detects peaks and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Click on the _Peaks_ icon ![](https://user-images.githubusercontent.com/28925846/29552508-527c771e-8735-11e7-93a9-1b37029eb072.png) on the top to open the settings dialog.
 
