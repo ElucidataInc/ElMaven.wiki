@@ -113,8 +113,13 @@ Further details on settings can be accessed [here](https://github.com/ElucidataI
 The user has an option to set _Ionization_ mode to _Positive, Negative or Neutral_ from the top left part of the screen:
 ![](https://user-images.githubusercontent.com/31105033/29872322-cea3bc1c-8dac-11e7-96e6-63af7147c50b.png)
 
-The _[m/z]_ option scans the groups to find any specific m/z value. The _+/-_option to its right is to specify the acceptable error value of m/z in parts per million (ppm).
+The _[m/z]_ option scans the groups to find any specific m/z value and plot its corresponding EIC. The _+/-_option to its right is to specify the expected mass resolution error in parts per million (ppm).  
 ![](img width="819" alt="capture20" src="https://user-images.githubusercontent.com/31105033/29872323-ced09e8a-8dac-11e7-837f-88edf51258f1.png) 
+
+### Mass Spectra
+
+Mass Spectra Widget ![](https://user-images.githubusercontent.com/28925846/29878828-26c4c8c8-8dc1-11e7-8ff6-f0962ce07bb4.png) displays each peak, its mass, and intensity for a scan. As the widget shows all detected masses in a scan, the ppm window for the EIC and consequently grouping can be adjusted accordingly. This feature is especially useful for MS/MS data and isotopic detection. 
+![](https://user-images.githubusercontent.com/28925846/29877841-5dc3e7a8-8dbe-11e7-804c-a897c15fe763.JPG)
 
 ### Peak Curation
 
