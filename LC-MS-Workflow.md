@@ -45,6 +45,9 @@ When the samples have loaded, user should see a sample panel on the left side. I
 User can click on _Compounds_ option in the leftmost menu, navigate to the folder containing the standard database file, select the appropriate .csv file and click _Open_.
 ![](https://user-images.githubusercontent.com/31105033/29807262-b271e616-8c82-11e7-9136-43020c18a2fa.JPG)
 
+The user can mark the blanks by selecting the blank samples from the list on screen, and double clicking on them. This will open a color palette to mark out the blanks. 
+![]()
+
 ### Compound Database
 
 This is a sample Compound Database:
@@ -103,6 +106,12 @@ The baseline correction can be done in the _Peak Detection_ tab by clicking on _
 ![](https://user-images.githubusercontent.com/31105033/29868873-4e57ef1e-8d9e-11e7-9d15-6b7d0a999da5.JPG)
 
 Further details on settings can be accessed [here](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
+
+The user has an option to set _Ionization_ mode to _Positive, Negative or Neutral_ from the top left part of the screen:
+![](https://user-images.githubusercontent.com/31105033/29872322-cea3bc1c-8dac-11e7-96e6-63af7147c50b.png)
+
+The _[m/z]_ option scans the groups to find any specific m/z value. The _+/-_option to its right is to specify the acceptable error value of m/z in parts per million (ppm).
+![](img width="819" alt="capture20" src="https://user-images.githubusercontent.com/31105033/29872323-ced09e8a-8dac-11e7-837f-88edf51258f1.png) 
 
 ### Peak Curation
 
