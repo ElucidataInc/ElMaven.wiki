@@ -48,7 +48,7 @@ User can click on _Compounds_ option in the leftmost menu, navigate to the folde
 The user can mark the blanks by selecting the blank samples from the list on screen, and clicking on the _Petri Dish_ icon in Samples menu.
 ![](https://user-images.githubusercontent.com/31105033/29875739-667383f6-8d8a-11e7-9dc7-763864e629eb.png)
 
-Multiple blanks can be marked together.
+Multiple blanks can be marked together. The blanks will appear black as shown in the image below:
 ![](https://user-images.githubusercontent.com/31105033/29875534-dadc4bc0-8d89-11e7-83b0-c02e2dbb5a74.JPG)
 
 ### Compound Database
