@@ -45,11 +45,11 @@ When the samples have loaded, user should see a sample panel on the left side. I
 User can click on _Compounds_ option in the leftmost menu, navigate to the folder containing the standard database file, select the appropriate .csv file and click _Open_.
 ![](https://user-images.githubusercontent.com/31105033/29807262-b271e616-8c82-11e7-9136-43020c18a2fa.JPG)
 
-The user can mark the blanks by selecting the blank samples from the list on screen, and double clicking on them. This will open a color palette to mark out the blanks in a distinct colour. 
-![](https://user-images.githubusercontent.com/31105033/29874418-3be52292-8d86-11e7-8862-061dace972f2.JPG)
+The user can mark the blanks by selecting the blank samples from the list on screen, and clicking on the _Petri Dish_ icon in Samples menu.
+![](https://user-images.githubusercontent.com/31105033/29875739-667383f6-8d8a-11e7-9dc7-763864e629eb.png)
 
 Multiple blanks can be marked together.
-![](https://user-images.githubusercontent.com/31105033/29874419-3be71c0a-8d86-11e7-8e77-03566e074d2e.JPG)
+![](https://user-images.githubusercontent.com/31105033/29875534-dadc4bc0-8d89-11e7-83b0-c02e2dbb5a74.JPG)
 
 ### Compound Database
 
