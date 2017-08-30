@@ -7,7 +7,7 @@ Following is the general workflow involved in El Maven:
 
 ### 2. Global Settings
 
-Global Settings can be changed from the Options dialog ![]().
+Global Settings can be changed from the Options dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png).
 
 #### Instrumentation
 ![](https://user-images.githubusercontent.com/28925846/29772499-b16d721a-8c16-11e7-89d6-0f0d0e2f111e.png "Instrumentation")
@@ -99,20 +99,20 @@ b) score = 1.0/((distX*A)+0.01)/((distY*B)+0.01)
 
 The score depends on the following 3 parameters and their weights:
 
-a) RT difference or DistX- Difference in RT between the peaks under comparison. Closer peaks are assigned a higher score.
-b) Intensity difference or DistY- Difference in intensity between peaks under comparison. Smaller difference accounts for a higher score.
+a) RT difference or DistX- Difference in RT between the peaks under comparison. Closer peaks are assigned a higher score.  
+b) Intensity difference or DistY- Difference in intensity between peaks under comparison. Smaller difference accounts for a higher score.  
 c) Overlap- Fraction of RT overlap between the peaks under comparison. Greater overlap accounts for a higher score. 
 
 - _Consider Overlap_- Uncheck this box to calculate grouping score without overlap. 
 
-Sliders are provided to adjust the weights attached to each of the three parameters. 
+- Sliders are provided to adjust the weights attached to each of the three parameters. 
 
 #### Group Rank
 ![](https://user-images.githubusercontent.com/28925846/29772493-b10d2dce-8c16-11e7-8712-06558f025c14.png "Group Rank")
 
 - _Group Rank Formula_- Group rank is one of the parameters for group filtering. There are two formulas below for group rank calculation:
 
-a) Group Rank = ((1.1 - Q)^A) * (1 /( log(I + 1))^B) 
+a) Group Rank = ((1.1 - Q)^A) * (1 /( log(I + 1))^B)  
 b) Group Rank = ((1.1 - Q)^A) * (1 /( log(I + 1))^B) * (dRT)^(2*C)
 
 The score depends on the following 3 parameters and their respective weights A, B and C:
@@ -131,14 +131,27 @@ iii) dRT or RT difference- Difference between expected RT and group mean RT.
 
 ### 3. Load Sample Files 
 
-Load ![](https://user-images.githubusercontent.com/28925846/29509582-5c19b986-8676-11e7-9919-0d17ed00a01f.png "Load samples") sample files into ElMaven and click on _Show Samples Widget_ ![](https://user-images.githubusercontent.com/28925846/29509592-61a2d91e-8676-11e7-9873-5423566f0dce.png "Show samples") on the widget bar to show/hide the project space. Blanks will not show up in the sample list if the file names start with 'blan' or 'blank'. User can also select sample files and set them as blanks as depicted below. 
-
-![](https://user-images.githubusercontent.com/28925846/29777176-af64cc0e-8c28-11e7-9aad-0d06af69c331.png "Setting blanks")  
+Load ![](https://user-images.githubusercontent.com/28925846/29509582-5c19b986-8676-11e7-9919-0d17ed00a01f.png "Load samples") sample files into ElMaven and click on _Show Samples Widget_ ![](https://user-images.githubusercontent.com/28925846/29509592-61a2d91e-8676-11e7-9873-5423566f0dce.png "Show samples") on the widget bar to show/hide the project space. Blanks will not show up in the sample list if the file names start with 'blan' or 'blank'. 
+![](https://user-images.githubusercontent.com/28925846/29875495-d8b177d4-8db7-11e7-9784-d360fb067dd8.png "Samples loaded")
 
 There are three columns in the project space:
 - _Sample_: This column has the sample name and the random color assigned to the sample. Double-click the sample name to change the color.
-- _Set_: The set column holds the cohort name for every sample. User may upload a meta file ![](https://user-images.githubusercontent.com/28925846/29509800-0e02c80e-8677-11e7-8546-8991c1bc210e.png "load meta") with sample and set names in a comma separated file (.csv) or double-click to edit.
+- _Set_: The set column holds the cohort name for every sample. Example: subjects and controls.
 - _Scaling_: This column holds the normalization constant for every sample. For example, all intensities in a sample will be halved if the constant is two. This is done to normalize data if sample volumes are different.
+
+**Sample Space Menu**
+
+- ![](https://user-images.githubusercontent.com/28925846/29509582-5c19b986-8676-11e7-9919-0d17ed00a01f.png "Load Project") Load Project- Sample files can be loaded here.
+- ![](https://user-images.githubusercontent.com/28925846/29509800-0e02c80e-8677-11e7-8546-8991c1bc210e.png "load meta") Load Meta- User may upload a meta file with sample and set names in a comma separated file (.csv) or double-click to enter text. Meta file template is shown below:  
+![](https://user-images.githubusercontent.com/28925846/29875531-f457b408-8db7-11e7-85cb-355af8add94c.png "Sample Meta File")
+
+- ![](https://user-images.githubusercontent.com/28925846/29875387-8063eed6-8db7-11e7-99ee-d64a1858806f.png "Save Project As") Save Project As- Current state of ElMaven can be saved in a .mzroll file for future use. All the settings, EICs and peak tables are stored in the file and may be reloaded at any point in the future. 
+- ![](https://user-images.githubusercontent.com/28925846/29875386-80629c0c-8db7-11e7-8a9a-194d6027e637.png "Change Sample Color") Change Sample Color- Sample colors can be changed by either clicking on this menu button or double-clicking the sample name. User can pick a color of their choice to represent their samples.
+- ![](https://user-images.githubusercontent.com/28925846/29875385-805597b4-8db7-11e7-9a34-4088e1a6f3e5.png "Remove Samples") Remove Samples- Apart from deselecting samples, user also has the option to remove samples from the project space. The sample files will not be deleted, only removed from ElMaven's project space. 
+- ![](https://user-images.githubusercontent.com/28925846/29875384-805226b0-8db7-11e7-86da-f3f0cd7ea959.png "Show/Hide Selected Samples") Show/Hide Selected Samples- Samples can be selected/deselected in batches. This is especially helpful when dealing with large datasets as the EIC window gets increasingly noisy with more samples.
+- ![](https://user-images.githubusercontent.com/28925846/29875383-8020ef3c-8db7-11e7-8b15-5dc275ead6c6.png "Mark Sample as Blank") Mark Sample As Blank- User can select sample files and set them as blanks as depicted below. Clicking the button again will reverse the move.
+
+![](https://user-images.githubusercontent.com/28925846/29777176-af64cc0e-8c28-11e7-9aad-0d06af69c331.png "Setting blanks")  
 
 ### 4. Load Reference File  
 ![](https://user-images.githubusercontent.com/28925846/29772955-bafcf4fc-8c18-11e7-861c-7214a750c5f3.png "Reference File")
@@ -148,31 +161,36 @@ Reference file contains a list of metabolites and their properties that are used
 ![](https://user-images.githubusercontent.com/28925846/29772957-bb006dc6-8c18-11e7-9a52-0e8b5cf323e8.png "Compounds panel")  
 
 ### 5. EIC Window
-![](https://user-images.githubusercontent.com/28925846/29777350-5f5f2bcc-8c29-11e7-8f70-d1fd87146fb8.png "EIC Window)
+![](https://user-images.githubusercontent.com/28925846/29777350-5f5f2bcc-8c29-11e7-8f70-d1fd87146fb8.png "EIC Window")
 
 An Extracted Ion Chromatogram  is a graph of Intensity vs. RT for a certain m/z range. EIC window displays the EIC for every group/compound selected or m/z range provided. The group name and/or the m/z range is displayed at the top. Following are the different menu options on top of the EIC window:
 
-- Zoom out ![](https://user-images.githubusercontent.com/28925846/29777565-236791c6-8c2a-11e7-92fe-69df2fb9e3b1.png)- The EIC is initially zoomed-in to display the region near the expected RT of a group. This button will zoom out and display the whole RT range for the selected m/z range. User may zoom into a region by right dragging the mouse over it. Left-dragging will zoom-out.
-- Copy Group Information to Clipboard ![](https://user-images.githubusercontent.com/28925846/29777566-23689864-8c2a-11e7-9e51-9e80ceee97d3.png)- On clicking this button, group information is copied to the clipboard with every row representing a different sample. 
-- Bookmark as Good group ![](https://user-images.githubusercontent.com/28925846/29777567-2369d526-8c2a-11e7-9ec6-ecf8c51834ae.png)- User can manually curate a group as 'good' and store it in the bookmark table using this button. (Manual curation of groups has been covered [here]())
+- ![](https://user-images.githubusercontent.com/28925846/29777565-236791c6-8c2a-11e7-92fe-69df2fb9e3b1.png) Zoom out- The EIC is initially zoomed-in to display the region near the expected RT of a group. This button will zoom out and display the whole RT range for the selected m/z range. User may zoom into a region by right dragging the mouse over it. Left-dragging will zoom-out.
+- ![](https://user-images.githubusercontent.com/28925846/29777566-23689864-8c2a-11e7-9e51-9e80ceee97d3.png) Copy Group Information to Clipboard- On clicking this button, group information is copied to the clipboard with every row representing a different sample. 
+- ![](https://user-images.githubusercontent.com/28925846/29777567-2369d526-8c2a-11e7-9ec6-ecf8c51834ae.png) Bookmark as Good group- User can manually curate a group as 'good' and store it in the bookmark table using this button. (Manual curation of groups has been covered [here]())
 ![](https://user-images.githubusercontent.com/28925846/29778005-8d56eb4e-8c2b-11e7-9fba-e1fe91b6601c.png)
-- Bookmark as Bad group ![](https://user-images.githubusercontent.com/28925846/29777569-238061f6-8c2a-11e7-9b39-cafbe5dc6bc0.png)- User can manually curate a group as 'bad' and store it in the bookmark table using this button. (Manual curation of groups has been covered [here]())
+
+- ![](https://user-images.githubusercontent.com/28925846/29777569-238061f6-8c2a-11e7-9b39-cafbe5dc6bc0.png) Bookmark as Bad group- User can manually curate a group as 'bad' and store it in the bookmark table using this button. (Manual curation of groups has been covered [here]())
 ![](https://user-images.githubusercontent.com/28925846/29778007-8d5cf476-8c2b-11e7-9a7e-a083f9df3fba.png)
-- History Back ![](https://user-images.githubusercontent.com/28925846/29778008-8d5dcd88-8c2b-11e7-91fe-4c8f59e4c632.png)- EIC window display history is recorded. Clicking this button will display the previous state of the window.
-- History Forward ![](https://user-images.githubusercontent.com/28925846/29778006-8d5ccc62-8c2b-11e7-9174-ccb7192e627e.png)- EIC window display history is recorded. Clicking this button will display the next state of the window if available. 
-- Save EIC image to PDF file ![](https://user-images.githubusercontent.com/28925846/29777568-2369d5d0-8c2a-11e7-90e0-26e1e59fc0ae.png)- Saves the current EIC window display in a PDF file. 
-- Copy EIC image to clipboard ![](https://user-images.githubusercontent.com/28925846/29777563-233be40e-8c2a-11e7-93a6-7ef11c690eae.png)- Current EIC window display is copied to clipboard.
-- Print EIC ![](https://user-images.githubusercontent.com/28925846/29777562-2339e83e-8c2a-11e7-92c5-a04f763e302d.png)- Current EIC window display can be directly printed out.
-- Auto Zoom ![](https://user-images.githubusercontent.com/28925846/29777559-233867ac-8c2a-11e7-9e4b-6242ab66863d.png)- Auto Zoom is selected by default. It zooms-in and centers the EIC to the expected retention time. The expected retention time is depicted as a dashed red line.
-![]()
-- Show TICs ![](https://user-images.githubusercontent.com/28925846/29777564-233daa82-8c2a-11e7-917e-e74752141853.png)- Displays the Total Ion Current. TIC is the sum of all intensities in a scan.
-- Show Bar plot ![](https://user-images.githubusercontent.com/28925846/29777560-2338f0d2-8c2a-11e7-916f-11077adb5e4a.png)- Displays the peak intensity for a group in every sample. Intensity can be calculated by various methods known as quantitation types in El Maven. User can change the quantitation type from the drop-down list on the top right or choose to display other parameters like retention time and peak quality.
-![]()
-- Show Isotope Plot ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png)- Displays the isotope plot for a group. The isotope plot shows the percentage of different isotopic species of that group in a sample.
-- Show Box plot ![](https://user-images.githubusercontent.com/28925846/29778091-caab440e-8c2b-11e7-81ba-0c16107af759.png)- Displays the boxplot for a group. The box plot shows the spread of intensities in the group and where each peak lies in relation to the median. Median of the intensities is the vertical line between the boxes.
+
+- ![](https://user-images.githubusercontent.com/28925846/29778008-8d5dcd88-8c2b-11e7-91fe-4c8f59e4c632.png) History Back- EIC window display history is recorded. Clicking this button will display the previous state of the window.
+- ![](https://user-images.githubusercontent.com/28925846/29778006-8d5ccc62-8c2b-11e7-9174-ccb7192e627e.png) History Forward- EIC window display history is recorded. Clicking this button will display the next state of the window if available. 
+- ![](https://user-images.githubusercontent.com/28925846/29777568-2369d5d0-8c2a-11e7-90e0-26e1e59fc0ae.png) Save EIC image to PDF file- Saves the current EIC window display in a PDF file. 
+- ![](https://user-images.githubusercontent.com/28925846/29777563-233be40e-8c2a-11e7-93a6-7ef11c690eae.png) Copy EIC image to clipboard- Current EIC window display is copied to clipboard.
+- ![](https://user-images.githubusercontent.com/28925846/29777562-2339e83e-8c2a-11e7-92c5-a04f763e302d.png) Print EIC- Current EIC window display can be directly printed out.
+- ![](https://user-images.githubusercontent.com/28925846/29777559-233867ac-8c2a-11e7-9e4b-6242ab66863d.png) Auto Zoom- Auto Zoom is selected by default. It zooms-in and centers the EIC to the expected retention time. The expected retention time is depicted as a dashed red line.
+![](https://user-images.githubusercontent.com/28925846/29876325-1349dc72-8dba-11e7-9961-d7195f694e17.png)
+
+- ![](https://user-images.githubusercontent.com/28925846/29777564-233daa82-8c2a-11e7-917e-e74752141853.png) Show TICs- Displays the Total Ion Current. TIC is the sum of all intensities in a scan.
+- ![](https://user-images.githubusercontent.com/28925846/29777560-2338f0d2-8c2a-11e7-916f-11077adb5e4a.png) Show Bar plot- Displays the peak intensity for a group in every sample. Intensity can be calculated by various methods known as quantitation types in El Maven. User can change the quantitation type from the drop-down list on the top right or choose to display other parameters like retention time and peak quality.
+![](https://user-images.githubusercontent.com/28925846/29876673-18d6f49e-8dbb-11e7-92da-3c9132aafeed.png)
+
+- ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) Show Isotope Plot- Displays the isotope plot for a group. The isotope plot shows the percentage of different isotopic species of that group in a sample.
+- ![](https://user-images.githubusercontent.com/28925846/29778091-caab440e-8c2b-11e7-81ba-0c16107af759.png) Show Box plot- Displays the boxplot for a group. The box plot shows the spread of intensities in the group and where each peak lies in relation to the median. Median of the intensities is the vertical line between the boxes.
 
 Apart from the top menu, there are other features in the EIC window. Right-click anywhere in the window and go to Options. 
-![]()
+![](https://user-images.githubusercontent.com/28925846/29876811-5a203f50-8dbb-11e7-95bb-33fa673f8e00.png)
+
 Some of the important options are:
 
 - Show Peaks- Peaks are marked by the colored circles that represent the quality score of the peak. Bigger the circle, better the peak quality. This option allows the user to show/hide the peak quality score.
@@ -306,10 +324,13 @@ Multiple groups can be annotated as the same compound especially when retention 
 
 - ![](https://user-images.githubusercontent.com/28925846/29773641-f86b52d6-8c1b-11e7-963c-270cba56b802.png) - This is the 'Switch between group and peak views' button. Switching to Peak view displays only Peak information. This includes group number, group ID, Expected m/z, Observed m/z, rt and intensity of all peaks in the group with sample names as the respective column headers. Peak intensity cells are colored based on their relative values in a group. Highest intensity value has the lightest color and vice-versa.
 ![](https://user-images.githubusercontent.com/28925846/29775258-1a42b114-8c22-11e7-9952-ed6f69f089d3.png)
+
 - ![](https://user-images.githubusercontent.com/28925846/29773640-f86b261c-8c1b-11e7-95ae-6d03796a2094.png "Mark Group as Good") - 'Mark Group as Good' is used to manually curate selected peaks as 'good'. User can also press 'G' on their keyboard for the same. Manual curation has been described [here]().
-![]()
+![](https://user-images.githubusercontent.com/28925846/29877213-9e839c7c-8dbc-11e7-90fd-7f6f24629734.png)
+
 - ![](https://user-images.githubusercontent.com/28925846/29773644-f86cd37c-8c1b-11e7-85e9-41809b405f77.png "Mark Group as Bad") - 'Mark Group as Bad' is used to manually reject peaks by marking them as 'bad'. User can also press 'B' on their keyboard for the same. Manual curation has been described [here](). 
-![]()
+![](https://user-images.githubusercontent.com/28925846/29877301-d7033904-8dbc-11e7-9c1d-e20ed92b2662.png)
+
 - ![](https://user-images.githubusercontent.com/28925846/29773642-f86b8008-8c1b-11e7-92c8-311cf5dc8be5.png "Train Neural Net") - 'Train Neural Net' is used to retrain the neural net algorithm to recognize good/bad peaks. User manually curates 100 peaks to train the algorithm.
 - ![](https://user-images.githubusercontent.com/28925846/29773639-f83cfada-8c1b-11e7-8d61-06de71daaf42.png "Delete Group") - 'Delete Group' deletes the selected group(s) from the peak table. 
 - ![](https://user-images.githubusercontent.com/28925846/29773638-f810ad18-8c1b-11e7-8c48-7b028249b36d.png "Scatter Plot") - 'Show Scatter Plot' opens the Scatter plot widget used to compare different cohorts via Scatter plot and Volcano plot.
