@@ -91,18 +91,6 @@ Grouping parameters can be changed from the Options button ![]()
 
 Giving less priority to difference in RTs and intensities results in the two groups being merged into a single group while the peaks that lay close to the baseline are no longer classified as valid peaks.
 
-### Perform Peak Detection
-
-Peak detection algorithm pulls the EICs, detects peaks, and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Clicking the _Peaks_ icon ![]() on the top opens the settings dialog.
-![](https://user-images.githubusercontent.com/31105033/29779463-3b8a4c0c-8c30-11e7-8e1a-9889f5af305e.png)
-
-_Feature Detection Selection_ tab has two search modes: _Automated Search_ and _Compound Database Search_. To perform peak detection with a reference file, the checkbox for database search should be checked. See image above for reference. Finally, click on _‘Find Peaks’_.
-![](https://user-images.githubusercontent.com/31105033/29779464-3b8b3de2-8c30-11e7-8da8-b358867413d3.png)
-
-This will display the extracted ion chromatogram (EIC) with peaks marked by empty circles and a table at the bottom with observed mass/charge (m/z) values, number of peaks, annotations, etc., for different m/z-retention time pairs present across samples.
-![](https://user-images.githubusercontent.com/31105033/29779466-3bb4d2d8-8c30-11e7-9c4c-9015d977d8c4.png)
-
-For more details on Peak Detection settings, read this [Widgets page](https://user-images.githubusercontent.com/31105033/29779465-3b9a6c18-8c30-11e7-84a4-4bc33f6cd006.png).
 
 ### Peak Curation
 
@@ -170,33 +158,34 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 
 ## Some examples of bad peaks are given below:
 
-1. The sample intensities are too low (near noise level), and the shape is poor. Sample intensities are in the range of 10^2, QC intensities are in the range of 10^4.
+1. The peaks do not have a Gaussian shape. Low intensity peaks are not grouping well. QC intensities (10^4) are too high wrt the low sample intensities (10^2), which are very close to the noise level.
 ![](https://user-images.githubusercontent.com/31105033/29805581-1e146f0a-8c7a-11e7-961e-a86fd2b2a0a5.JPG)
 
-2. The blank intensity bars are higher than all the sample intensities in the following peak. This peak is most likely noise.
+2. The peaks have a good Gaussian shape. But the blank intensity bars are high. All the sample intensity bars are shorter or roughly equal to the blank intensities, implying the peaks are most likely noise.
 ![](https://user-images.githubusercontent.com/31105033/29805582-1e14bd5c-8c7a-11e7-8970-2323f0bd8340.JPG)
 
-3. This one is a bad peak, but it could have been a good one with improved alignment and grouping.
+3. The intensity levels are high. The blank intensities are lower. However, the peaks are spread over a long range of RTs, and do not have a Gaussian shape. Perhaps this could have been a good peak with improved alignment and grouping parameters.
 ![](https://user-images.githubusercontent.com/31105033/29805579-1e133ee6-8c7a-11e7-975c-8f336a05b7ec.JPG)
 
-4. Many sample intensities are missing in this group.
+4. In the following image, many sample intensities are missing from the intensities bar plots. Such peaks are probably noise which have been wrongly annotated. The peak shapes are poor, and the blank intensities are high as well.
 ![](https://user-images.githubusercontent.com/31105033/29805578-1e11de8e-8c7a-11e7-8b3f-a01d60422534.JPG)
 
-5. This is a noisy peak. There are no clear peaks. The X-axis is crowded. The peak shape is sharp, triangular, or line-like.
+5. This is a noisy group. There are no discrete peaks visible in the image. The X-axis is crowded with noise. The peak shape is sharp, triangular, or line-like; not Gaussian. The intensity levels are high, but so are noise levels.
 ![](https://user-images.githubusercontent.com/31105033/29805580-1e13fdd6-8c7a-11e7-9e56-08574b5f7290.JPG)
-Another noisy peak:
+Another example of a noisy peak:
 ![](https://user-images.githubusercontent.com/31105033/29805824-804ed1fa-8c7b-11e7-8ea2-a6d0894044cf.JPG)                                                                
 
-6. The peak doesn’t have a Gaussian shape, is a little noisy, but the intensity bar plots look good. This is an ambiguous case. The user can mark all such peaks as good, and can review all ambiguous peaks later in the process.
+6. The peaks don’t have a Gaussian shape, and is also a little noisy. The intensity values are very low.
 ![](https://user-images.githubusercontent.com/31105033/29805583-1e14c41e-8c7a-11e7-8c96-045c9d143232.JPG)
 
-7. For low intensity groups like this:
+7. For low intensity groups like this, the peak characteristics can be determined by zooming in.
 ![](https://user-images.githubusercontent.com/31105033/29805586-1e2a11ca-8c7a-11e7-8688-accd599b052e.JPG)
-Use the cursor to select the area of the peak as shown below
+User can use the cursor to select the area of the peak as shown below
 ![](https://user-images.githubusercontent.com/31105033/29805587-1e2cca8c-8c7a-11e7-936c-c7de9cdfdd32.JPG)
-On zooming, the user will be able to make a decision on peak quality
+On zooming, it will be easy to make a decision on peak quality
 ![](https://user-images.githubusercontent.com/31105033/29805585-1e276754-8c7a-11e7-98ef-8cd40416f27d.JPG)
 
+NOTE: The user can mark any ambiguous peaks as good, and can review all such peaks later in the process.
 
 ### Exporting data files out of El-Maven
 
