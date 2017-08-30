@@ -57,7 +57,12 @@ Prolonged use of the LC column can lead to a drift in retention time across samp
 ![](https://user-images.githubusercontent.com/31105033/29779460-3b6dc8b6-8c30-11e7-83a0-836febc48136.png)
 
 In the above image, EIC for a UTP group is displayed. If the samples were aligned, all peaks would lie at the same RT. Since this is not the case the samples need to be aligned.
- 
+
+Alignment visualization ![]() can be used to judge the extent of deviation from median RT.
+![](https://user-images.githubusercontent.com/31105033/29817378-4ab73876-8ca7-11e7-9ccc-51cddf7675d9.JPG)
+
+In the above visualization, each box represents a peak from the selected group at its current RT. Samples are said to be perfectly aligned when all peak boxes lie on the same vertical axis. The peaks are considerably scattered in the above image and therefore the samples should be aligned for better grouping of peaks. 
+
 **Perform Alignment**
 
 Alignment settings can be adjusted using the Align button ![](). This example was aligned with _Loess fit_ algorithm with default parameters.
@@ -66,37 +71,32 @@ Alignment settings can be adjusted using the Align button ![](). This example wa
 Post-alignment the peaks in the group should appear closer to the median Rt of the group.
 ![](https://user-images.githubusercontent.com/31105033/29779462-3b772a64-8c30-11e7-9113-a7682f42d9b2.png)
 
-The alignment visualization ![]() helps judge the extent of deviation from median Rt.
-
-Pre-alignment:
-![](https://user-images.githubusercontent.com/31105033/29817378-4ab73876-8ca7-11e7-9ccc-51cddf7675d9.JPG)
-
-Post-alignment:
 ![](https://user-images.githubusercontent.com/31105033/29817379-4ab90a70-8ca7-11e7-987c-53990b5e265d.JPG)
 
-The difference in Rt deviation from median Rt is clearly visible in the above images. User can run alignment again with different parameters if required (or with a different algorithm). Further details on Alignment settings are available on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
+Pre-alignment, the peaks were considerably scattered while the aligned peaks lie nearly on the same axis. User can run alignment again with different parameters if required (or with a different algorithm). Further details on Alignment settings are available on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
 
 ### Peak Grouping
 
+Peak grouping is an integral part of the El-MAVEN workflow that categorizes all detected peaks into groups on the basis of certain user-controlled parameters. A group score is calculated for every peak during the process. The formula for this score takes into account the difference in RT and intensities between peaks (smaller difference leads to a better score) and any existing overlap between them (higher extent of overlap leads to better score). All three parameters have certain weights attached to them that can be controlled by the user. The formula for the score can be found on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
 ![](https://user-images.githubusercontent.com/21240516/28222428-181bd7ea-68e5-11e7-875a-e77318a978c0.png)
 ![](https://user-images.githubusercontent.com/31105033/29827628-150cfd68-8cf8-11e7-82d0-90c3698f7de0.png)
-The peaks that are highlighted (solid circles) belong to one group. The peaks to its left with empty circles belong to another group. The short peaks in the highlighted group are extremely close to the baseline. At the same time, the peaks on the left of the highlighted group come from the same samples as the short highlighted peaks. It is very likely that the non-highlighted peaks have been wrongly classified as a separate group because of high weightage given to difference in Rt range in calculating the _group score_. Grouping parameters such as difference in RT, intensities and extent of overlap can be adjusted for better grouping.
+
+The above image shows two groups in the EIC window. The highlighted (solid circles) peaks belong to group A, the peaks to its left with empty circles belong to another group B. The short peaks in group A that are close to the baseline and peaks in group B come from the same samples. Additionally, the high intensity peaks of group A have a similar peak shape to group B peaks. These peaks might have been wrongly classified into separate groups because of the difference in Rt range of the two sets of peaks. The weights attached to difference in RT and intensities, and extent of overlap can be adjusted for better grouping.
 
 Grouping parameters can be changed from the Options button ![]()
 ![](https://user-images.githubusercontent.com/31105033/29818505-29a51bda-8cac-11e7-90e4-3c203e550701.JPG)
 
-Group score is formulated in a way that a large difference in RT or intensity decreases the chance of two peaks being grouped together whereas larger extent of overlap increases the likelihood of the peaks being grouped together.
-
-With this in mind the parameter weightages can be increased or decreased to alter peak grouping.
 ![](https://user-images.githubusercontent.com/21240516/28223059-845df24c-68e7-11e7-936d-93aa680fa9e0.png)
 ![](https://user-images.githubusercontent.com/31105033/29827629-153747a8-8cf8-11e7-9713-c7b102720215.png)
+
+Giving less priority to difference in RTs and intensities results in the two groups being merged into a single group while the peaks that lay close to the baseline are no longer classified as valid peaks.
 
 ### Perform Peak Detection
 
 Peak detection algorithm pulls the EICs, detects peaks, and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Clicking the _Peaks_ icon ![]() on the top opens the settings dialog.
 ![](https://user-images.githubusercontent.com/31105033/29779463-3b8a4c0c-8c30-11e7-8e1a-9889f5af305e.png)
 
-User can go to tab _‘Feature Detection Selection’_. Check on _‘Compound Database Search..’_, if not already checked. Set _‘Limit Number of Reported Groups per Compound’_ to _‘10 best’_. This will give the best 10 (or less) peaks in any group for a single compound. See image above for reference. Finally, click on _‘Find Peaks’_.
+_Feature Detection Selection_ tab has two search modes: _Automated Search_ and _Compound Database Search_. To perform peak detection with a reference file, the checkbox for database search should be checked. See image above for reference. Finally, click on _‘Find Peaks’_.
 ![](https://user-images.githubusercontent.com/31105033/29779464-3b8b3de2-8c30-11e7-8da8-b358867413d3.png)
 
 This will display the extracted ion chromatogram (EIC) with peaks marked by empty circles and a table at the bottom with observed mass/charge (m/z) values, number of peaks, annotations, etc., for different m/z-retention time pairs present across samples.
