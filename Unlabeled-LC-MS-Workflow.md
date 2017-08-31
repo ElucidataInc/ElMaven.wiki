@@ -49,7 +49,7 @@ User can click on _Compounds_ option in the leftmost menu, navigate to the folde
 
 This is a sample Compound Database:
 ![](https://user-images.githubusercontent.com/31105033/29910126-4dbadbd6-8e46-11e7-9435-6ddeb696516d.PNG)
-
+It lists all metabolite names, chemical formula, HMDB ID, and the class/category of compounds they belong to (if known).
 
 **Marking Blanks**
 
@@ -172,11 +172,11 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 2. Peak Intensities for a group are plotted as bar plots for all the samples. These bar plots have heights relative to the other samples.Thus, for a good peak the intensities should be high.
 ![](https://user-images.githubusercontent.com/31105033/29779466-3bb4d2d8-8c30-11e7-9c4c-9015d977d8c4.png)
          
-3. Intensity Barplot heights should be higher for all the samples than Blank samples. We use intensities of Blank samples to set our group baseline.
+3. Intensity Barplot heights should be higher for all the samples than Blank samples. We use intensities of Blank samples to set our group baseline. Blank intensities are used to calibrate intensity values across zero concentration.
 
 4. A good peak should have standards with varying intensity in a particular fashion (increasing or decreasing).
 
-5. Quality Control samples give us information about the quality of the data, i.e., it assesses reproducibility and software performance.
+5. Quality Control (QC) samples give us information about the quality of the data, i.e., it assesses reproducibility and software performance. Samples whose intensities and concentrations are already known are used as QCs to determine if the instrument are working as expected. Values (and scales) can be calibrated using QCs.
 
 6. If peak groups of a particular metabolite are separated apart (Not aligned well) then we should use stringent alignment parameters to overcome this problem.
 
