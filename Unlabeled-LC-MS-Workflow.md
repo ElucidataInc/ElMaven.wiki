@@ -45,16 +45,17 @@ When the samples have loaded, user should see a sample panel on the left side. I
 User can click on _Compounds_ option in the leftmost menu, navigate to the folder containing the standard database file, select the appropriate .csv file and click _Open_.
 ![](https://user-images.githubusercontent.com/31105033/29807262-b271e616-8c82-11e7-9136-43020c18a2fa.JPG)
 
+### Compound Database
+
+This is a sample Compound Database:
+![](https://user-images.githubusercontent.com/31105033/29806679-2cf6b7de-8c80-11e7-95e6-3eb6dcc4caa6.JPG)
+
 The user can mark the blanks by selecting the blank samples from the list on screen, and clicking on the _Petri Dish_ icon in Samples menu.
 ![](https://user-images.githubusercontent.com/31105033/29875739-667383f6-8d8a-11e7-9dc7-763864e629eb.png)
 
 Multiple blanks can be marked together. The blanks will appear black as shown in the image below:
 ![](https://user-images.githubusercontent.com/31105033/29875534-dadc4bc0-8d89-11e7-83b0-c02e2dbb5a74.JPG)
 
-### Compound Database
-
-This is a sample Compound Database:
-![](https://user-images.githubusercontent.com/31105033/29806679-2cf6b7de-8c80-11e7-95e6-3eb6dcc4caa6.JPG)
 
 ### Alignment
 
@@ -198,10 +199,10 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 2. The peaks have a good Gaussian shape. But the blank intensity bars are high. All the sample intensity bars are shorter or roughly equal to the blank intensities, implying the peaks are most likely noise.
 ![](https://user-images.githubusercontent.com/31105033/29805582-1e14bd5c-8c7a-11e7-8970-2323f0bd8340.JPG)
 
-3. The intensity levels are high. The blank intensities are lower. However, the peaks are spread over a long range of RTs, and do not have a Gaussian shape. Perhaps this could have been a good peak with improved alignment and grouping parameters.
+3. The intensity levels are high. The blank intensities are lower. However, the peaks are spread over a long range of RTs, have poor grouping, and have forward trailing peak. If the signal to noise ratio was improved, this peak would probably not be detected.
 ![](https://user-images.githubusercontent.com/31105033/29805579-1e133ee6-8c7a-11e7-975c-8f336a05b7ec.JPG)
 
-4. In the following image, many sample intensities are missing from the intensities bar plots. Such peaks are probably noise which have been wrongly annotated. The peak shapes are poor, and the blank intensities are high as well.
+4. In the following image, many sample intensities are missing from the intensities bar plots. Low intensity peaks do not have a Gaussian shape either. These peaks are probably noise which have been wrongly annotated. The peak shapes are poor, and the blank intensities are high as well.
 ![](https://user-images.githubusercontent.com/31105033/29805578-1e11de8e-8c7a-11e7-8b3f-a01d60422534.JPG)
 
 5. This is a noisy group. There are no discrete peaks visible in the image. The X-axis is crowded with noise. The peak shape is sharp, triangular, or line-like; not Gaussian. The intensity levels are high, but so are noise levels.
