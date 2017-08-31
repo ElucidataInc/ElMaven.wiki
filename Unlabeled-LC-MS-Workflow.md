@@ -42,13 +42,16 @@ User can go to File in the Menu, click on _Load Samples|Projects|Peaks_ option i
 When the samples have loaded, user should see a sample panel on the left side. If it is not displayed automatically, click on the Show Samples Widget button on the toolbar. ElMaven automatically assigns a color to every sample. User can select/deselect any sample by clicking the checkbox on the left of the sample name.
 ![](https://user-images.githubusercontent.com/31105033/29779455-3b3d85c0-8c30-11e7-89ef-027a7b36bf32.png)
 
+### Compound Database
+
 User can click on _Compounds_ option in the leftmost menu, navigate to the folder containing the standard database file, select the appropriate .csv file and click _Open_.
 ![](https://user-images.githubusercontent.com/31105033/29807262-b271e616-8c82-11e7-9136-43020c18a2fa.JPG)
 
-### Compound Database
-
 This is a sample Compound Database:
 ![](https://user-images.githubusercontent.com/31105033/29806679-2cf6b7de-8c80-11e7-95e6-3eb6dcc4caa6.JPG)
+
+
+**Marking Blanks**
 
 The user can mark the blanks by selecting the blank samples from the list on screen, and clicking on the _Petri Dish_ icon in Samples menu.
 ![](https://user-images.githubusercontent.com/31105033/29875739-667383f6-8d8a-11e7-9dc7-763864e629eb.png)
