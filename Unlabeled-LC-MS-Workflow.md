@@ -48,7 +48,7 @@ User can click on _Compounds_ option in the leftmost menu, navigate to the folde
 ![](https://user-images.githubusercontent.com/31105033/29807262-b271e616-8c82-11e7-9136-43020c18a2fa.JPG)
 
 This is a sample Compound Database:
-![](https://user-images.githubusercontent.com/31105033/29806679-2cf6b7de-8c80-11e7-95e6-3eb6dcc4caa6.JPG)
+![](https://user-images.githubusercontent.com/31105033/29910126-4dbadbd6-8e46-11e7-9435-6ddeb696516d.PNG)
 
 
 **Marking Blanks**
