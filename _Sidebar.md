@@ -7,4 +7,4 @@
 * [Introduction to ElMaven UI](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI)
 
 **Tutorials**  
-* [LC MS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/LC-MS-Workflow)
+* [Unlabeled LC MS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow)
