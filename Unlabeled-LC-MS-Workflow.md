@@ -1,4 +1,4 @@
-This is a tutorial for processing LC/MS data files through ElMaven.
+This is a tutorial for processing Unlabeled LC/MS data files through ElMaven.
 
 ### Convert files to mzml/mzxml format using msConvert
 
