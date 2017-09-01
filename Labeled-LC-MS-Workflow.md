@@ -205,20 +205,20 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 3. The intensity levels are high. The blank intensities are lower. However, the peaks are spread over a long range of RTs, have poor grouping, and have forward trailing peak. If the signal to noise ratio was improved, this peak would probably not be detected.
 ![](https://user-images.githubusercontent.com/31105033/29805579-1e133ee6-8c7a-11e7-975c-8f336a05b7ec.JPG)
 
-4. In the following image, many sample intensities are missing from the intensities bar plots. Low intensity peaks do not have a Gaussian shape either. These peaks are probably noise which have been wrongly annotated. The peak shapes are poor, and the blank intensities are high as well.
-![](https://user-images.githubusercontent.com/31105033/29805578-1e11de8e-8c7a-11e7-8b3f-a01d60422534.JPG)
+4. In the following image, many sample intensities are missing from the intensities bar plots. Peaks do not have a Gaussian shape, nor good grouping. These peaks are probably noise which have been wrongly annotated. The blank intensities are high as well.
+![](https://user-images.githubusercontent.com/31105033/29966694-a9e26f06-8f30-11e7-8487-e6c1676dc551.PNG)
 
 5. This is a noisy group. There are no discrete peaks visible in the image. The X-axis is crowded with noise. The peak shape is sharp, triangular, or line-like; not Gaussian. The intensity levels are high, but so are noise levels.
 ![](https://user-images.githubusercontent.com/31105033/29805580-1e13fdd6-8c7a-11e7-9e56-08574b5f7290.JPG)
 Another example of a noisy peak:
 ![](https://user-images.githubusercontent.com/31105033/29805824-804ed1fa-8c7b-11e7-8ea2-a6d0894044cf.JPG)                                                                
 
-6. The peaks don’t have a Gaussian shape, and is also a little noisy. The intensity values are very low.
-![](https://user-images.githubusercontent.com/31105033/29805583-1e14c41e-8c7a-11e7-8c96-045c9d143232.JPG)
+6. The peaks don’t have a Gaussian shape, and are also noisy. The intensity values are very low.
+![](https://user-images.githubusercontent.com/31105033/29966961-dbed889a-8f31-11e7-95b6-549410932cf1.PNG)
 
 7. For low intensity groups like this, the peak characteristics can be determined by zooming in.
 ![](https://user-images.githubusercontent.com/31105033/29805586-1e2a11ca-8c7a-11e7-8688-accd599b052e.JPG)
-User can use the cursor to select the area of the peak as shown below
+The mouse can be used to select the area of the peak as shown below
 ![](https://user-images.githubusercontent.com/31105033/29805587-1e2cca8c-8c7a-11e7-936c-c7de9cdfdd32.JPG)
 On zooming, it will be easy to make a decision on peak quality
 ![](https://user-images.githubusercontent.com/31105033/29805585-1e276754-8c7a-11e7-98ef-8cd40416f27d.JPG)
