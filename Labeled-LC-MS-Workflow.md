@@ -2,11 +2,11 @@ This is a tutorial for processing Labeled LC/MS data files through ElMaven.
 
 #### Content
 
-- [Preprocessing](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#preprocessing)
-- [Launch ElMaven](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#launch-elmaven)
-- [Adjust Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#set-global-settings)
-- [Load Samples](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#load-samples)
-- [Load Compound Database](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#load-compound-database)
+- [Preprocessing](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#preprocessing)
+- [Launch ElMaven](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#launch-elmaven)
+- [Adjust Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#set-global-settings)
+- [Load Samples](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#load-samples)
+- [Load Compound Database](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#load-compound-database)
 - [Mark Blanks](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#mark-blanks)
 - [Alignment](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#alignment)
 - [Peak Grouping](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#peak-grouping)
