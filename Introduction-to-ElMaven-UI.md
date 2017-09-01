@@ -185,7 +185,9 @@ An Extracted Ion Chromatogram  is a graph of Intensity vs. RT for a certain m/z 
 - ![](https://user-images.githubusercontent.com/28925846/29777560-2338f0d2-8c2a-11e7-916f-11077adb5e4a.png) Show Bar plot- Displays the peak intensity for a group in every sample. Intensity can be calculated by various methods known as quantitation types in El Maven. User can change the quantitation type from the drop-down list on the top right or choose to display other parameters like retention time and peak quality.
 ![](https://user-images.githubusercontent.com/28925846/29876673-18d6f49e-8dbb-11e7-92da-3c9132aafeed.png)
 
-- ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) Show Isotope Plot- Displays the isotope plot for a group. The isotope plot shows the percentage of different isotopic species of that group in a sample.
+- ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) Show Isotope Plot- Displays the isotope plot for a group. Each bar in the plot represents the relative percentage of different isotopic species for the selected group in a sample.
+![](https://user-images.githubusercontent.com/28925846/29966908-9b79f35c-8f31-11e7-9516-b2746f444234.png)
+
 - ![](https://user-images.githubusercontent.com/28925846/29778091-caab440e-8c2b-11e7-81ba-0c16107af759.png) Show Box plot- Displays the boxplot for a group. The box plot shows the spread of intensities in the group and where each peak lies in relation to the median. Median of the intensities is the vertical line between the boxes.
 
 Apart from the top menu, there are other features in the EIC window. Right-click anywhere in the window and go to Options. 
