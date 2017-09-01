@@ -7,14 +7,14 @@ This is a tutorial for processing Labeled LC/MS data files through ElMaven.
 - [Adjust Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#set-global-settings)
 - [Load Samples](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#load-samples)
 - [Load Compound Database](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#load-compound-database)
-- [Mark Blanks](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#mark-blanks)
-- [Alignment](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#alignment)
-- [Peak Grouping](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#peak-grouping)
-- [Baseline](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#baseline)
-- [Mass Spectra](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#mass-spectra)
-- [Peak Curation](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#peak-curation)
-- [Guidelines for Peak Picking](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#guidelines-for-peak-picking)
-- [Export options](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#export-options)
+- [Mark Blanks](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#mark-blanks)
+- [Alignment](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#alignment)
+- [Peak Grouping](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#peak-grouping)
+- [Baseline](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#baseline)
+- [Mass Spectra](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#mass-spectra)
+- [Peak Curation](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#peak-curation)
+- [Guidelines for Peak Picking](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#guidelines-for-peak-picking)
+- [Export options](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#export-options)
 
 ### Preprocessing
 
