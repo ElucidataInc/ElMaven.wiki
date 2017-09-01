@@ -125,6 +125,24 @@ The _[m/z]_ option scans the groups to find any specific m/z value and plot its 
 Mass Spectra Widget ![](https://user-images.githubusercontent.com/28925846/29878828-26c4c8c8-8dc1-11e7-8ff6-f0962ce07bb4.png) displays each peak, its mass, and intensity for a scan. As the widget shows all detected masses in a scan, the ppm window for the EIC and consequently grouping can be adjusted accordingly. This feature is especially useful for MS/MS data and isotopic detection. 
 ![](https://user-images.githubusercontent.com/28925846/29877841-5dc3e7a8-8dbe-11e7-804c-a897c15fe763.JPG)
 
+### Isotope Detection
+
+The global settings in _Options_ dialog can be used to detect labeled peaks along with the unlabeled ones in the Peaks Table.
+![](https://user-images.githubusercontent.com/31105033/29967885-7d866498-8f36-11e7-9424-4ba4a27ffd9c.PNG)
+
+On opening the _Feature Detection Selection_ tab, the _Report Isotopic Peaks_ box must be checked.
+![](https://user-images.githubusercontent.com/31105033/29968316-b93262e2-8f38-11e7-9be9-366b2f1b75a1.PNG)
+
+The _EIC Processing and Filtering_ tab gives settings like _Minimum Signal/Noise Ratio_ to adjust the quality of peaks.
+![](https://user-images.githubusercontent.com/31105033/29968318-b934278a-8f38-11e7-863a-3ad5dad4b3b0.PNG)
+
+In the image below, Peak Table 3 has a drop down button with metabolites that shows all labeled isotopologues of that particular metabolite.
+![](https://user-images.githubusercontent.com/31105033/29968317-b93418e4-8f38-11e7-8ca6-50d6ed855329.PNG)
+
+**Show Isotope Plots**
+This icon ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) on top displays the isotope plots for a group. Each bar in the plot represents the relative percentage of different isotopic species for the selected group in a sample.
+![](https://user-images.githubusercontent.com/31105033/29967692-8141cc04-8f35-11e7-8804-ce6825a410d0.PNG)
+
 ### Peak Curation
 
 There are multiple ways to curate peaks in ElMaven, though following are the two broad workflows:
