@@ -1,8 +1,24 @@
 This is a tutorial for processing Labeled LC/MS data files through ElMaven.
 
-### Convert files to mzml/mzxml format using msConvert
+#### Content
 
-msConvert is a command-line/ GUI tool that is used to convert between various mass spectroscopy data formats, developed and maintained by proteoWizard.
+- [Preprocessing](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#preprocessing)
+- [Launch ElMaven](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#launch-elmaven)
+- [Adjust Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#set-global-settings)
+- [Load Samples](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#load-samples)
+- [Load Compound Database](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#load-compound-database)
+- [Mark Blanks](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#mark-blanks)
+- [Alignment](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#alignment)
+- [Peak Grouping](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#peak-grouping)
+- [Baseline](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#baseline)
+- [Mass Spectra](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#mass-spectra)
+- [Peak Curation](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#peak-curation)
+- [Guidelines for Peak Picking](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#guidelines-for-peak-picking)
+- [Export options](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#export-options)
+
+### Preprocessing
+
+msConvert is a command-line/ GUI tool that is used to convert between various mass spectroscopy data formats, developed and maintained by proteoWizard. Raw data files obtained from mass spectrometers need to be converted to certain acceptable formats before processing in ElMaven.
 
 **Input**
 
@@ -24,12 +40,15 @@ NOTE: It is important that Zlib compression is enabled by default in msConvert. 
 
 msConvert can convert to an array of different formats but ElMaven primarily uses .mzXML and .mzML formats.
 
-### Launch Maven
+### Launch ElMaven
+
+Once sample files are ready for processing, launch ElMaven.
 ![](https://user-images.githubusercontent.com/31105033/29807145-1c7de60a-8c82-11e7-86c1-f53d8c6f308c.JPG)
 
-### Set Global Settings
+### Adjust Global Settings
 
-Global Settings can be changed from the _Options_ dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png). User will find different tabs like Instrumentation, File Import, Peak Detection, Isotope Detection etc.
+Global Settings can be changed from the _Options_ dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png). There are 9 tabs in the dialog. Each of these tabs has parameters related to a different module in ElMaven. For example, 
+a tab for Instrumentation details, a tab for file import settings, et cetera.
 ![](https://user-images.githubusercontent.com/31105033/29807196-5be60dd6-8c82-11e7-8280-dd0071ddc5e8.JPG)
 
 To know more about the functionality of different tabs and their settings, user can see the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses). Please be sure to set the desired settings before processing an input file.
@@ -39,7 +58,7 @@ To know more about the functionality of different tabs and their settings, user 
 User can go to File in the Menu, click on _Load Samples|Projects|Peaks_ option in the File menu. Then navigate to the folder containing the sample data, select all .mzXML or .mzml files and click Open. A loading bar displays the progress at the bottom.
 ![](https://user-images.githubusercontent.com/31105033/29779454-3b31519c-8c30-11e7-9a5f-4f2c35380c4a.JPG)
 
-When the samples have loaded, user should see a sample panel on the left side. If it is not displayed automatically, click on the Show Samples Widget button on the toolbar. ElMaven automatically assigns a color to every sample. User can select/deselect any sample by clicking the checkbox on the left of the sample name.
+When the samples have loaded, user should see a sample panel on the left side. If it is not displayed automatically, click on the _Show Samples Widget_ button ![](https://user-images.githubusercontent.com/28925846/29509592-61a2d91e-8676-11e7-9873-5423566f0dce.png) on the toolbar. ElMaven automatically assigns a color to every sample. User can select/deselect any sample by clicking the checkbox on the left of the sample name.
 ![](https://user-images.githubusercontent.com/31105033/29779455-3b3d85c0-8c30-11e7-89ef-027a7b36bf32.png)
 
 ### Compound Database
