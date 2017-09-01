@@ -44,7 +44,7 @@ When the samples have loaded, user should see a sample panel on the left side. I
 
 ### Compound Database
 
-User can click on _Compounds_ option in the leftmost menu, navigate to the folder containing the standard database file, select the appropriate .csv file and click _Open_.
+User can click on _Compounds_ option in the leftmost menu, navigate to the folder containing the standard database file, select the appropriate .csv or .tab file and click _Open_.
 ![](https://user-images.githubusercontent.com/31105033/29807262-b271e616-8c82-11e7-9136-43020c18a2fa.JPG)
 
 This is a sample Compound Database:
@@ -53,7 +53,7 @@ It lists all metabolite names, chemical formula, HMDB ID, and the class/category
 
 **Marking Blanks**
 
-The user can mark the blanks by selecting the blank samples from the list on screen, and clicking on the _Petri Dish_ icon ![](https://user-images.githubusercontent.com/28925846/29875383-8020ef3c-8db7-11e7-8b15-5dc275ead6c6.png) in Samples menu.
+The user can mark the blanks by selecting the blank samples from the list in sample space, and clicking on the _Mark the Blanks_ icon ![](https://user-images.githubusercontent.com/28925846/29875383-8020ef3c-8db7-11e7-8b15-5dc275ead6c6.png) in Samples menu.
 ![](https://user-images.githubusercontent.com/31105033/29875739-667383f6-8d8a-11e7-9dc7-763864e629eb.png)
 
 Multiple blanks can be marked together. The blanks will appear black as shown in the image below:
