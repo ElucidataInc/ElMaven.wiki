@@ -1,6 +1,6 @@
 This is a tutorial for processing Unlabeled LC/MS data files through ElMaven.
 
-Content
+### Content
 
 - [Preprocessing](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#preprocessing)
 - [Launch ElMaven](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#launch-elmaven)
