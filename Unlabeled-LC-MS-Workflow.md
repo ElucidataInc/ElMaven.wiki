@@ -3,7 +3,7 @@ This is a tutorial for processing Unlabeled LC/MS data files through ElMaven.
 Content
 
 - [Preprocessing](Unlabeled-LC-MS-Workflow#markdown-header-Convert-files-to-mzml/mzxml-format-using-msConvert)
-- [Load Samples](Unlabeled-LC-MS-Workflow###Load-Samples)
+- [Load Samples](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#load-samples)
 
 ### Convert files to mzml/mzxml format using msConvert
 
