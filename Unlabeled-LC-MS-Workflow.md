@@ -29,7 +29,7 @@ msConvert can convert to an array of different formats but ElMaven primarily use
 
 ### Set Global Settings
 
-Global Settings can be changed from the Options dialog ![](). User will find different tabs like Instrumentation, File Import, Peak Detection, Isotope Detection etc.
+Global Settings can be changed from the _Options_ dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png). User will find different tabs like Instrumentation, File Import, Peak Detection, Isotope Detection etc.
 ![](https://user-images.githubusercontent.com/31105033/29807196-5be60dd6-8c82-11e7-8280-dd0071ddc5e8.JPG)
 
 To know more about the functionality of different tabs and their settings, user can see the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses). Please be sure to set the desired settings before processing an input file.
@@ -53,7 +53,7 @@ It lists all metabolite names, chemical formula, HMDB ID, and the class/category
 
 **Marking Blanks**
 
-The user can mark the blanks by selecting the blank samples from the list on screen, and clicking on the _Petri Dish_ icon in Samples menu.
+The user can mark the blanks by selecting the blank samples from the list on screen, and clicking on the _Petri Dish_ icon ![](https://user-images.githubusercontent.com/28925846/29875383-8020ef3c-8db7-11e7-8b15-5dc275ead6c6.png) in Samples menu.
 ![](https://user-images.githubusercontent.com/31105033/29875739-667383f6-8d8a-11e7-9dc7-763864e629eb.png)
 
 Multiple blanks can be marked together. The blanks will appear black as shown in the image below:
@@ -64,18 +64,18 @@ Multiple blanks can be marked together. The blanks will appear black as shown in
 
 Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak Rts in every sample to correct for this drift and brings the peaks closer to median Rt of the group.
 
-![](https://user-images.githubusercontent.com/31105033/29779460-3b6dc8b6-8c30-11e7-83a0-836febc48136.png)
+![](https://user-images.githubusercontent.com/31105033/29965245-892e5e74-8f2a-11e7-888c-5f2e1ebe5de0.PNG)
 
 In the above image, EIC for a UTP group is displayed. If the samples were aligned, all peaks would lie at the same RT. Since this is not the case the samples need to be aligned.
 
-Alignment visualization ![]() can be used to judge the extent of deviation from median RT.
+_Alignment visualization_ ![](https://user-images.githubusercontent.com/28925846/29519321-9d41d366-869a-11e7-8b66-858af8c2a42a.png) can be used to judge the extent of deviation from median RT.
 ![](https://user-images.githubusercontent.com/31105033/29817378-4ab73876-8ca7-11e7-9ccc-51cddf7675d9.JPG)
 
 In the above visualization, each box represents a peak from the selected group at its current RT. Samples are said to be perfectly aligned when all peak boxes lie on the same vertical axis. The peaks are considerably scattered in the above image and therefore the samples should be aligned for better grouping of peaks. 
 
 **Perform Alignment**
 
-Alignment settings can be adjusted using the Align button ![](). This example was aligned with _Loess fit_ algorithm with default parameters.
+Alignment settings can be adjusted using the Align button ![](https://user-images.githubusercontent.com/28925846/29511344-9741e6cc-867c-11e7-8c85-e8a4cee544f6.png). This example was aligned with _Loess fit_ algorithm with default parameters.
 ![](https://user-images.githubusercontent.com/31105033/29779459-3b64d6fc-8c30-11e7-86d8-41892a011795.png)
 
 Post-alignment the peaks in the group should appear closer to the median Rt of the group.
@@ -205,20 +205,20 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 3. The intensity levels are high. The blank intensities are lower. However, the peaks are spread over a long range of RTs, have poor grouping, and have forward trailing peak. If the signal to noise ratio was improved, this peak would probably not be detected.
 ![](https://user-images.githubusercontent.com/31105033/29805579-1e133ee6-8c7a-11e7-975c-8f336a05b7ec.JPG)
 
-4. In the following image, many sample intensities are missing from the intensities bar plots. Low intensity peaks do not have a Gaussian shape either. These peaks are probably noise which have been wrongly annotated. The peak shapes are poor, and the blank intensities are high as well.
-![](https://user-images.githubusercontent.com/31105033/29805578-1e11de8e-8c7a-11e7-8b3f-a01d60422534.JPG)
+4. In the following image, many sample intensities are missing from the intensities bar plots. Peaks do not have a Gaussian shape, nor good grouping. These peaks are probably noise which have been wrongly annotated. The blank intensities are high as well.
+![](https://user-images.githubusercontent.com/31105033/29966694-a9e26f06-8f30-11e7-8487-e6c1676dc551.PNG)
 
 5. This is a noisy group. There are no discrete peaks visible in the image. The X-axis is crowded with noise. The peak shape is sharp, triangular, or line-like; not Gaussian. The intensity levels are high, but so are noise levels.
 ![](https://user-images.githubusercontent.com/31105033/29805580-1e13fdd6-8c7a-11e7-9e56-08574b5f7290.JPG)
 Another example of a noisy peak:
 ![](https://user-images.githubusercontent.com/31105033/29805824-804ed1fa-8c7b-11e7-8ea2-a6d0894044cf.JPG)                                                                
 
-6. The peaks don’t have a Gaussian shape, and is also a little noisy. The intensity values are very low.
-![](https://user-images.githubusercontent.com/31105033/29805583-1e14c41e-8c7a-11e7-8c96-045c9d143232.JPG)
+6. The peaks don’t have a Gaussian shape, and are also noisy. The intensity values are very low.
+![](https://user-images.githubusercontent.com/31105033/29966961-dbed889a-8f31-11e7-95b6-549410932cf1.PNG)
 
 7. For low intensity groups like this, the peak characteristics can be determined by zooming in.
 ![](https://user-images.githubusercontent.com/31105033/29805586-1e2a11ca-8c7a-11e7-8688-accd599b052e.JPG)
-User can use the cursor to select the area of the peak as shown below
+The mouse can be used to select the area of the peak as shown below
 ![](https://user-images.githubusercontent.com/31105033/29805587-1e2cca8c-8c7a-11e7-936c-c7de9cdfdd32.JPG)
 On zooming, it will be easy to make a decision on peak quality
 ![](https://user-images.githubusercontent.com/31105033/29805585-1e276754-8c7a-11e7-98ef-8cd40416f27d.JPG)
@@ -233,7 +233,12 @@ There are multiple export options available for storing marked peak data. User c
 User can select _All, Good, Bad or Selected peaks_ to export.
 ![](https://user-images.githubusercontent.com/31105033/29779468-3bc6e28e-8c30-11e7-9489-2dfca3ef8cae.png)
 
-The _Export Groups to CSV_ option lets the user save the 'good'/'bad' labels along with the peak table. User also has the option to filter out rows that have a certain label while exporting the table.
+The _Export Groups to CSV_ option ![](https://user-images.githubusercontent.com/28925846/29774400-edf6a348-8c1e-11e7-9afd-993c0c5cffdc.png) lets the user save the 'good'/'bad' labels along with the peak table. User also has the option to filter out rows that have a certain label while exporting the table.
+
+_Generate PDF Report_ option ![](https://user-images.githubusercontent.com/28925846/29774398-edf2ece4-8c1e-11e7-9d12-663fd692c925.png) saves all EICs with their corresponding bar plots in a PDF file.
+
+_Export EICs to Json_ option ![](https://user-images.githubusercontent.com/28925846/29774395-edf0fd1c-8c1e-11e7-8669-70ad1d08ccb7.png) exports all EICs to a Json file.
+
 Another option is to export the peak data in .mzroll format that can be directly loaded into ElMaven by clicking on the Load _Samples|Projects|Peaksoption_ in the File menu. For this, user go the File option in the menu bar, and click on _'Save Project'_.
 
 ![](https://user-images.githubusercontent.com/31105033/29780576-e93d083c-8c33-11e7-9c44-db900946a36c.png)
