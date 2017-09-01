@@ -2,12 +2,23 @@ This is a tutorial for processing Unlabeled LC/MS data files through ElMaven.
 
 Content
 
-- [Preprocessing](Unlabeled-LC-MS-Workflow#markdown-header-Convert-files-to-mzml/mzxml-format-using-msConvert)
+- [Preprocessing](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#preprocessing)
+- [Launch ElMaven](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#launch-elmaven)
+- [Adjust Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#set-global-settings)
 - [Load Samples](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#load-samples)
+- [Load Compound Database](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#load-compound-database)
+- [Mark Blanks](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#mark-blanks)
+- [Alignment](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#alignment)
+- [Peak Grouping](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#peak-grouping)
+- [Baseline](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#baseline)
+- [Mass Spectra](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#mass-spectra)
+- [Peak Curation](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#peak-curation)
+- [Guidelines for Peak Picking](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#guidelines-for-peak-picking)
+- [Export options](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow#export-options)
 
-### Convert files to mzml/mzxml format using msConvert
+### Preprocessing
 
-msConvert is a command-line/ GUI tool that is used to convert between various mass spectroscopy data formats, developed and maintained by proteoWizard.
+msConvert is a command-line/ GUI tool that is used to convert between various mass spectroscopy data formats, developed and maintained by proteoWizard. Raw data files obtained from mass spectrometers need to be converted to certain acceptable formats before processing in ElMaven.
 
 **Input**
 
@@ -29,12 +40,15 @@ NOTE: It is important that Zlib compression is enabled by default in msConvert. 
 
 msConvert can convert to an array of different formats but ElMaven primarily uses .mzXML and .mzML formats.
 
-### Launch Maven
+### Launch ElMaven
+
+Once sample files are ready for processing, launch ElMaven.
 ![](https://user-images.githubusercontent.com/31105033/29807145-1c7de60a-8c82-11e7-86c1-f53d8c6f308c.JPG)
 
-### Set Global Settings
+### Adjust Global Settings
 
-Global Settings can be changed from the _Options_ dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png). User will find different tabs like Instrumentation, File Import, Peak Detection, Isotope Detection etc.
+Global Settings can be changed from the _Options_ dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png). There are 9 tabs in the dialog. Each of these tabs has parameters related to a different module in ElMaven. For example, 
+a tab for Instrumentation details, a tab for file import settings, et cetera.
 ![](https://user-images.githubusercontent.com/31105033/29807196-5be60dd6-8c82-11e7-8280-dd0071ddc5e8.JPG)
 
 To know more about the functionality of different tabs and their settings, user can see the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses). Please be sure to set the desired settings before processing an input file.
@@ -47,7 +61,7 @@ User can go to File in the Menu, click on _Load Samples|Projects|Peaks_ option i
 When the samples have loaded, user should see a sample panel on the left side. If it is not displayed automatically, click on the Show Samples Widget button on the toolbar. ElMaven automatically assigns a color to every sample. User can select/deselect any sample by clicking the checkbox on the left of the sample name.
 ![](https://user-images.githubusercontent.com/31105033/29779455-3b3d85c0-8c30-11e7-89ef-027a7b36bf32.png)
 
-### Compound Database
+### Load Compound Database
 
 User can click on _Compounds_ option in the leftmost menu, navigate to the folder containing the standard database file, select the appropriate .csv file and click _Open_.
 ![](https://user-images.githubusercontent.com/31105033/29807262-b271e616-8c82-11e7-9136-43020c18a2fa.JPG)
@@ -56,7 +70,7 @@ This is a sample Compound Database:
 ![](https://user-images.githubusercontent.com/31105033/29910126-4dbadbd6-8e46-11e7-9435-6ddeb696516d.PNG)
 It lists all metabolite names, chemical formula, HMDB ID, and the class/category of compounds they belong to (if known).
 
-**Marking Blanks**
+### Mark Blank Samples
 
 The user can mark the blanks by selecting the blank samples from the list on screen, and clicking on the _Petri Dish_ icon ![](https://user-images.githubusercontent.com/28925846/29875383-8020ef3c-8db7-11e7-8b15-5dc275ead6c6.png) in Samples menu.
 ![](https://user-images.githubusercontent.com/31105033/29875739-667383f6-8d8a-11e7-9dc7-763864e629eb.png)
@@ -230,7 +244,7 @@ On zooming, it will be easy to make a decision on peak quality
 
 NOTE: The user can mark any ambiguous peaks as good, and can review all such peaks later in the process.
 
-### Exporting data files out of ElMaven
+### Export options
 
 There are multiple export options available for storing marked peak data. User can either generate a PDF report to save the EIC for every metabolite, export data for a particular group in .csv format, or export the EICs to a Json file as shown below.
 ![](https://user-images.githubusercontent.com/31105033/29780575-e9373970-8c33-11e7-9807-31d4a06306f3.png)
