@@ -117,7 +117,7 @@ Further details on settings can be accessed [here](https://github.com/ElucidataI
 The user has an option to set _Ionization_ mode to _Positive, Negative or Neutral_ from the top left part of the screen:
 ![](https://user-images.githubusercontent.com/31105033/29872322-cea3bc1c-8dac-11e7-96e6-63af7147c50b.png)
 
-The _[m/z]_ option scans the groups to find any specific m/z value and plot its corresponding EIC. The _+/-_option to its right is to specify the expected mass resolution error in parts per million (ppm).  
+The _[m/z]_ option scans the groups to find any specific m/z value and plot its corresponding EIC. The _+/-_ option to its right is to specify the expected mass resolution error in parts per million (ppm).  
 ![](https://user-images.githubusercontent.com/31105033/29872323-ced09e8a-8dac-11e7-837f-88edf51258f1.png) 
 
 ### Mass Spectra
@@ -140,6 +140,7 @@ In the image below, Peak Table 3 has a drop down button with metabolites that sh
 ![](https://user-images.githubusercontent.com/31105033/29968317-b93418e4-8f38-11e7-8ca6-50d6ed855329.PNG)
 
 **Show Isotope Plots**
+
 This icon ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) on top displays the isotope plots for a group. Each bar in the plot represents the relative percentage of different isotopic species for the selected group in a sample.
 ![](https://user-images.githubusercontent.com/31105033/29967692-8141cc04-8f35-11e7-8804-ce6825a410d0.PNG)
 
