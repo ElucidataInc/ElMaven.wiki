@@ -118,15 +118,15 @@ Pre-alignment, the peaks were considerably scattered while the aligned peaks lie
 ### Peak Grouping
 
 Peak grouping is an integral part of the ElMaven workflow that categorizes all detected peaks into groups on the basis of certain user-controlled parameters. A group score is calculated for every peak during the process. The formula for this score takes into account the difference in Rt and intensities between peaks (smaller difference leads to a better score) and any existing overlap between them (higher extent of overlap leads to better score). All three parameters have certain weights attached to them that can be controlled by the user. The formula for the score can be found on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
-
-![](https://user-images.githubusercontent.com/31105033/29993936-e5200ec8-8fe1-11e7-9a0b-2e81571d1afd.PNG)
+![](https://user-images.githubusercontent.com/21240516/28222428-181bd7ea-68e5-11e7-875a-e77318a978c0.png)
 ![](https://user-images.githubusercontent.com/31105033/29827628-150cfd68-8cf8-11e7-82d0-90c3698f7de0.png)
 
 The above image shows two groups in the EIC window. The highlighted (solid circles) peaks belong to group A, the peaks to its left with empty circles belong to another group B. The short peaks in group A that are close to the baseline and peaks in group B come from the same samples. Additionally, the high intensity peaks of group A have a similar peak shape to group B peaks. These peaks might have been wrongly classified into separate groups because of the difference in Rt range of the two sets of peaks. The weights attached to difference in Rt and intensities, and extent of overlap can be adjusted for better grouping.
 
-Grouping parameters can be changed from the Options dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png)
+Grouping parameters can be changed from the Options button ![]()
+![](https://user-images.githubusercontent.com/31105033/29818505-29a51bda-8cac-11e7-90e4-3c203e550701.JPG)
 
-![](https://user-images.githubusercontent.com/31105033/29993937-e521dc58-8fe1-11e7-91a1-15693ff47103.PNG)
+![](https://user-images.githubusercontent.com/21240516/28223059-845df24c-68e7-11e7-936d-93aa680fa9e0.png)
 ![](https://user-images.githubusercontent.com/31105033/29827629-153747a8-8cf8-11e7-9713-c7b102720215.png)
 
 Giving less priority to difference in RTs and intensities results in the two groups being merged into a single group while the peaks that lay close to the baseline are no longer classified as valid peaks.
@@ -168,7 +168,7 @@ In the image below, Peak Table 3 has a drop down button with metabolites that sh
 
 **Show Isotope Plots**
 
-This icon ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) on top displays the isotope plots for a group. Each bar in the plot represents the relative percentage of different isotopic species for the selected group in a sample.
+This icon ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) on top displays the isotope plots for a group. The red colored bar plot for UTP group is shown below. Each bar in the plot represents the relative percentage of different isotopic species for the selected group in a sample.
 ![](https://user-images.githubusercontent.com/31105033/29967692-8141cc04-8f35-11e7-8804-ce6825a410d0.PNG)
 
 
@@ -185,7 +185,7 @@ To use manual curation using the compound DB widget, the user has to iterate ove
 
 Once on a compound, ElMaven shows the highest ranked group for that M/Z. The user can now choose a group or reject it. There are two ways to do this.
 
-In the first workflow, the user needs to double click on the peak group of his choice. This will get the Rt line to the median of the group and also add the metabolite to the bookmarks table (as shown in the image below). User can read more about the bookmarks table here.
+In the first workflow, the user needs to double click on the peak group of his choice. This will get the Rt line to the median of the group and also add the metabolite to the bookmarks table (as shown in the image below). User can read more about the bookmarks table ![here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#5-eic-window).
 ![](https://user-images.githubusercontent.com/31105033/29808059-3af422c0-8cb4-11e7-9d30-e81247912d4b.png)
 
 When the user selects the first group she would be asked if she would like to auto-save the state of the application. This feature allows the user to go back to his curated peaks if she so wishes in future.
