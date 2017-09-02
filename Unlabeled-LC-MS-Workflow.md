@@ -34,7 +34,7 @@ msConvert supports the following formats:
 The settings used for msConvert as a GUI tool are captured in the following screenshots:
 ![](https://user-images.githubusercontent.com/31105033/29806555-76a41a08-8c7f-11e7-8801-24a47a992118.png)
 
-NOTE: It is important that Zlib compression is enabled by default in msConvert. ElMAVEN in its current form does not support Zlib compression. Make sure to uncheck "Use Zlib compression" box.
+NOTE: Zlib compression is enabled by default in msConvert. ElMAVEN in its current form does not support Zlib compression. It is important to uncheck "Use Zlib compression" box.
 
 **Output**
 
@@ -106,8 +106,8 @@ Pre-alignment, the peaks were considerably scattered while the aligned peaks lie
 
 ### Peak Grouping
 
-Peak grouping is an integral part of the ElMaven workflow that categorizes all detected peaks into groups on the basis of certain user-controlled parameters. A group score is calculated for every peak during the process. The formula for this score takes into account the difference in Rt and intensities between peaks (smaller difference leads to a better score) and any existing overlap between them (higher extent of overlap leads to better score). All three parameters have certain weights attached to them that can be controlled by the user. The formula for the score can be found on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
-![](https://user-images.githubusercontent.com/21240516/28222428-181bd7ea-68e5-11e7-875a-e77318a978c0.png)
+Peak grouping is an integral part of the ElMaven workflow that categorizes all detected peaks into groups on the basis of certain user-controlled parameters. A group score is calculated for every peak during the process. The formula for this score takes into account the difference in Rt and intensities between peaks (smaller difference leads to a better score) and any existing overlap between them (higher extent of overlap leads to better score). All three parameters have certain weights attached to them that can be controlled by the user. The formula for the score is shown in the image. More details on it can be found on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#peak-grouping).
+![](https://user-images.githubusercontent.com/31105033/29993854-45d589e8-8fe0-11e7-9b3c-04f193f8dbe0.PNG)
 ![](https://user-images.githubusercontent.com/31105033/29827628-150cfd68-8cf8-11e7-82d0-90c3698f7de0.png)
 
 The above image shows two groups in the EIC window. The highlighted (solid circles) peaks belong to group A, the peaks to its left with empty circles belong to another group B. The short peaks in group A that are close to the baseline and peaks in group B come from the same samples. Additionally, the high intensity peaks of group A have a similar peak shape to group B peaks. These peaks might have been wrongly classified into separate groups because of the difference in Rt range of the two sets of peaks. The weights attached to difference in Rt and intensities, and extent of overlap can be adjusted for better grouping.
@@ -115,9 +115,7 @@ The above image shows two groups in the EIC window. The highlighted (solid circl
 Grouping parameters can be changed from the Options button ![]()
 ![](https://user-images.githubusercontent.com/31105033/29818505-29a51bda-8cac-11e7-90e4-3c203e550701.JPG)
 
-![](https://user-images.githubusercontent.com/21240516/28223059-845df24c-68e7-11e7-936d-93aa680fa9e0.png)
-![](https://user-images.githubusercontent.com/31105033/29827629-153747a8-8cf8-11e7-9713-c7b102720215.png)
-
+![](https://user-images.githubusercontent.com/31105033/29993855-45d7183a-8fe0-11e7-9f7d-37e51277e261.PNG)
 Giving less priority to difference in RTs and intensities results in the two groups being merged into a single group while the peaks that lay close to the baseline are no longer classified as valid peaks.
 
 ### Baseline
@@ -131,7 +129,7 @@ The corresponding peaks are indicated with solid circles:
 The baseline correction can be done in the _Peak Detection_ tab by clicking on _Options_ button:
 ![](https://user-images.githubusercontent.com/31105033/29868873-4e57ef1e-8d9e-11e7-9d15-6b7d0a999da5.JPG)
 
-Further details on settings can be accessed [here](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
+Further details on settings can be accessed [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#peak-detection).
 
 The user has an option to set _Ionization_ mode to _Positive, Negative or Neutral_ from the top left part of the screen:
 ![](https://user-images.githubusercontent.com/31105033/29872322-cea3bc1c-8dac-11e7-96e6-63af7147c50b.png)
@@ -157,7 +155,7 @@ To use manual curation using the compound DB widget, the user has to iterate ove
 
 Once on a compound, ElMaven shows the highest ranked group for that M/Z. The user can now choose a group or reject it. There are two ways to do this.
 
-In the first workflow, the user needs to double click on the peak group of his choice. This will get the Rt line to the median of the group and also add the metabolite to the bookmarks table (as shown in the image below). User can read more about the bookmarks table here.
+In the first workflow, the user needs to double click on the peak group of his choice. This will get the Rt line to the median of the group and also add the metabolite to the bookmarks table (as shown in the image below). User can read more about the bookmarks table ![here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#5-eic-window).
 ![](https://user-images.githubusercontent.com/31105033/29808059-3af422c0-8cb4-11e7-9d30-e81247912d4b.png)
 
 When the user selects the first group she would be asked if she would like to auto-save the state of the application. This feature allows the user to go back to his curated peaks if she so wishes in future.
