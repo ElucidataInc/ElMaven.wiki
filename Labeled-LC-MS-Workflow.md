@@ -154,7 +154,7 @@ Mass Spectra Widget ![](https://user-images.githubusercontent.com/28925846/29878
 
 ### Isotope Detection
 
-The _Peas_ dialog ![](https://user-images.githubusercontent.com/28925846/29552508-527c771e-8735-11e7-93a9-1b37029eb072.png) can be used to detect labeled peaks along with the unlabeled ones in the Peaks Table.
+The _Peaks_ dialog ![](https://user-images.githubusercontent.com/28925846/29552508-527c771e-8735-11e7-93a9-1b37029eb072.png) can be used to detect labeled peaks along with the unlabeled ones in the Peaks Table.
 ![](https://user-images.githubusercontent.com/31105033/29967885-7d866498-8f36-11e7-9424-4ba4a27ffd9c.PNG)
 
 On opening the _Feature Detection Selection_ tab, the _Report Isotopic Peaks_ box must be checked. Clicking on the _Isotope Detection Options_ gives the following window. Alternately, these settings can also be accessed from the _Options_ dialog.
