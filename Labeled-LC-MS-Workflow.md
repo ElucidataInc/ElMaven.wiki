@@ -118,7 +118,7 @@ Pre-alignment, the peaks were considerably scattered while the aligned peaks lie
 
 ### Peak Grouping
 
-Peak grouping is an integral part of the ElMaven workflow that categorizes all detected peaks into groups on the basis of certain user-controlled parameters. A group score is calculated for every peak during the process. The formula for this score takes into account the difference in Rt and intensities between peaks (smaller difference leads to a better score) and any existing overlap between them (higher extent of overlap leads to better score). All three parameters have certain weights attached to them that can be controlled by the user. The formula for the score can be found on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#peak-grouping).
+Peak grouping is an integral part of the ElMaven workflow that categorizes all detected peaks into groups on the basis of certain user-controlled parameters. A group score is calculated for every peak during the process. The formula for this score takes into account the difference in Rt and intensities between peaks (smaller difference leads to a better score) and any existing overlap between them (higher extent of overlap leads to better score). All three parameters have certain weights attached to them that can be controlled by the user. The formula for the Peak Grouping score can be seen in the window in the image below. More details on the score can be found on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#peak-grouping).
 ![](https://user-images.githubusercontent.com/31105033/29993854-45d589e8-8fe0-11e7-9b3c-04f193f8dbe0.PNG)
 ![](https://user-images.githubusercontent.com/31105033/29827628-150cfd68-8cf8-11e7-82d0-90c3698f7de0.png)
 
@@ -143,7 +143,7 @@ The corresponding peaks are indicated with solid circles:
 The baseline correction can be done in the _Peak Detection_ tab by clicking on _Options_ button:
 ![](https://user-images.githubusercontent.com/31105033/29868873-4e57ef1e-8d9e-11e7-9d15-6b7d0a999da5.JPG)
 
-Further details on settings can be accessed [here](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
+Further details on settings can be accessed [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#peak-detection).
 
 
 ### Mass Spectra
