@@ -34,16 +34,18 @@ msConvert supports the following formats:
 The settings used for msConvert as a GUI tool are captured in the following screenshots:
 ![](https://user-images.githubusercontent.com/31105033/29806555-76a41a08-8c7f-11e7-8801-24a47a992118.png)
 
-NOTE: It is important that Zlib compression is enabled by default in msConvert. ElMAVEN in its current form does not support Zlib compression. Make sure to uncheck "Use Zlib compression" box.
+NOTE: Zlib compression is enabled by default in msConvert. ElMAVEN in its current form does not support Zlib compression. It is important to uncheck "Use Zlib compression" box.
 
 **Output**
 
 msConvert can convert to an array of different formats but ElMaven primarily uses .mzXML and .mzML formats.
 
+
 ### Launch ElMaven
 
 Once sample files are ready for processing, launch ElMaven.
 ![](https://user-images.githubusercontent.com/31105033/29807145-1c7de60a-8c82-11e7-86c1-f53d8c6f308c.JPG)
+
 
 ### Adjust Global Settings
 
@@ -51,7 +53,14 @@ Global Settings can be changed from the _Options_ dialog ![](https://user-images
 a tab for Instrumentation details, a tab for file import settings, et cetera.
 ![](https://user-images.githubusercontent.com/31105033/29807196-5be60dd6-8c82-11e7-8280-dd0071ddc5e8.JPG)
 
+The user has an option to set _Ionization_ mode to _Positive, Negative or Neutral_ from the top left part of the screen:
+![](https://user-images.githubusercontent.com/31105033/29872322-cea3bc1c-8dac-11e7-96e6-63af7147c50b.png)
+
+The _[m/z]_ option scans the groups to find any specific m/z value and plot its corresponding EIC. The _+/-_ option to its right is to specify the expected mass resolution error in parts per million (ppm).  
+![](https://user-images.githubusercontent.com/31105033/29872323-ced09e8a-8dac-11e7-837f-88edf51258f1.png) 
+
 To know more about the functionality of different tabs and their settings, user can see the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses). Please be sure to set the desired settings before processing an input file.
+
 
 ### Load Samples
 
@@ -60,6 +69,7 @@ User can go to File in the Menu, click on _Load Samples|Projects|Peaks_ option i
 
 When the samples have loaded, user should see a sample panel on the left side. If it is not displayed automatically, click on the _Show Samples Widget_ button ![](https://user-images.githubusercontent.com/28925846/29509592-61a2d91e-8676-11e7-9873-5423566f0dce.png) on the toolbar. ElMaven automatically assigns a color to every sample. User can select/deselect any sample by clicking the checkbox on the left of the sample name.
 ![](https://user-images.githubusercontent.com/31105033/29779455-3b3d85c0-8c30-11e7-89ef-027a7b36bf32.png)
+
 
 ### Compound Database
 
@@ -104,6 +114,7 @@ Post-alignment the peaks in the group should appear closer to the median Rt of t
 
 Pre-alignment, the peaks were considerably scattered while the aligned peaks lie nearly on the same axis. User can run alignment again with different parameters if required (or with a different algorithm). Further details on Alignment settings are available on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
 
+
 ### Peak Grouping
 
 Peak grouping is an integral part of the ElMaven workflow that categorizes all detected peaks into groups on the basis of certain user-controlled parameters. A group score is calculated for every peak during the process. The formula for this score takes into account the difference in Rt and intensities between peaks (smaller difference leads to a better score) and any existing overlap between them (higher extent of overlap leads to better score). All three parameters have certain weights attached to them that can be controlled by the user. The formula for the score can be found on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
@@ -120,6 +131,7 @@ Grouping parameters can be changed from the Options button ![]()
 
 Giving less priority to difference in RTs and intensities results in the two groups being merged into a single group while the peaks that lay close to the baseline are no longer classified as valid peaks.
 
+
 ### Baseline
 
 When measuring a number of peaks, it is often more effective to subtract an estimated baseline from the data. This baseline should be set where ideally no peaks occur. Although sometimes the program sets a particular baseline such that one or more peaks occur below that baseline value. In the following image, the dashed line represents each baseline:
@@ -133,16 +145,12 @@ The baseline correction can be done in the _Peak Detection_ tab by clicking on _
 
 Further details on settings can be accessed [here](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses).
 
-The user has an option to set _Ionization_ mode to _Positive, Negative or Neutral_ from the top left part of the screen:
-![](https://user-images.githubusercontent.com/31105033/29872322-cea3bc1c-8dac-11e7-96e6-63af7147c50b.png)
-
-The _[m/z]_ option scans the groups to find any specific m/z value and plot its corresponding EIC. The _+/-_ option to its right is to specify the expected mass resolution error in parts per million (ppm).  
-![](https://user-images.githubusercontent.com/31105033/29872323-ced09e8a-8dac-11e7-837f-88edf51258f1.png) 
 
 ### Mass Spectra
 
 Mass Spectra Widget ![](https://user-images.githubusercontent.com/28925846/29878828-26c4c8c8-8dc1-11e7-8ff6-f0962ce07bb4.png) displays each peak, its mass, and intensity for a scan. As the widget shows all detected masses in a scan, the ppm window for the EIC and consequently grouping can be adjusted accordingly. This feature is especially useful for MS/MS data and isotopic detection. 
 ![](https://user-images.githubusercontent.com/28925846/29877841-5dc3e7a8-8dbe-11e7-804c-a897c15fe763.JPG)
+
 
 ### Isotope Detection
 
@@ -162,6 +170,7 @@ In the image below, Peak Table 3 has a drop down button with metabolites that sh
 
 This icon ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) on top displays the isotope plots for a group. Each bar in the plot represents the relative percentage of different isotopic species for the selected group in a sample.
 ![](https://user-images.githubusercontent.com/31105033/29967692-8141cc04-8f35-11e7-8804-ce6825a410d0.PNG)
+
 
 ### Peak Curation
 
