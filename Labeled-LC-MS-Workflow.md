@@ -208,7 +208,7 @@ To use manual curation using the compound DB widget, the user has to iterate ove
 Once on a compound, ElMaven shows the highest ranked group for that m/z. The user can now choose a group or reject it. There are two ways to do this.
 
 In the first workflow, the user needs to double click on the peak group of his choice. This will get the Rt line to the median of the group and also add the metabolite to the bookmarks table (as shown in the image below). User can read more about the bookmarks table [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#5-eic-window).
-![](https://user-images.githubusercontent.com/31105033/29996023-581c63f4-9014-11e7-9027-64c23e769a16.PNG)
+![](https://user-images.githubusercontent.com/31105033/29996024-581d232a-9014-11e7-8487-a0278e51639a.PNG)
 ![](https://user-images.githubusercontent.com/31105033/29996020-57f83ab0-9014-11e7-88e5-3d216da7eeae.PNG)
 
 When the user selects the first group she would be asked if she would like to auto-save the state of the application. This feature allows the user to go back to his curated peaks if she so wishes in future.
