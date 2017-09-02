@@ -154,11 +154,31 @@ Mass Spectra Widget ![](https://user-images.githubusercontent.com/28925846/29878
 
 ### Isotope Detection
 
-The _Options_ dialog can be used to detect labeled peaks along with the unlabeled ones in the Peaks Table.
+The _Peas_ dialog ![](https://user-images.githubusercontent.com/28925846/29552508-527c771e-8735-11e7-93a9-1b37029eb072.png) can be used to detect labeled peaks along with the unlabeled ones in the Peaks Table.
 ![](https://user-images.githubusercontent.com/31105033/29967885-7d866498-8f36-11e7-9424-4ba4a27ffd9c.PNG)
 
-On opening the _Feature Detection Selection_ tab, the _Report Isotopic Peaks_ box must be checked.
+On opening the _Feature Detection Selection_ tab, the _Report Isotopic Peaks_ box must be checked. Clicking on the _Isotope Detection Options_ gives the following window. Alternately, these settings can also be accessed from the _Options_ dialog.
 ![](https://user-images.githubusercontent.com/31105033/29968316-b93262e2-8f38-11e7-9be9-366b2f1b75a1.PNG)
+
+- _Bookmarks, peak detection, file export_- To select the labeled atoms that should be used in bookmarking, peak detection and export. D2: Deuterium, C13: Labeled carbon, N15: Labeled nitrogen, S34: Labeled sulphur.
+
+- _Isotopic barplot_- To select the labeled atoms that should be displayed in the isotopic barplot. D2: Deuterium, C13: Labeled carbon, N15: Labeled nitrogen, S34: Labeled sulphur.
+
+- _Isotopic widget_- To select the labeled atoms that should be displayed in the isotopic widget. D2: Deuterium, C13: Labeled carbon, N15: Labeled nitrogen, S34: Labeled sulphur.
+
+- _Number of M+n isotopes_- To set the maximum number of labeled atoms per ion in the experiment. 
+
+- _Abundance Threshold_- To set the minimum threshold for isotopic abundance. Isotopic abundance is the ratio of intensity of isotopic peak over the parent peak.
+
+**Filter Isotopic Peaks based on these criteria**
+- _Minimum Isotope-Parent Correlation_- To set the minimum threshold for isotope-parent peak correlation. This correlation is a measure of how often they appear together.
+
+- _Isotope is within [X] scans of parent_- To set the maximum scan difference between isotopic and parent peaks. This is a measure of how closely they appear together on the RT scale. 
+
+- _Maximum % Error to Natural Abundance_- To set the maximum natural abundance error expected. Natural abundance of an isotope is the expected ratio of amount of isotope over the amount of parent molecule in nature. Error is the difference between observed and natural abundance as a fraction of natural abundance.
+
+- _Correct for Natural C13 Isotope Abundance_- The box should be checked to correct for natural C13 abundance.
+
 
 The _EIC Processing and Filtering_ tab gives settings like _Minimum Signal/Noise Ratio_ to adjust the quality of peaks.
 ![](https://user-images.githubusercontent.com/31105033/29968318-b934278a-8f38-11e7-863a-3ad5dad4b3b0.PNG)
