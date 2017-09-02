@@ -203,19 +203,20 @@ Although, for labeled data Automatic Peak Curation is not meaningful because it 
 **Manual Peak Curation using Compound DB widget**
 
 To use manual curation using the compound DB widget, the user has to iterate over all the compounds in the compound DB on the extreme left of the window, as highlighted in the image below.
-![](https://user-images.githubusercontent.com/31105033/29808058-3af31268-8cb4-11e7-86a3-7ee5371af359.png)
+![](https://user-images.githubusercontent.com/31105033/29808059-3af422c0-8cb4-11e7-9d30-e81247912d4b.png)
 
 Once on a compound, ElMaven shows the highest ranked group for that m/z. The user can now choose a group or reject it. There are two ways to do this.
 
 In the first workflow, the user needs to double click on the peak group of his choice. This will get the Rt line to the median of the group and also add the metabolite to the bookmarks table (as shown in the image below). User can read more about the bookmarks table [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#5-eic-window).
-![](https://user-images.githubusercontent.com/31105033/29808059-3af422c0-8cb4-11e7-9d30-e81247912d4b.png)
+![](https://user-images.githubusercontent.com/31105033/29996023-581c63f4-9014-11e7-9027-64c23e769a16.PNG)
+![](https://user-images.githubusercontent.com/31105033/29996020-57f83ab0-9014-11e7-88e5-3d216da7eeae.PNG)
 
 When the user selects the first group she would be asked if she would like to auto-save the state of the application. This feature allows the user to go back to his curated peaks if she so wishes in future.
-![](https://user-images.githubusercontent.com/31105033/29808057-3af1ec76-8cb4-11e7-98e0-db73d80e4639.png)
+![](https://user-images.githubusercontent.com/31105033/29996021-57fe1fc0-9014-11e7-82c2-38204eda1247.PNG)
 
 The other sub-workflow is to mark peaks good or bad from the top of the EIC as shown in the screenshots below.
-![](https://user-images.githubusercontent.com/31105033/29808061-3afa21e8-8cb4-11e7-9fcf-9fba7f8a4021.png)
-![](https://user-images.githubusercontent.com/31105033/29808062-3afb10f8-8cb4-11e7-8a7d-8afc5e324188.png)
+![](https://user-images.githubusercontent.com/31105033/29996023-581c63f4-9014-11e7-9027-64c23e769a16.PNG)
+![](https://user-images.githubusercontent.com/31105033/29996022-581c3cbc-9014-11e7-8955-4752be0adb1a.PNG)
 
 Qualifying peaks as good or bad is explained in the next few sections.
 
