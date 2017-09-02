@@ -63,7 +63,7 @@ c) Moving Average- It takes the simple average of all points over time. Signal b
 #### Isotope Detection
 ![](https://user-images.githubusercontent.com/28925846/29772496-b1680ec4-8c16-11e7-81ea-2308c552a30d.png "Isotope Detection")
 
-**Sample Are Labeled?**
+**Are Sample Labeled?**
 - _Bookmarks, peak detection, file export_- Select the labeled atoms that should be used in bookmarking, peak detection and export. D2: Deuterium, C13: Labeled carbon, N15: Labeled nitrogen, S34: Labeled sulphur.
 
 - _Isotopic barplot_- Select the labeled atoms that should be displayed in the isotopic barplot. D2: Deuterium, C13: Labeled carbon, N15: Labeled nitrogen, S34: Labeled sulphur.
