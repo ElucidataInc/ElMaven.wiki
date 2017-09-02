@@ -72,7 +72,7 @@ It lists all metabolite names, chemical formula, HMDB ID, and the class/category
 
 ### Mark Blank Samples
 
-The user can mark the blanks by selecting the blank samples from the list on screen, and clicking on the _Petri Dish_ icon ![](https://user-images.githubusercontent.com/28925846/29875383-8020ef3c-8db7-11e7-8b15-5dc275ead6c6.png) in Samples menu.
+The user can mark the blanks by selecting the blank samples from the list on screen, and clicking on the _Set as a Blank Sample_ icon ![](https://user-images.githubusercontent.com/28925846/29875383-8020ef3c-8db7-11e7-8b15-5dc275ead6c6.png) in Samples menu.
 ![](https://user-images.githubusercontent.com/31105033/29875739-667383f6-8d8a-11e7-9dc7-763864e629eb.png)
 
 Multiple blanks can be marked together. The blanks will appear black as shown in the image below:
