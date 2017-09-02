@@ -2,7 +2,7 @@ This is a tutorial for processing Labeled LC/MS data files through ElMaven.
 
 #### Content
 
-- [Preprocessing](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#preprocessing)
+- [Pre-processing](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#preprocessing)
 - [Launch ElMaven](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#launch-elmaven)
 - [Adjust Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#set-global-settings)
 - [Load Samples](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#load-samples)
@@ -12,11 +12,12 @@ This is a tutorial for processing Labeled LC/MS data files through ElMaven.
 - [Peak Grouping](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#peak-grouping)
 - [Baseline](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#baseline)
 - [Mass Spectra](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#mass-spectra)
+- [Isotopes Detection](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#isotope-detection)
 - [Peak Curation](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#peak-curation)
 - [Guidelines for Peak Picking](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#guidelines-for-peak-picking)
 - [Export options](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#export-options)
 
-### Preprocessing
+### Pre-processing
 
 msConvert is a command-line/ GUI tool that is used to convert between various mass spectroscopy data formats, developed and maintained by proteoWizard. Raw data files obtained from mass spectrometers need to be converted to certain acceptable formats before processing in ElMaven.
 
