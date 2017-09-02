@@ -189,7 +189,7 @@ In the image below, Peak Table 3 has a drop down button with metabolites that sh
 **Show Isotope Plots**
 
 This icon ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) on top displays the isotope plots for a group. The red colored bar plot for UTP group is shown below. Each bar in the plot represents the relative percentage of different isotopic species for the selected group in a sample.
-![](https://user-images.githubusercontent.com/31105033/29967692-8141cc04-8f35-11e7-8804-ce6825a410d0.PNG)
+![](https://user-images.githubusercontent.com/31105033/29994683-ec601960-8ff2-11e7-8433-f5c709c893aa.PNG)
 
 
 ### Peak Curation
