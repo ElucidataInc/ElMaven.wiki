@@ -55,10 +55,10 @@ a tab for Instrumentation details, a tab for file import settings, et cetera.
 ![](https://user-images.githubusercontent.com/31105033/29807196-5be60dd6-8c82-11e7-8280-dd0071ddc5e8.JPG)
 
 The user has an option to set _Ionization_ mode to _Positive, Negative or Neutral_ from the top left part of the screen:
-![](https://user-images.githubusercontent.com/31105033/29872322-cea3bc1c-8dac-11e7-96e6-63af7147c50b.png)
+![](https://user-images.githubusercontent.com/31105033/29995851-c1ff44c0-9010-11e7-9aff-67a66a257a91.png)
 
 The _[m/z]_ option scans the groups to find any specific m/z value and plot its corresponding EIC. The _+/-_ option to its right is to specify the expected mass resolution error in parts per million (ppm).  
-![](https://user-images.githubusercontent.com/31105033/29872323-ced09e8a-8dac-11e7-837f-88edf51258f1.png) 
+![](https://user-images.githubusercontent.com/31105033/29995850-c1fedb20-9010-11e7-90cf-e3b7ee65b519.png) 
 
 To know more about the functionality of different tabs and their settings, user can see the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses). Please be sure to set the desired settings before processing an input file.
 
@@ -137,10 +137,10 @@ Giving less priority to difference in RTs and intensities results in the two gro
 When measuring a number of peaks, it is often more effective to subtract an estimated baseline from the data. This baseline should be set where ideally no peaks occur. Although sometimes the program sets a particular baseline such that one or more peaks occur below that baseline value. In the following image, the dashed line represents each baseline:
 ![](https://user-images.githubusercontent.com/31105033/29868874-4e8121fe-8d9e-11e7-90fa-c8ba833c09bf.JPG)
 
-The corresponding peaks are indicated with solid circles:
+The corresponding peaks are indicated with solid circles
 ![](https://user-images.githubusercontent.com/31105033/29868877-4eaa67bc-8d9e-11e7-9128-a5265aef2c0f.JPG)
 
-The baseline correction can be done in the _Peak Detection_ tab by clicking on _Options_ button:
+The baseline correction can be done in the _Peak Detection_ tab by clicking on _Options_ button
 ![](https://user-images.githubusercontent.com/31105033/29868873-4e57ef1e-8d9e-11e7-9d15-6b7d0a999da5.JPG)
 
 Further details on settings can be accessed [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#peak-detection).
@@ -198,7 +198,7 @@ Generally there are two broad workflows to curate peaks in ElMaven:
 - Manual Peak Curation using Compound DB widget
 - Automated Peak Curation
 
-Although, for Labeled data the Automatic Peak Curation is not meaningful because it will not curate any labeled groups.
+Although, for labeled data Automatic Peak Curation is not meaningful because it will not curate any labeled groups.
 
 **Manual Peak Curation using Compound DB widget**
 
