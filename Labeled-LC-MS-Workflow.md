@@ -2,7 +2,7 @@ This is a tutorial for processing Labeled LC/MS data files through ElMaven.
 
 #### Content
 
-- [Pre-processing](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#preprocessing)
+- [Pre-processing](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#pre-processing)
 - [Launch ElMaven](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#launch-elmaven)
 - [Adjust Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#set-global-settings)
 - [Load Samples](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#load-samples)
@@ -155,7 +155,7 @@ Mass Spectra Widget ![](https://user-images.githubusercontent.com/28925846/29878
 
 ### Isotope Detection
 
-The global settings in _Options_ dialog can be used to detect labeled peaks along with the unlabeled ones in the Peaks Table.
+The _Options_ dialog can be used to detect labeled peaks along with the unlabeled ones in the Peaks Table.
 ![](https://user-images.githubusercontent.com/31105033/29967885-7d866498-8f36-11e7-9424-4ba4a27ffd9c.PNG)
 
 On opening the _Feature Detection Selection_ tab, the _Report Isotopic Peaks_ box must be checked.
@@ -184,7 +184,7 @@ There are multiple ways to curate peaks in ElMaven, though following are the two
 To use manual curation using the compound DB widget, the user has to iterate over all the compounds in the compound DB on the extreme left of the window, as highlighted in the image below.
 ![](https://user-images.githubusercontent.com/31105033/29808058-3af31268-8cb4-11e7-86a3-7ee5371af359.png)
 
-Once on a compound, ElMaven shows the highest ranked group for that M/Z. The user can now choose a group or reject it. There are two ways to do this.
+Once on a compound, ElMaven shows the highest ranked group for that m/z. The user can now choose a group or reject it. There are two ways to do this.
 
 In the first workflow, the user needs to double click on the peak group of his choice. This will get the Rt line to the median of the group and also add the metabolite to the bookmarks table (as shown in the image below). User can read more about the bookmarks table ![here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#5-eic-window).
 ![](https://user-images.githubusercontent.com/31105033/29808059-3af422c0-8cb4-11e7-9d30-e81247912d4b.png)
@@ -205,7 +205,7 @@ ElMaven can automatically select high intensity and high quality groups. This wo
 ![](https://user-images.githubusercontent.com/31105033/29808060-3af5beaa-8cb4-11e7-9ee8-b561e96f0baf.png)
 
 
-This dialog box is the peak detection widget. The user can read more about it here. Upon selecting the most default parameters, the user can click on _Find peaks_ to select the most important peaks. Once the peak detection is completed a peak table shows up on the bottom of the window.
+This dialog box ![](https://user-images.githubusercontent.com/28925846/29552508-527c771e-8735-11e7-93a9-1b37029eb072.png) is the peak detection widget. The user can read more about it ![here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#8-peak-detection). Upon selecting the most default parameters, the user can click on _Find peaks_ to select the most important peaks. Once the peak detection is completed a peak table shows up on the bottom of the window.
 ![](https://user-images.githubusercontent.com/31105033/29808065-3b21ffc4-8cb4-11e7-8e4b-921b87dd468a.png)
 
 The user can now iterate over these peaks by marking them as good or bad by clicking on the good or bad buttons present in the peaks table as shown below.
