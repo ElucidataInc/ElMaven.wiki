@@ -259,7 +259,7 @@ Qualifying peaks as good or bad is explained in the next few sections.
 
 **A good peak would look similar to the following peaks:**
 
-![](https://user-images.githubusercontent.com/31105033/29779464-3b8b3de2-8c30-11e7-8da8-b358867413d3.png)
+![](https://user-images.githubusercontent.com/31105033/30014996-7bc8695c-916c-11e7-8a1c-a7a314370acd.PNG)
 ![](https://user-images.githubusercontent.com/31105033/29805584-1e258524-8c7a-11e7-836f-11634cd61287.JPG)
 
 - Gaussian shape
