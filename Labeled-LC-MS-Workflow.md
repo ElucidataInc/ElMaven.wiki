@@ -220,7 +220,8 @@ Although, for labeled data Automatic Peak Curation is not meaningful because it 
 **Manual Peak Curation using Compound DB widget**
 
 To use manual curation using the compound DB widget, the user has to iterate over all the compounds in the compound DB on the extreme left of the window, as highlighted in the image below.
-![](https://user-images.githubusercontent.com/31105033/29808059-3af422c0-8cb4-11e7-9d30-e81247912d4b.png)
+![](https://user-images.githubusercontent.com/31105033/30029163-b37781ec-91a5-11e7-942f-2912c8974ce2.PNG)
+![](https://user-images.githubusercontent.com/31105033/30029164-b378f8ec-91a5-11e7-9b19-890fb2262f8f.PNG)
 
 Once on a compound, ElMaven shows the highest ranked group for that m/z. The user can now choose a group or reject it. There are two ways to do this.
 
