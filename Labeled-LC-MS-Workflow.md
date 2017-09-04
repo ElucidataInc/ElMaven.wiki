@@ -205,21 +205,20 @@ Although, for labeled data Automatic Peak Curation is not meaningful because it 
 
 Clicking the _Peaks_ icon ![](https://user-images.githubusercontent.com/28925846/29552508-527c771e-8735-11e7-93a9-1b37029eb072.png) on the top opens the settings dialog.
 
-![]()
+![](https://user-images.githubusercontent.com/31105033/30030139-88bc8ade-91a9-11e7-980d-617a9b1d5ed1.PNG)
 
 The user must check the box for _Report Isotopic Peaks_ in the _Group Filtering_ tab.
 
-
 The _EIC Processing and Filtering_ tab gives settings like _Minimum Signal/Noise Ratio_ to adjust the quality of peaks.
-![](https://user-images.githubusercontent.com/31105033/29968318-b934278a-8f38-11e7-863a-3ad5dad4b3b0.PNG)
+![](https://user-images.githubusercontent.com/31105033/30030178-c74b7bca-91a9-11e7-8173-7ea308b1f07b.PNG)
 
 But the user should not click on _Find peaks_ after adjusting settings for manual curation. Clicking on that option would start Automatic Peak Detection.
 
 For more details on Peak Detection settings, read this [Widgets page](https://user-images.githubusercontent.com/31105033/29779465-3b9a6c18-8c30-11e7-84a4-4bc33f6cd006.png).
 
-To use manual curation using the compound DB widget, the user has to iterate over all the compounds in the compound DB on the extreme left of the window, as highlighted in the image below.
-![]()
-![]()
+To use manual curation using the compound DB widget, the user has to iterate over all the compounds in the compound DB on the extreme left of the window, as highlighted in the images below.
+![](https://user-images.githubusercontent.com/31105033/30030236-0a48d4c2-91aa-11e7-8fa1-d3fca015017f.PNG)
+![](https://user-images.githubusercontent.com/31105033/30030237-0a5a60ac-91aa-11e7-83fa-54183097ba0e.PNG)
 
 Once on a compound, ElMaven shows the highest ranked group for that m/z. The user can now choose a group or reject it. There are two ways to do this.
 
