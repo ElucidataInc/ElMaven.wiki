@@ -182,7 +182,9 @@ On opening the _Feature Detection Selection_ tab, the _Report Isotopic Peaks_ bo
 - _Correct for Natural C13 Isotope Abundance_- The box should be checked to correct for natural C13 abundance.
 
 In the image below, Peak Table 3 has a drop down button with metabolites that shows all labeled isotopologues of that particular metabolite.
-![](https://user-images.githubusercontent.com/31105033/29968317-b93418e4-8f38-11e7-8ca6-50d6ed855329.PNG)
+![](https://user-images.githubusercontent.com/31105033/30014680-38dd3c5e-916b-11e7-9988-87e43249fdd5.PNG)
+![](https://user-images.githubusercontent.com/31105033/30014681-38e34374-916b-11e7-9db2-62d6d7dffda5.PNG)
+![](https://user-images.githubusercontent.com/31105033/30014679-38dbfb5a-916b-11e7-9729-a002b5c40f49.PNG)
 
 **Show Isotope Plots**
 
