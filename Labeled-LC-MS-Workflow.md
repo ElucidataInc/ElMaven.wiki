@@ -118,21 +118,18 @@ Pre-alignment, the peaks were considerably scattered while the aligned peaks lie
 
 ### Peak Grouping
 
-Peak grouping is an integral part of the ElMaven workflow that categorizes all detected peaks into groups on the basis of certain user-controlled parameters. A group score is calculated for every peak during the process. The formula for this score takes into account the difference in Rt and intensities between peaks (smaller difference leads to a better score), and any existing overlap between them (higher extent of overlap leads to better score). All three parameters have certain weights attached to them that can be controlled by the user. The formula for the Peak Grouping score can be seen in the window in the image below.
-![](images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png)
+Peak grouping is an integral part of the ElMaven workflow that categorizes all detected peaks into groups on the basis of certain user-controlled parameters. A group score is calculated for every peak during the process. The formula for this score takes into account the difference in Rt and intensities between peaks (smaller difference leads to a better score) and any existing overlap between them (higher extent of overlap leads to better score). All three parameters have certain weights attached to them that can be controlled by the user. The formula for the score is shown in the image. More details on it can be found on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI).
 
-More details on the score can be found on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#peak-grouping).
+![](https://user-images.githubusercontent.com/21240516/28222428-181bd7ea-68e5-11e7-875a-e77318a978c0.png)
+![](https://user-images.githubusercontent.com/21240516/28222406-0183c6d2-68e5-11e7-8e29-514f434491f4.png)
 
-The following image shows two groups in the EIC window.
-
-![](https://user-images.githubusercontent.com/31105033/29827628-150cfd68-8cf8-11e7-82d0-90c3698f7de0.png)
-
-The highlighted (solid circles) peaks belong to group A, the peaks to its left with empty circles belong to another group B. The short peaks in group A that are close to the baseline and peaks in group B come from the same samples. Additionally, the high intensity peaks of group A have a similar peak shape to group B peaks. These peaks might have been wrongly classified into separate groups because of the difference in Rt range of the two sets of peaks. The weights attached to difference in Rt and intensities, and extent of overlap can be adjusted for better grouping.
+The above image shows two groups in the EIC window. The highlighted (solid circles) peaks belong to group A, the peaks to its left with empty circles belong to another group B. The short peaks in group A that are close to the baseline and peaks in group B come from the same samples. Additionally, the high intensity peaks of group A have a similar peak shape to group B peaks. These peaks might have been wrongly classified into separate groups because of the difference in Rt range of the two sets of peaks. The weights attached to difference in Rt and intensities, and extent of overlap can be adjusted for better grouping.
 
 Grouping parameters can be changed from the Options dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png)
 
+![](https://user-images.githubusercontent.com/21240516/28223059-845df24c-68e7-11e7-936d-93aa680fa9e0.png)
 ![](https://user-images.githubusercontent.com/31105033/29993855-45d7183a-8fe0-11e7-9f7d-37e51277e261.PNG)
-![](https://user-images.githubusercontent.com/31105033/29827629-153747a8-8cf8-11e7-9713-c7b102720215.png)
+
 Giving less priority to difference in RTs and intensities results in the two groups being merged into a single group while the peaks that lay close to the baseline are no longer classified as valid peaks.
 
 
@@ -183,10 +180,6 @@ On opening the _Feature Detection Selection_ tab, the _Report Isotopic Peaks_ bo
 
 - _Correct for Natural C13 Isotope Abundance_- The box should be checked to correct for natural C13 abundance.
 
-
-The _EIC Processing and Filtering_ tab gives settings like _Minimum Signal/Noise Ratio_ to adjust the quality of peaks.
-![](https://user-images.githubusercontent.com/31105033/29968318-b934278a-8f38-11e7-863a-3ad5dad4b3b0.PNG)
-
 In the image below, Peak Table 3 has a drop down button with metabolites that shows all labeled isotopologues of that particular metabolite.
 ![](https://user-images.githubusercontent.com/31105033/29968317-b93418e4-8f38-11e7-8ca6-50d6ed855329.PNG)
 
@@ -194,6 +187,23 @@ In the image below, Peak Table 3 has a drop down button with metabolites that sh
 
 This icon ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) on top displays the isotope plots for a group. The red colored bar plot for UTP group is shown below. Each bar in the plot represents the relative percentage of different isotopic species for the selected group in a sample.
 ![](https://user-images.githubusercontent.com/31105033/29994683-ec601960-8ff2-11e7-8433-f5c709c893aa.PNG)
+
+### Perform Peak Detection
+
+Peak detection algorithm pulls the EICs, detects peaks, and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Clicking the _Peaks_ icon ![](https://user-images.githubusercontent.com/28925846/29552508-527c771e-8735-11e7-93a9-1b37029eb072.png) on the top opens the settings dialog.
+
+![](https://user-images.githubusercontent.com/31105033/29779463-3b8a4c0c-8c30-11e7-8e1a-9889f5af305e.png)
+
+_Feature Detection Selection_ tab has two search modes: _Automated Search_ and _Compound Database Search_. To perform peak detection with a reference file, the checkbox for database search should be checked. See image above for reference. Finally, click on _‘Find Peaks’_.
+![](https://user-images.githubusercontent.com/31105033/29779464-3b8b3de2-8c30-11e7-8da8-b358867413d3.png)
+
+This will display the extracted ion chromatogram (EIC) with peaks marked by empty circles and a table at the bottom with observed mass/charge (m/z) values, number of peaks, annotations, etc., for different m/z-retention time pairs present across samples.
+![](https://user-images.githubusercontent.com/31105033/29779466-3bb4d2d8-8c30-11e7-9c4c-9015d977d8c4.png)
+
+The _EIC Processing and Filtering_ tab gives settings like _Minimum Signal/Noise Ratio_ to adjust the quality of peaks.
+![](https://user-images.githubusercontent.com/31105033/29968318-b934278a-8f38-11e7-863a-3ad5dad4b3b0.PNG)
+
+For more details on Peak Detection settings, read this [Widgets page](https://user-images.githubusercontent.com/31105033/29779465-3b9a6c18-8c30-11e7-84a4-4bc33f6cd006.png).
 
 
 ### Peak Curation
