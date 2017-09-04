@@ -218,7 +218,8 @@ But the user should not click on _Find peaks_ after adjusting settings for manua
 For more details on Peak Detection settings, read this [Widgets page](https://user-images.githubusercontent.com/31105033/29779465-3b9a6c18-8c30-11e7-84a4-4bc33f6cd006.png).
 
 To use manual curation using the compound DB widget, the user has to iterate over all the compounds in the compound DB on the extreme left of the window, as highlighted in the image below.
-![](https://user-images.githubusercontent.com/31105033/30029163-b37781ec-91a5-11e7-942f-2912c8974ce2.PNG)
+![]()
+![]()
 
 Once on a compound, ElMaven shows the highest ranked group for that m/z. The user can now choose a group or reject it. There are two ways to do this.
 
