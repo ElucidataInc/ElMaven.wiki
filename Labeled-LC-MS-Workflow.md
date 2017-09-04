@@ -13,6 +13,7 @@ This is a tutorial for processing Labeled LC/MS data files through ElMaven.
 - [Baseline](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#baseline)
 - [Mass Spectra](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#mass-spectra)
 - [Isotopes Detection](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#isotope-detection)
+- [Peak Detection](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#peak-detection)
 - [Peak Curation](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#peak-curation)
 - [Guidelines for Peak Picking](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#guidelines-for-peak-picking)
 - [Export options](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#export-options)
