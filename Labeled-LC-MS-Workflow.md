@@ -193,20 +193,11 @@ This icon ![](https://user-images.githubusercontent.com/28925846/29777561-233994
 
 ### Peak Detection
 
-Peak detection algorithm pulls the EICs, detects peaks, and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Clicking the _Peaks_ icon ![](https://user-images.githubusercontent.com/28925846/29552508-527c771e-8735-11e7-93a9-1b37029eb072.png) on the top opens the settings dialog.
-
-![](https://user-images.githubusercontent.com/31105033/29779463-3b8a4c0c-8c30-11e7-8e1a-9889f5af305e.png)
-
-_Feature Detection Selection_ tab has two search modes: _Automated Search_ and _Compound Database Search_. To perform peak detection with a reference file, the checkbox for database search should be checked. See image above for reference. Finally, click on _‘Find Peaks’_.
-![](https://user-images.githubusercontent.com/31105033/29779464-3b8b3de2-8c30-11e7-8da8-b358867413d3.png)
+Peak detection algorithm pulls the EICs, detects peaks, and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. 
 
 This will display the extracted ion chromatogram (EIC) with peaks marked by empty circles and a table at the bottom with observed mass/charge (m/z) values, number of peaks, annotations, etc., for different m/z-retention time pairs present across samples.
 ![](https://user-images.githubusercontent.com/31105033/29779466-3bb4d2d8-8c30-11e7-9c4c-9015d977d8c4.png)
 
-The _EIC Processing and Filtering_ tab gives settings like _Minimum Signal/Noise Ratio_ to adjust the quality of peaks.
-![](https://user-images.githubusercontent.com/31105033/29968318-b934278a-8f38-11e7-863a-3ad5dad4b3b0.PNG)
-
-For more details on Peak Detection settings, read this [Widgets page](https://user-images.githubusercontent.com/31105033/29779465-3b9a6c18-8c30-11e7-84a4-4bc33f6cd006.png).
 
 
 ### Peak Curation
@@ -217,7 +208,22 @@ Generally there are two broad workflows to curate peaks in ElMaven:
 
 Although, for labeled data Automatic Peak Curation is not meaningful because it will not curate any labeled groups.
 
+
 **Manual Peak Curation using Compound DB widget**
+
+Clicking the _Peaks_ icon ![](https://user-images.githubusercontent.com/28925846/29552508-527c771e-8735-11e7-93a9-1b37029eb072.png) on the top opens the settings dialog.
+
+![]()
+
+The user must check the box for _Report Isotopic Peaks_ in the _Group Filtering_ tab.
+
+
+The _EIC Processing and Filtering_ tab gives settings like _Minimum Signal/Noise Ratio_ to adjust the quality of peaks.
+![](https://user-images.githubusercontent.com/31105033/29968318-b934278a-8f38-11e7-863a-3ad5dad4b3b0.PNG)
+
+But the user should not click on _Find peaks_ after adjusting settings for manual curation. Clicking on that option would start Automatic Peak Detection.
+
+For more details on Peak Detection settings, read this [Widgets page](https://user-images.githubusercontent.com/31105033/29779465-3b9a6c18-8c30-11e7-84a4-4bc33f6cd006.png).
 
 To use manual curation using the compound DB widget, the user has to iterate over all the compounds in the compound DB on the extreme left of the window, as highlighted in the image below.
 ![](https://user-images.githubusercontent.com/31105033/30029163-b37781ec-91a5-11e7-942f-2912c8974ce2.PNG)
