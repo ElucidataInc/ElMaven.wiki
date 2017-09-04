@@ -211,7 +211,7 @@ The user must check the box for _Report Isotopic Peaks_ in the _Group Filtering_
 The _EIC Processing and Filtering_ tab gives settings like _Minimum Signal/Noise Ratio_ to adjust the quality of peaks.
 ![](https://user-images.githubusercontent.com/31105033/30030178-c74b7bca-91a9-11e7-8173-7ea308b1f07b.PNG)
 
-But the user should not click on _Find peaks_ after adjusting settings for manual curation. Clicking on that option would start Automatic Peak Detection.
+NOTE: The user should not click on _Find peaks_ after adjusting settings for manual curation. Clicking on that option would start Automatic Peak Detection.
 
 For more details on Peak Detection settings, read this [Widgets page](https://user-images.githubusercontent.com/31105033/29779465-3b9a6c18-8c30-11e7-84a4-4bc33f6cd006.png).
 
