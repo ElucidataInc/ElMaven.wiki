@@ -208,12 +208,9 @@ Clicking the _Peaks_ icon ![](https://user-images.githubusercontent.com/28925846
 
 The user must check the box for _Report Isotopic Peaks_ in the _Group Filtering_ tab.
 
-The _EIC Processing and Filtering_ tab gives settings like _Minimum Signal/Noise Ratio_ to adjust the quality of peaks.
-![](https://user-images.githubusercontent.com/31105033/30030178-c74b7bca-91a9-11e7-8173-7ea308b1f07b.PNG)
+NOTE: The user should not click on _Find peaks_ after checking the box for manual curation. Clicking on that option would start Automatic Peak Detection. For adjusting other settings the user can access them through the _Options_ dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png).
 
-NOTE: The user should not click on _Find peaks_ after adjusting settings for manual curation. Clicking on that option would start Automatic Peak Detection.
-
-For more details on Peak Detection settings, read this [Widgets page](https://user-images.githubusercontent.com/31105033/29779465-3b9a6c18-8c30-11e7-84a4-4bc33f6cd006.png).
+For more details on how to access Peak Detection settings, read this [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#peak-detection).
 
 To use manual curation using the compound DB widget, the user has to iterate over all the compounds in the compound DB on the extreme left of the window, as highlighted in the images below.
 ![](https://user-images.githubusercontent.com/31105033/30030236-0a48d4c2-91aa-11e7-8fa1-d3fca015017f.PNG)
@@ -225,7 +222,7 @@ In the first workflow, the user needs to double click on the peak group of his c
 ![](https://user-images.githubusercontent.com/31105033/30028325-411b8f42-91a2-11e7-8b9d-7595821b631c.PNG)
 ![](https://user-images.githubusercontent.com/31105033/30028324-411aa870-91a2-11e7-8914-0651acf34042.PNG)
 
-When the user selects the first group she would be asked if she would like to auto-save the state of the application. This feature allows the user to go back to his curated peaks if she so wishes in future.
+When the user selects the first group they would be asked if they would like to auto-save the state of the application. This feature allows the user to go back to his curated peaks if they so wishes in future.
 ![](https://user-images.githubusercontent.com/31105033/30028322-411873e8-91a2-11e7-8ea2-699abc17a7cc.PNG)
 
 The user can then use dropdown arrow on bookmarked group to mark all its isotopologues as good or bad.
