@@ -275,28 +275,25 @@ Qualifying peaks as good or bad is explained in the next section.
 
 ## Some examples of bad peaks are given below:
 
-1. The peaks do not have a Gaussian shape. Low intensity peaks are not grouping well. QC intensities (10^4) are too high wrt the low sample intensities (10^2), which are very close to the noise level.
-![](https://user-images.githubusercontent.com/31105033/29805581-1e146f0a-8c7a-11e7-961e-a86fd2b2a0a5.JPG)
+1. The peaks have a good Gaussian shape. But the blank intensity bars are high. All the sample intensity bars are shorter or roughly equal to the blank intensities, implying the peaks are most likely noise.
+![](https://user-images.githubusercontent.com/31105033/30047512-41a223da-922f-11e7-92d4-dd12ade6fcac.PNG)
 
-2. The peaks have a good Gaussian shape. But the blank intensity bars are high. All the sample intensity bars are shorter or roughly equal to the blank intensities, implying the peaks are most likely noise.
-![](https://user-images.githubusercontent.com/31105033/29805582-1e14bd5c-8c7a-11e7-8970-2323f0bd8340.JPG)
-
-3. The intensity levels are low relatively. The peaks are spread over a long range of RTs. They have poor shape, poor grouping and lie close to noise. If the signal to noise ratio was improved, this peak would probably not be detected.
+2. The intensity levels are low relatively. The peaks are spread over a long range of RTs. They have poor shape, poor grouping and lie close to noise. If the signal to noise ratio was improved, this peak would probably not be detected.
 ![](https://user-images.githubusercontent.com/31105033/30046893-9d678d4e-922b-11e7-8fb1-cc556091411c.PNG)
 
-4. In the following image, many sample intensities are missing from the intensities bar plots. Peaks do not have a Gaussian shape, nor good grouping. These peaks are probably noise which have been wrongly annotated.
+3. In the following image, many sample intensities are missing from the intensities bar plots. Peaks do not have a Gaussian shape, nor good grouping. These peaks are probably noise which have been wrongly annotated.
 ![](https://user-images.githubusercontent.com/31105033/30046577-7603bdec-9229-11e7-907b-4b781967802a.PNG)
 
-5. This is a noisy group. There are no discrete peaks visible in the image. The X-axis is crowded with noise. The peak shape is sharp, triangular, or line-like; not Gaussian. The intensity levels are high, but so are noise levels.
+4. This is a noisy group. There are no discrete peaks visible in the image. The X-axis is crowded with noise. The peak shape is sharp, triangular, or line-like; not Gaussian. The intensity levels are high, but so are noise levels.
 ![](https://user-images.githubusercontent.com/31105033/30046022-4d86d57e-9225-11e7-92f0-487a2404b1cf.PNG)
 More examples of noisy peaks:
 ![](https://user-images.githubusercontent.com/31105033/30046020-4d850a1e-9225-11e7-80e3-fc1936582e9a.PNG) 
 ![](https://user-images.githubusercontent.com/31105033/30046021-4d8545f6-9225-11e7-8653-9a8933167340.PNG)                                                               
 
-6. The peaks don’t have a Gaussian shape, and are also noisy. The intensity values are very low.
+5. The peaks don’t have a Gaussian shape, and are also noisy. The intensity values are very low.
 ![]("https://user-images.githubusercontent.com/31105033/30046431-514041a2-9228-11e7-98f6-2d6c8c3b2e81.PNG)
 
-7. For low intensity groups like this, the peak characteristics can be determined by zooming in.
+6. For low intensity groups like this, the peak characteristics can be determined by zooming in.
 ![](https://user-images.githubusercontent.com/31105033/30046333-8e60367e-9227-11e7-9a77-64e2dcd7bacf.PNG)
 The mouse can be used to select the area of the peak as shown below
 ![](https://user-images.githubusercontent.com/31105033/30046340-9b063e64-9227-11e7-89b8-4f6495048852.PNG)
