@@ -2,7 +2,6 @@
 * [Git Repository](https://github.com/ElucidataInc/ElMaven)  
 
 **Getting Started**  
-
 * [Introduction to ElMaven UI](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI)
 
 **Tutorials**  
