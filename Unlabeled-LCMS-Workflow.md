@@ -160,7 +160,7 @@ In the first workflow, the user needs to double click on the peak group of his c
 
 ![](https://user-images.githubusercontent.com/31105033/29808059-3af422c0-8cb4-11e7-9d30-e81247912d4b.png)
 
-When the user selects the first group she would be asked if she would like to auto-save the state of the application. This feature allows the user to go back to his curated peaks if she so wishes in future.
+When the user selects the first group they would be asked if they would like to auto-save the state of the application. This feature allows the user to go back to his curated peaks if they so wish in future.
 ![](https://user-images.githubusercontent.com/31105033/29808057-3af1ec76-8cb4-11e7-98e0-db73d80e4639.png)
 
 The other sub-workflow is to mark peaks good or bad from the top of the EIC as shown in the screenshots below.
@@ -177,7 +177,7 @@ ElMaven can automatically select high intensity and high quality groups. This wo
 
 This dialog box ![](https://user-images.githubusercontent.com/28925846/29552508-527c771e-8735-11e7-93a9-1b37029eb072.png) is the peak detection widget. The user can read more about it ![here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#8-peak-detection). 
 
-Upon selecting the default parameters, the user can click on _Find peaks_ to select the most important peaks. Once the peak detection is completed a peak table shows up on the bottom of the window.
+Upon selecting the default parameters, the user can click on _Find peaks_ to select the most important peaks. Once the peak detection is completed a peak table shows up at the bottom of the window.
 ![](https://user-images.githubusercontent.com/31105033/29808065-3b21ffc4-8cb4-11e7-8e4b-921b87dd468a.png)
 
 The user can now iterate over these peaks by marking them as good or bad by clicking on the good or bad buttons present in the peaks table as shown below.
