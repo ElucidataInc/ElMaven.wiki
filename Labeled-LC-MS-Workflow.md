@@ -245,25 +245,26 @@ Qualifying peaks as good or bad is explained in the next section.
 ### Guidelines for Peak Picking
 
 1. Peak’s width and shape are two very crucial things to look at while classifying a peak as good or bad. Peak’s shape should have a Gaussian distribution and width should not be spread across a wide range of RT.
-![](https://user-images.githubusercontent.com/31105033/29779465-3b9a6c18-8c30-11e7-84a4-4bc33f6cd006.png)
+![](https://user-images.githubusercontent.com/31105033/30046002-3e19b3e0-9225-11e7-95fb-0076b62d813e.png)
 
 2. Peak Intensities for a group are plotted as bar plots for all the samples. These bar plots have heights relative to the other samples.Thus, for a good peak the intensities should be high.
-![](https://user-images.githubusercontent.com/31105033/29779466-3bb4d2d8-8c30-11e7-9c4c-9015d977d8c4.png)
+![](https://user-images.githubusercontent.com/31105033/30046061-9b6ff1f8-9225-11e7-8aa1-f9dfcacd436e.png)
          
-3. Intensity Barplot heights should be higher for all the samples than Blank samples. We use intensities of Blank samples to set our group baseline. Blank intensities are used to calibrate intensity values across zero concentration.
+3. Intensity Barplot heights should be higher for all the samples than Blank samples, as shown above. We use intensities of Blank samples to set our group baseline. Blank intensities are used to calibrate intensity values across zero concentration.
 
 4. A good peak should have standards with varying intensity in a particular fashion (increasing or decreasing).
 
 5. Quality Control (QC) samples give us information about the quality of the data, i.e., it assesses reproducibility and software performance. Samples whose intensities and concentrations are already known are used as QCs to determine if the instrument are working as expected. Values (and scales) can be calibrated using QCs.
 
-6. If peak groups of a particular metabolite are separated apart (Not aligned well) then we should use stringent alignment parameters to overcome this problem.
+6. If peak groups of a particular metabolite are separated apart (not aligned well) then we should use stringent alignment parameters to overcome this problem.
 
 7. For a particular metabolite, let’s say if it has n number of groups, then the group which is much closer to the above guidelines should be selected as good peak. Multiple groups can also be selected in case of ambiguity (if Rt information is not provided).
 
 **A good peak would look similar to the following peaks:**
 
-![](https://user-images.githubusercontent.com/31105033/30014996-7bc8695c-916c-11e7-8a1c-a7a314370acd.PNG)
-![](https://user-images.githubusercontent.com/31105033/29805584-1e258524-8c7a-11e7-836f-11634cd61287.JPG)
+![](https://user-images.githubusercontent.com/31105033/30046003-3e19bb9c-9225-11e7-98b2-d25f8361c5e8.PNG)
+![](https://user-images.githubusercontent.com/31105033/30046009-3e29f976-9225-11e7-8440-178605db6e27.PNG)
+![](https://user-images.githubusercontent.com/31105033/30046008-3e295e1c-9225-11e7-9015-34230dc9e5b0.PNG)
 
 - Gaussian shape
 - Perfect grouping, narrow Rt
@@ -280,26 +281,27 @@ Qualifying peaks as good or bad is explained in the next section.
 2. The peaks have a good Gaussian shape. But the blank intensity bars are high. All the sample intensity bars are shorter or roughly equal to the blank intensities, implying the peaks are most likely noise.
 ![](https://user-images.githubusercontent.com/31105033/29805582-1e14bd5c-8c7a-11e7-8970-2323f0bd8340.JPG)
 
-3. The intensity levels are high. The blank intensities are lower. However, the peaks are spread over a long range of RTs, have poor grouping, and have forward trailing peak. If the signal to noise ratio was improved, this peak would probably not be detected.
-![](https://user-images.githubusercontent.com/31105033/29805579-1e133ee6-8c7a-11e7-975c-8f336a05b7ec.JPG)
+3. The intensity levels are low relatively. The peaks are spread over a long range of RTs. They have poor shape, poor grouping and lie close to noise. If the signal to noise ratio was improved, this peak would probably not be detected.
+![](https://user-images.githubusercontent.com/31105033/30046893-9d678d4e-922b-11e7-8fb1-cc556091411c.PNG)
 
-4. In the following image, many sample intensities are missing from the intensities bar plots. Peaks do not have a Gaussian shape, nor good grouping. These peaks are probably noise which have been wrongly annotated. The blank intensities are high as well.
-![](https://user-images.githubusercontent.com/31105033/29966694-a9e26f06-8f30-11e7-8487-e6c1676dc551.PNG)
+4. In the following image, many sample intensities are missing from the intensities bar plots. Peaks do not have a Gaussian shape, nor good grouping. These peaks are probably noise which have been wrongly annotated.
+![](https://user-images.githubusercontent.com/31105033/30046577-7603bdec-9229-11e7-907b-4b781967802a.PNG)
 
 5. This is a noisy group. There are no discrete peaks visible in the image. The X-axis is crowded with noise. The peak shape is sharp, triangular, or line-like; not Gaussian. The intensity levels are high, but so are noise levels.
-![](https://user-images.githubusercontent.com/31105033/29805580-1e13fdd6-8c7a-11e7-9e56-08574b5f7290.JPG)
-Another example of a noisy peak:
-![](https://user-images.githubusercontent.com/31105033/29805824-804ed1fa-8c7b-11e7-8ea2-a6d0894044cf.JPG)                                                                
+![](https://user-images.githubusercontent.com/31105033/30046022-4d86d57e-9225-11e7-92f0-487a2404b1cf.PNG)
+More examples of noisy peaks:
+![](https://user-images.githubusercontent.com/31105033/30046020-4d850a1e-9225-11e7-80e3-fc1936582e9a.PNG) 
+![](https://user-images.githubusercontent.com/31105033/30046021-4d8545f6-9225-11e7-8653-9a8933167340.PNG)                                                               
 
 6. The peaks don’t have a Gaussian shape, and are also noisy. The intensity values are very low.
-![](https://user-images.githubusercontent.com/31105033/29966961-dbed889a-8f31-11e7-95b6-549410932cf1.PNG)
+![]("https://user-images.githubusercontent.com/31105033/30046431-514041a2-9228-11e7-98f6-2d6c8c3b2e81.PNG)
 
 7. For low intensity groups like this, the peak characteristics can be determined by zooming in.
-![](https://user-images.githubusercontent.com/31105033/29805586-1e2a11ca-8c7a-11e7-8688-accd599b052e.JPG)
+![](https://user-images.githubusercontent.com/31105033/30046333-8e60367e-9227-11e7-9a77-64e2dcd7bacf.PNG)
 The mouse can be used to select the area of the peak as shown below
-![](https://user-images.githubusercontent.com/31105033/29805587-1e2cca8c-8c7a-11e7-936c-c7de9cdfdd32.JPG)
+![](https://user-images.githubusercontent.com/31105033/30046340-9b063e64-9227-11e7-89b8-4f6495048852.PNG)
 On zooming, it will be easy to make a decision on peak quality
-![](https://user-images.githubusercontent.com/31105033/29805585-1e276754-8c7a-11e7-98ef-8cd40416f27d.JPG)
+![](https://user-images.githubusercontent.com/31105033/30046341-9b0855f0-9227-11e7-93a6-589a52693dd1.PNG)
 
 NOTE: The user can mark any ambiguous peaks as good, and can review all such peaks later in the process.
 
