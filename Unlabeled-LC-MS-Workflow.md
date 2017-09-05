@@ -220,7 +220,7 @@ The user can now iterate over these peaks by marking them as good or bad by clic
 1. The peaks do not have a Gaussian shape. Low intensity peaks are not grouping well. QC intensities (10^4) are too high wrt the low sample intensities (10^2), which are very close to the noise level.
 ![](https://user-images.githubusercontent.com/31105033/29805581-1e146f0a-8c7a-11e7-961e-a86fd2b2a0a5.JPG)
 
-2. The peaks have a good Gaussian shape. But the blank intensity bars are high. All the sample intensity bars are shorter or roughly equal to the blank intensities, implying the peaks are most likely noise.
+2. The peaks have a good Gaussian shape. But the blank intensity bars are high. All the sample intensity bars are shorter or roughly equal to the blank intensities, implying the peaks are noisy. This should be marked bad if better groups of same metabolite are available.
 ![](https://user-images.githubusercontent.com/31105033/29805582-1e14bd5c-8c7a-11e7-8970-2323f0bd8340.JPG)
 
 3. The intensity levels are high. The blank intensities are lower. However, the peaks are spread over a long range of RTs, have poor grouping, and have forward trailing peak. If the signal to noise ratio was improved, this peak would probably not be detected.
