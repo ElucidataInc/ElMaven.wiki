@@ -6,6 +6,6 @@
 * [Introduction to ElMaven UI](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI)
 
 **Tutorials**  
-* [Unlabeled LC-MS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LC-MS-Workflow)
-* [Labeled LC-MS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow)
+* [Unlabeled LC-MS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow)
+* [Labeled LC-MS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow)
 * [Labeled LC-MSMS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MSMS-Workflow)
