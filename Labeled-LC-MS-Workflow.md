@@ -108,13 +108,12 @@ In the above visualization, each box represents a peak from the selected group a
 Alignment settings can be adjusted using the Align button ![](https://user-images.githubusercontent.com/28925846/29511344-9741e6cc-867c-11e7-8c85-e8a4cee544f6.png). This example was aligned with _Loess fit_ algorithm with default parameters.
 ![](https://user-images.githubusercontent.com/31105033/29779459-3b64d6fc-8c30-11e7-86d8-41892a011795.png)
 
-Earlier the peaks in the group were considerably scattered while the aligned peaks lie nearly on the same vertical axis. They also lie closer to the median Rt of the group.
+Post-alignment the peaks in the group should appear closer to the median Rt of the group.
 ![](https://user-images.githubusercontent.com/31105033/29779462-3b772a64-8c30-11e7-9113-a7682f42d9b2.png)
 
-Alignment Visualization window is seen below the EIC window here. Clicking on any grouped peak displays its delta Rt vs Rt graph (shown in blue).
 ![](https://user-images.githubusercontent.com/31105033/29817379-4ab90a70-8ca7-11e7-987c-53990b5e265d.JPG)
 
-User can run alignment again with different parameters if required (or with a different algorithm). Further details on Alignment settings are available on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#7-alignments).
+Pre-alignment, the peaks were considerably scattered while the aligned peaks lie nearly on the same axis. User can run alignment again with different parameters if required (or with a different algorithm). Further details on Alignment settings are available on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#7-alignment).
 
 
 ### Peak Grouping
