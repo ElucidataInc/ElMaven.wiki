@@ -2,7 +2,7 @@ This is a tutorial for processing Labeled LC/MS data files through ElMaven.
 
 #### Content
 
-- [Pre-processing](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#pre-processing)
+- [Preprocessing](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#preprocessing)
 - [Launch ElMaven](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#launch-elmaven)
 - [Adjust Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#set-global-settings)
 - [Load Samples](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#load-samples)
@@ -17,7 +17,7 @@ This is a tutorial for processing Labeled LC/MS data files through ElMaven.
 - [Guidelines for Peak Picking](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#guidelines-for-peak-picking)
 - [Export options](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#export-options)
 
-### Pre-processing
+### Preprocessing
 
 msConvert is a command-line/ GUI tool that is used to convert between various mass spectroscopy data formats, developed and maintained by proteoWizard. Raw data files obtained from mass spectrometers need to be converted to certain acceptable formats before processing in ElMaven.
 
