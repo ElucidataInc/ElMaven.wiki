@@ -2,20 +2,20 @@ This is a tutorial for processing Labeled LC/MS data files through ElMaven.
 
 #### Content
 
-- [Preprocessing](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#preprocessing)
-- [Launch ElMaven](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#launch-elmaven)
-- [Adjust Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#set-global-settings)
-- [Load Samples](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#load-samples)
-- [Load Compound Database](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#load-compound-database)
-- [Mark Blanks](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#mark-blanks)
-- [Alignment](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#alignment)
-- [Peak Grouping](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#peak-grouping)
-- [Baseline](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#baseline)
-- [Mass Spectra](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#mass-spectra)
-- [Isotopes Detection](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#isotope-detection)
-- [Peak Curation](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#peak-curation)
-- [Guidelines for Peak Picking](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#guidelines-for-peak-picking)
-- [Export options](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-Workflow#export-options)
+- [Preprocessing](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#preprocessing)
+- [Launch ElMaven](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#launch-elmaven)
+- [Adjust Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#set-global-settings)
+- [Load Samples](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#load-samples)
+- [Load Compound Database](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#load-compound-database)
+- [Mark Blanks](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#mark-blanks)
+- [Alignment](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#alignment)
+- [Peak Grouping](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#peak-grouping)
+- [Baseline](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#baseline)
+- [Mass Spectra](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#mass-spectra)
+- [Isotopes Detection](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#isotope-detection)
+- [Peak Curation](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#peak-curation)
+- [Guidelines for Peak Picking](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#guidelines-for-peak-picking)
+- [Export options](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#export-options)
 
 ### Preprocessing
 
