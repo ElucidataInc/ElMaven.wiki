@@ -4,7 +4,7 @@ This is a tutorial for processing Labeled LC/MS data files through ElMaven.
 
 - [Preprocessing](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#preprocessing)
 - [Launch ElMaven](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#launch-elmaven)
-- [Adjust Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#set-global-settings)
+- [Adjust Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#adjust-global-settings)
 - [Load Samples](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#load-samples)
 - [Load Compound Database](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#load-compound-database)
 - [Mark Blanks](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow#mark-blanks)
@@ -147,14 +147,9 @@ The baseline correction can be done in the _Peak Detection_ tab by clicking on _
 Further details on settings can be accessed [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#peak-detection).
 
 
-### Mass Spectra
-
-Mass Spectra Widget ![](https://user-images.githubusercontent.com/28925846/29878828-26c4c8c8-8dc1-11e7-8ff6-f0962ce07bb4.png) displays each peak, its mass, and intensity for a scan. As the widget shows all detected masses in a scan, the ppm window for the EIC and consequently grouping can be adjusted accordingly. This feature is especially useful for MS/MS data and isotopic detection. 
-![](https://user-images.githubusercontent.com/28925846/29877841-5dc3e7a8-8dbe-11e7-804c-a897c15fe763.JPG)
-
-
 ### Isotope Detection
 
+**Samples are labeled?**
 The _Peaks_ dialog ![](https://user-images.githubusercontent.com/28925846/29552508-527c771e-8735-11e7-93a9-1b37029eb072.png) can be used to detect labeled peaks along with the unlabeled ones in the Peaks Table.
 ![](https://user-images.githubusercontent.com/31105033/29967885-7d866498-8f36-11e7-9424-4ba4a27ffd9c.PNG)
 
@@ -189,6 +184,12 @@ In the image below, Peak Table 3 has a drop down button with metabolites that sh
 
 This icon ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) on top displays the isotope plots for a group. The red colored bar plot for UTP group is shown below. Each bar in the plot represents the relative percentage of different isotopic species for the selected group in a sample.
 ![](https://user-images.githubusercontent.com/31105033/29994683-ec601960-8ff2-11e7-8433-f5c709c893aa.PNG)
+
+
+### Mass Spectra
+
+Mass Spectra Widget ![](https://user-images.githubusercontent.com/28925846/29878828-26c4c8c8-8dc1-11e7-8ff6-f0962ce07bb4.png) displays each peak, its mass, and intensity for a scan. As the widget shows all detected masses in a scan, the ppm window for the EIC and consequently grouping can be adjusted accordingly. This feature is especially useful for MS/MS data and isotopic detection. 
+![](https://user-images.githubusercontent.com/28925846/29877841-5dc3e7a8-8dbe-11e7-804c-a897c15fe763.JPG)
 
 
 ### Peak Curation
