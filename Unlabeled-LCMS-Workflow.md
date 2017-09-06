@@ -4,7 +4,7 @@ This is a tutorial for processing Unlabeled LC/MS data files through ElMaven.
 
 - [Preprocessing](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#preprocessing)
 - [Launch ElMaven](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#launch-elmaven)
-- [Adjust Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#set-global-settings)
+- [Adjust Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#adjust-global-settings)
 - [Load Samples](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#load-samples)
 - [Load Compound Database](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#load-compound-database)
 - [Mark Blanks](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#mark-blanks)
