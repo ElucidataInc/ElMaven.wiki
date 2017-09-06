@@ -47,11 +47,10 @@ Once sample files are ready for processing, launch ElMaven.
 
 ### Adjust Global Settings
 
-Global Settings can be changed from the _Options_ dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png). There are 9 tabs in the dialog. Each of these tabs has parameters related to a different module in ElMaven. For example, 
-a tab for Instrumentation details, a tab for file import settings, et cetera.
+Global Settings can be changed from the _Options_ dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png). There are 9 tabs in the dialog. Each of these tabs has parameters related to a different module in ElMaven. For example, a tab for Instrumentation details, a tab for file import settings, et cetera.
 ![](https://user-images.githubusercontent.com/31105033/29807196-5be60dd6-8c82-11e7-8280-dd0071ddc5e8.JPG)
 
-To know more about the functionality of different tabs and their settings, user can see the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses). Please be sure to set the desired settings before processing an input file.
+To know more about the functionality of different tabs and their settings, user can see the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#2-global-settings). Please be sure to set the desired settings before processing an input file.
 
 ### Load Samples
 
