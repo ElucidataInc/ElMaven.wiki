@@ -48,8 +48,8 @@ User can click on _Compounds_ option in the leftmost menu, navigate to the folde
 ![](https://user-images.githubusercontent.com/31105033/29807262-b271e616-8c82-11e7-9136-43020c18a2fa.JPG)
 
 This is a sample Compound Database:
-![](https://user-images.githubusercontent.com/31105033/29910126-4dbadbd6-8e46-11e7-9435-6ddeb696516d.PNG)
-It lists all metabolite names, chemical formula, HMDB ID, and the class/category of compounds they belong to (if known).
+![](https://user-images.githubusercontent.com/31105033/30161732-77842f36-93ef-11e7-8782-54c75d520d3b.PNG)
+It lists polarity, metabolite & fragment information, m/z of precursor ion, m/z of product ion, and of expected Rt of compounds.
 
 **Marking Blanks**
 
