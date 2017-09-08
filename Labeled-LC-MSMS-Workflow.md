@@ -49,7 +49,7 @@ User can click on _Compounds_ option in the leftmost menu, navigate to the folde
 
 This is a sample Compound Database:
 ![](https://user-images.githubusercontent.com/31105033/30161732-77842f36-93ef-11e7-8782-54c75d520d3b.PNG)
-It lists polarity, metabolite & fragment information, m/z of precursor ion, m/z of product ion, and of expected Rt of compounds.
+It lists polarity/ionization mode, metabolite & fragment information, m/z of precursor ion, m/z of product ion, and expected Retention Time of compounds.
 
 **Marking Blanks**
 
