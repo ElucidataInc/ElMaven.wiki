@@ -115,7 +115,7 @@ The above image shows two groups in the EIC window. The highlighted (solid circl
 Grouping parameters can be changed from the Options dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png)
 
 ![](https://user-images.githubusercontent.com/21240516/28223059-845df24c-68e7-11e7-936d-93aa680fa9e0.png)
-![](https://user-images.githubusercontent.com/31105033/29993855-45d7183a-8fe0-11e7-9f7d-37e51277e261.PNG)
+![](https://user-images.githubusercontent.com/31105033/30319855-a30fd906-97ce-11e7-98b9-903841e13b63.png)
 Giving less priority to difference in RTs and intensities results in the two groups being merged into a single group while the peaks that lay close to the baseline are no longer classified as valid peaks.
 
 ### Baseline
