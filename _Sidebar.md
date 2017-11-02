@@ -2,7 +2,8 @@
 * [Git Repository](https://github.com/ElucidataInc/ElMaven)  
 
 **Getting Started**  
-* [Introduction to ElMaven UI](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI)
+* [Introduction to El-MAVEN UI](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI)
+* [Introduction to El-MAVEN CLI](https://github.com/ElucidataInc/ElMaven/wiki/El-MAVEN-Command-Line-Interface)
 
 **Tutorials**  
 * [Unlabeled LC-MS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow)
