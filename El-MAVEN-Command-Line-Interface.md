@@ -108,7 +108,9 @@ Sample Path. Enter full path to a sample file in each row.
 
 ## Run
 
-Once the parameters and directory paths have been set in the configuration file, run peak detection from the terminal using the following command from the El-MAVEN root directory: `./peakdetector.exe --xml config.xml`
+Once the parameters and directory paths have been set in the configuration file, run peak detection from the terminal using the following command from the El-MAVEN root directory: 
+- Windows and Linux: `./bin/peakdetector.exe --xml config.xml`
+- MacOS: `./bin/peakdetector.app/Contents/MacOS/peakdetector --xml config.xml`
 
 The resulting CSV file (and other files depending on the configuration) can be found in the specified output directory.
 
