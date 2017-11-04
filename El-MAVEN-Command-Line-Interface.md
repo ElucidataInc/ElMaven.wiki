@@ -106,5 +106,11 @@ Save Project. Positive integer value will save the project as a .mzroll file in 
 * `samples type="string" value="0" `
 Sample Path. Enter full path to a sample file in each row.
 
+## Run
+
+Once the parameters and directory paths have been set in the configuration file, run peak detection from the terminal using the following command from the El-MAVEN root directory: `./peakdetector.exe --xml config.xml`
+
+The resulting CSV file (and other files depending on the configuration) can be found in the specified output directory.
+
 ## Help
 Peakdetector.exe -h prints the help commands
