@@ -11,7 +11,7 @@ Users need an XML file to specify their configuration and specify directory path
 1) Open the terminal
 2) Move to your local ElMaven folder `cd user@pc:~/ElMaven/ElMaven`
 3) Execute the following command `./bin/peakdetector.exe --defaultxml`
-4) A default XML will be created in the root folder of ElMaven installation 
+4) A default XML will be created in your current folder 
 
 ## Peak detector parameters
 
