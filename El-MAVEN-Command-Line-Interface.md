@@ -87,7 +87,7 @@ Quantitation type of the intensity set in 'Minimum Peak Intensity'. Accepted val
 * `minSignalBaseLineRatio type="float" value="2" `
 'Minimum Signal/Baseline Ratio'
 * `minGoodGroupCount type="int" value="1" `
-'Min. Good Peak/Group' 
+'Min. Good Peak/Group'. Value should be less or equal to the number of samples.
 * `model type="string" value="0" `
 'Peak Classifier Model File'. The default model file can be found in the bin folder of El-MAVEN installation. Enter full path to the 'default.model' file.
 * `rtStepSize type="float" value="20" `
