@@ -12,7 +12,7 @@ Data acquired using the following methods are currently supported in El-MAVEN: M
 
 ## Validation
 
-In order to ensure correct reading and processing of MS2 sample files in El-MAVEN, MS spectra and chromatograms from El-MAVEN were validated using Skyline by ProteoWizard. 
+In order to ensure correct reading and processing of MS2 sample files in El-MAVEN, MS spectra and chromatograms from El-MAVEN were validated using [Skyline](https://skyline.ms/wiki/home/software/Skyline/page.view?name=default) by ProteoWizard. 
 
 ### Mass spectra validation
 
