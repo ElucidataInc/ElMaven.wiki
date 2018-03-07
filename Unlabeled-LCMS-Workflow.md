@@ -259,6 +259,6 @@ _Generate PDF Report_ option ![](https://user-images.githubusercontent.com/28925
 
 _Export EICs to Json_ option ![](https://user-images.githubusercontent.com/28925846/29774395-edf0fd1c-8c1e-11e7-8669-70ad1d08ccb7.png) exports all EICs to a Json file.
 
-Another option is to export the peak data in .mzroll format that can be directly loaded into ElMaven by clicking on the Load _Samples|Projects|Peaksoption_ in the File menu. For this, user go the File option in the menu bar, and click on _'Save Project'_.
+Another option is to export the peak data in .mzroll format that can be directly loaded into ElMaven by clicking on the Load _Samples|Projects|Peaksoption_ in the File menu. For this, go to the _File_ option in the menu bar, and click on _'Save Project'_.
 
 ![](https://user-images.githubusercontent.com/31105033/29780576-e93d083c-8c33-11e7-9c44-db900946a36c.png)
