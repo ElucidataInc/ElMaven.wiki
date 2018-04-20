@@ -342,7 +342,28 @@ Multiple groups can be annotated as the same compound especially when retention 
 - ![](https://user-images.githubusercontent.com/28925846/29773639-f83cfada-8c1b-11e7-8d61-06de71daaf42.png "Delete Group") - 'Delete Group' deletes the selected group(s) from the peak table. 
 - ![](https://user-images.githubusercontent.com/28925846/29773638-f810ad18-8c1b-11e7-8c48-7b028249b36d.png "Scatter Plot") - 'Show Scatter Plot' opens the Scatter plot widget used to compare different cohorts via Scatter plot and Volcano plot.
 
-The remaining are export options and will be detailed in the next segment.
+The remaining are export options and will be detailed in the [Export](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#export-options) section.
+
+#### Statistics Module  
+
+El-MAVEN comes equipped with a statistics module for comparing data across different cohorts. User can set the sample cohorts either by editing the Set column in the Sample space, or upload a meta file with sample and cohort names as detailed above under the "Sample space Menu" section.
+
+The statistics module can be accessed through the Peak Table menu.  
+![image](https://user-images.githubusercontent.com/28925846/38939042-a52afe60-4344-11e8-8a97-a5d828b7a49b.png)
+
+- _Set1_/_Set2_- Select two cohorts to be compared
+- _Min Log2 Fold Diff_- Fold difference is a measure of how much the intensity of a group changes from one cohort to another. User can set the minimum threshold for this value in log(base 2) format.  
+- _Min Intensity_- Groups with all peak intensities less than this value will be filtered out from the comparison process.  
+- _p value_- A t-test is performed to find if the intensity distributions of the two selected cohorts are significantly different from each other. This test returns a p-value indicating how significantly different a group behaves between the two cohorts. A lower p-value shows higher significance.  
+- _Set Missing Values_- User can set the default intensity value to be used in case the group is missing from a sample.  
+- _Min. Good Sample_- Groups should have a minimum number of good peaks (based on peak quality score) to be considered for comparison.  
+- _FDR Correction_- False discovery rate is the expected proportion of false positives in a test. There are a number of ways to correct for false positives. ([Read More](http://nebc.nerc.ac.uk/courses/GeneSpring/GS_Mar2006/Multiple%20testing%20corrections.pdf))  
+- _Compare Sets_- Click to get comparison results.  
+
+Following screen shows up on clicking on _Compare Sets_
+![](https://user-images.githubusercontent.com/28925846/39074185-137a9ae0-450e-11e8-845f-160d0df2524d.png)  
+
+
 
 #### Export options
 
