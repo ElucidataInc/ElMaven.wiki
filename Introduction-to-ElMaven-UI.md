@@ -360,10 +360,15 @@ The statistics module can be accessed through the Peak Table menu.
 - _FDR Correction_- False discovery rate is the expected proportion of false positives in a test. There are a number of ways to correct for false positives. ([Read More](http://nebc.nerc.ac.uk/courses/GeneSpring/GS_Mar2006/Multiple%20testing%20corrections.pdf))  
 - _Compare Sets_- Click to get comparison results.  
 
-Following screen shows up on clicking on _Compare Sets_
+_Compare Sets_ opens the scatter plot by default  
 ![](https://user-images.githubusercontent.com/28925846/39074185-137a9ae0-450e-11e8-845f-160d0df2524d.png)  
 
-
+- ![image](https://user-images.githubusercontent.com/28925846/39097144-0fe3b718-4676-11e8-88bb-4a932f0482be.png)- Zoom out of the plot.  
+- ![image](https://user-images.githubusercontent.com/28925846/39097160-6cc56490-4676-11e8-9427-baeed4cefa49.png)- Opens the Compare samples dialog again to adjust settings.  
+- ![image](https://user-images.githubusercontent.com/28925846/39097175-8f733a80-4676-11e8-8f55-f5ab3c21f6f0.png)- Scatter Plot- The axes represent the average peak intensity (Peak Height) for sample 1 and 2 respectively. Each bubble is a group. The bubble size represents fold change between the samples. The significance (or p-value) of the fold change is represented by the bubble color. Red and blue signify higher intensity in sample 1 and 2 respectively. Opaqueness of the bubble represents the significance (or inverse of p-value) of the fold change between cohorts.  
+- ![image](https://user-images.githubusercontent.com/28925846/39097866-bc0f8a72-467f-11e8-939b-8e75b3ddc61f.png)- Volcano Plot- The axes represent Fold change and significance of fold change respectively. Red and blue bubbles represent positive and negative fold change.  
+- ![image](https://user-images.githubusercontent.com/28925846/39098175-836f56de-4684-11e8-90cd-9934e26f70bf.png)- Delete- Delete a data point from the graph.  
+- ![image](https://user-images.githubusercontent.com/28925846/39098196-b7ba09b6-4684-11e8-8916-735e17e19422.png)- Scatter Plot Table- A separate Peak table is created with all filtered groups being used for statistical analysis. User can also export these in a CSV or JSON.  
 
 #### Export options
 
