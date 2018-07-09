@@ -1,9 +1,23 @@
-Following is the general workflow involved in El Maven:  
+Following is the general workflow involved in El-MAVEN:  
 
 ![](http://i64.tinypic.com/xkzsrt.png)  
-*El Maven Workflow. Peak detection, alignment, grouping and scoring are done multiple times for best results. Data from different cohorts can be compared using visualisation tools and easily exported to other formats.*  
-### 1. El Maven UI
-![Important spaces in El Maven UI](https://user-images.githubusercontent.com/28925846/29776240-a784fee4-8c25-11e7-95bd-079bda3bddbe.png "Main Window")
+*El-MAVEN Workflow. Peak detection, alignment, grouping and scoring are done multiple times for best results. Data from different cohorts can be compared using visualisation tools and easily exported to other formats.*  
+
+### Contents  
+- [Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#2-global-settings)  
+- [Sample Upload](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#3-load-sample-files)  
+- [Compound Database](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#4-load-reference-file)  
+- [EIC](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#5-eic-window)  
+- [Mass Spectra](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#6-mass-spectra)  
+- [Alignment](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#7-alignment)  
+- [Isotope Detection](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#isotope-detection)  
+- [Peak Detection](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#8-peak-detection)  
+- [Peak Table](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#peak-table)  
+- [Statistics](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#statistics-module)  
+- [Export](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#export-options)  
+
+### 1. El-MAVEN UI
+![Important spaces in El-MAVEN UI](https://user-images.githubusercontent.com/28925846/29776240-a784fee4-8c25-11e7-95bd-079bda3bddbe.png "Main Window")
 
 ### 2. Global Settings
 
@@ -25,7 +39,7 @@ Global Settings can be changed from the Options dialog ![](https://user-images.g
 #### File Import
 ![](https://user-images.githubusercontent.com/28925846/29772500-b16e6850-8c16-11e7-952e-6b7a3551c18f.png "File Import")
 
-- _Centroid Scans_- Centroid acquisition is an acquisition method where only centroid m/z and intensity are stored. Centroid m/z is calculated based on the average m/z value weighted by the intensity and m/z values are assigned based on a calibration file. User may leave the box unchecked if they have centroid data. Check the box if centroiding has to be done in El Maven.
+- _Centroid Scans_- Centroid acquisition is an acquisition method where only centroid m/z and intensity are stored. Centroid m/z is calculated based on the average m/z value weighted by the intensity and m/z values are assigned based on a calibration file. User may leave the box unchecked if they have centroid data. Check the box if centroiding has to be done in El-MAVEN.
 
 - _Scan Filter Polarity_- User may choose to import scans based on the polarity of ions in the scan. Especially helpful in polarity-switching experiments.
 
@@ -35,7 +49,7 @@ Global Settings can be changed from the Options dialog ![](https://user-images.g
 
 - _Scan Filter Intensity Minimum Quantile Cutoff_- Scans with x% of their intensity values below the threshold will be filtered out during import.
 
-- _Enable Multiprocessing_- In order to reduce sample load time, El Maven uses multiprocessing. This behavior can be changed by the user.
+- _Enable Multiprocessing_- In order to reduce sample load time, El-MAVEN uses multiprocessing. This behavior can be changed by the user.
 
 #### Peak Detection
 ![](https://user-images.githubusercontent.com/28925846/29772498-b16c2c16-8c16-11e7-8ada-783f974307c0.png "Peak Detection")
@@ -117,7 +131,7 @@ b) Group Rank = ((1.1 - Q)^A) * (1 /( log(I + 1))^B) * (dRT)^(2*C)
 
 The score depends on the following 3 parameters and their respective weights A, B and C:
 
-i) Q or Group Quality- Maximum peak quality of a group. Peaks are assigned a quality score by a machine learning algorithm in El Maven. Better quality leads to a higher rank.  
+i) Q or Group Quality- Maximum peak quality of a group. Peaks are assigned a quality score by a machine learning algorithm in El-MAVEN. Better quality leads to a higher rank.  
 ii) I or Group Intensity- Maximum intensity of a group. Better intensity leads to a higher rank.  
 iii) dRT or RT difference- Difference between expected RT and group mean RT. 
 
@@ -131,7 +145,7 @@ iii) dRT or RT difference- Difference between expected RT and group mean RT.
 
 ### 3. Load Sample Files 
 
-Load ![](https://user-images.githubusercontent.com/28925846/29509582-5c19b986-8676-11e7-9919-0d17ed00a01f.png "Load samples") sample files into ElMaven and click on _Show Samples Widget_ ![](https://user-images.githubusercontent.com/28925846/29509592-61a2d91e-8676-11e7-9873-5423566f0dce.png "Show samples") on the widget bar to show/hide the project space. Blanks will not show up in the sample list if the file names start with 'blan' or 'blank'. 
+Load ![](https://user-images.githubusercontent.com/28925846/29509582-5c19b986-8676-11e7-9919-0d17ed00a01f.png "Load samples") sample files into El-MAVEN and click on _Show Samples Widget_ ![](https://user-images.githubusercontent.com/28925846/29509592-61a2d91e-8676-11e7-9873-5423566f0dce.png "Show samples") on the widget bar to show/hide the project space. Blanks will not show up in the sample list if the file names start with 'blan' or 'blank'. 
 ![](https://user-images.githubusercontent.com/28925846/29875495-d8b177d4-8db7-11e7-9784-d360fb067dd8.png "Samples loaded")
 
 There are three columns in the project space:
@@ -145,9 +159,9 @@ There are three columns in the project space:
 - ![](https://user-images.githubusercontent.com/28925846/29509800-0e02c80e-8677-11e7-8546-8991c1bc210e.png "load meta") Load Meta- User may upload a meta file with sample and set names in a comma separated file (.csv) or double-click to enter text. Meta file template is shown below:  
 ![](https://user-images.githubusercontent.com/28925846/29875531-f457b408-8db7-11e7-85cb-355af8add94c.png "Sample Meta File")
 
-- ![](https://user-images.githubusercontent.com/28925846/29875387-8063eed6-8db7-11e7-99ee-d64a1858806f.png "Save Project As") Save Project As- Current state of ElMaven can be saved in a .mzroll file for future use. All the settings, EICs and peak tables are stored in the file and may be reloaded at any point in the future. 
+- ![](https://user-images.githubusercontent.com/28925846/29875387-8063eed6-8db7-11e7-99ee-d64a1858806f.png "Save Project As") Save Project As- Current state of El-MAVEN can be saved in a .mzroll file for future use. All the settings, EICs and peak tables are stored in the file and may be reloaded at any point in the future. 
 - ![](https://user-images.githubusercontent.com/28925846/29875386-80629c0c-8db7-11e7-8a9a-194d6027e637.png "Change Sample Color") Change Sample Color- Sample colors can be changed by either clicking on this menu button or double-clicking the sample name. User can pick a color of their choice to represent their samples.
-- ![](https://user-images.githubusercontent.com/28925846/29875385-805597b4-8db7-11e7-9a34-4088e1a6f3e5.png "Remove Samples") Remove Samples- Apart from deselecting samples, user also has the option to remove samples from the project space. The sample files will not be deleted, only removed from ElMaven's project space. 
+- ![](https://user-images.githubusercontent.com/28925846/29875385-805597b4-8db7-11e7-9a34-4088e1a6f3e5.png "Remove Samples") Remove Samples- Apart from deselecting samples, user also has the option to remove samples from the project space. The sample files will not be deleted, only removed from El-MAVEN's project space. 
 - ![](https://user-images.githubusercontent.com/28925846/29875384-805226b0-8db7-11e7-86da-f3f0cd7ea959.png "Show/Hide Selected Samples") Show/Hide Selected Samples- Samples can be selected/deselected in batches. This is especially helpful when dealing with large datasets as the EIC window gets increasingly noisy with more samples.
 - ![](https://user-images.githubusercontent.com/28925846/29875383-8020ef3c-8db7-11e7-8b15-5dc275ead6c6.png "Mark Sample as Blank") Mark Sample As Blank- User can select sample files and set them as blanks as depicted below. Clicking the button again will reverse the move.
 
@@ -182,7 +196,7 @@ An Extracted Ion Chromatogram  is a graph of Intensity vs. RT for a certain m/z 
 ![](https://user-images.githubusercontent.com/28925846/29876325-1349dc72-8dba-11e7-9961-d7195f694e17.png)
 
 - ![](https://user-images.githubusercontent.com/28925846/29777564-233daa82-8c2a-11e7-917e-e74752141853.png) Show TICs- Displays the Total Ion Current. TIC is the sum of all intensities in a scan.
-- ![](https://user-images.githubusercontent.com/28925846/29777560-2338f0d2-8c2a-11e7-916f-11077adb5e4a.png) Show Bar plot- Displays the peak intensity for a group in every sample. Intensity can be calculated by various methods known as quantitation types in El Maven. User can change the quantitation type from the drop-down list on the top right or choose to display other parameters like retention time and peak quality.
+- ![](https://user-images.githubusercontent.com/28925846/29777560-2338f0d2-8c2a-11e7-916f-11077adb5e4a.png) Show Bar plot- Displays the peak intensity for a group in every sample. Intensity can be calculated by various methods known as quantitation types in El-MAVEN. User can change the quantitation type from the drop-down list on the top right or choose to display other parameters like retention time and peak quality.
 ![](https://user-images.githubusercontent.com/28925846/29876673-18d6f49e-8dbb-11e7-92da-3c9132aafeed.png)
 
 - ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) Show Isotope Plot- Displays the isotope plot for a group. Each bar in the plot represents the relative percentage of different isotopic species for the selected group in a sample.
@@ -228,15 +242,15 @@ The next panel is for _Peak Selection_ settings:
 - _Peak Detection Algorithm_ : Select the _Compound Database Search_ algorithm and then choose an appropriate database from the next drop-down menu.
 
 The _Alignment Algorithm_ panel provides the following options:
-- _Alignment Algorithm_ : There are alignment algorithms available in ElMaven- Poly fit and Loess fit. Loess fit has been released as a beta feature for now.
-- _Maximum number of Iterations_ : This parameter is only required for Poly fit algorithm. Enter the number of times ElMaven should fit a model to the data in order to align it. 
+- _Alignment Algorithm_ : There are alignment algorithms available in El-MAVEN- Poly fit and Loess fit. Loess fit has been released as a beta feature for now.
+- _Maximum number of Iterations_ : This parameter is only required for Poly fit algorithm. Enter the number of times El-MAVEN should fit a model to the data in order to align it. 
 - _Polynomial Degree_ : This is the degree of the non-linear model we are trying to fit. Recommended settings are entered by default. 
 
 Click on _Align_ at the bottom.  
 
 #### Alignment Visualizations  
 
-ElMaven provides three visualizations for alignment analysis.
+El-MAVEN provides three visualizations for alignment analysis.
 - Show Alignment Visualization: Click on ![](https://user-images.githubusercontent.com/28925846/29519321-9d41d366-869a-11e7-8b66-858af8c2a42a.png) in the widget bar to open this visualization. Click on any grouped peak to look at its delta Rt vs Rt graph as shown.
 
 ![](https://user-images.githubusercontent.com/28925846/29772958-bb02c3fa-8c18-11e7-8efb-2763fc64535a.png) 
@@ -319,7 +333,7 @@ Following are the different features/columns in a peak table:
 - _#peaks_- is the number of peaks in the group.
 - _#good_- is the number of good peaks in a group. A good peak is defined as one with its quality score above the defined threshold in Peak Detection dialog.
 - _Max Width_- is the maximum peak width in a group. Peak width is defined as the number of scans over which a peak is spread.
-- _Max AreaTop_- is the maximum peak AreaTop intensity in a group. AreaTop is one of the quantitation types used to represent peak intensity in El Maven. Read more about the different quantitation types [here](). 
+- _Max AreaTop_- is the maximum peak AreaTop intensity in a group. AreaTop is one of the quantitation types used to represent peak intensity in El-MAVEN. Read more about the different quantitation types [here](). 
 - _Max S/N_- is the maximum peak signal/noise ratio in a group.
 - _Max Quality_- is the maximum peak quality score in a group.
 - _Rank_- is the group rank. The formula and parameters involved have been explained [here]().
@@ -372,7 +386,7 @@ _Compare Sets_ opens the scatter plot by default
 
 #### Export options
 
-User can either save the state of the project or export only relevant data from the peak table. These are the different export options available in El Maven:
+User can either save the state of the project or export only relevant data from the peak table. These are the different export options available in El-MAVEN:
 
 ![](https://user-images.githubusercontent.com/28925846/29774399-edf408fe-8c1e-11e7-90d8-07640c60f734.png)
 - _Save Project As_- This option is available in the File menu. It saves all peak tables and current settings in a .mzroll file. On loading the .mzroll file, all sample files are uploaded and the peak tables and EIC are available. If the user wishes to save only certain Peak Tables, they can click ![](https://user-images.githubusercontent.com/28925846/29774397-edf1f3de-8c1e-11e7-8f93-0e4313656c93.png) on top of the Peak table(s). This will only store that specific peak table instead of all.
