@@ -26,7 +26,7 @@ Global Settings can be changed from the Options dialog ![](https://user-images.g
 #### Instrumentation
 ![](https://user-images.githubusercontent.com/28925846/29772499-b16d721a-8c16-11e7-89d6-0f0d0e2f111e.png "Instrumentation")
 
-- _Polarity/Ionization mode_- Polarity information is required for m/z calculation. User can set the polarity of the metabolites in their experiment from the drop-down list or set it to Auto-detect.
+- _Polarity/Ionization mode_- Ionization mode used in the experiment can be auto-detected from the sample file (the first sample loaded in El-MAVEN) or manually set. This can affect m/z calculation.
 
 - _Ionization type_- Ionization methods can affect m/z calculation. Drop-down provides a list of the most popular ionization types.
 
@@ -45,30 +45,41 @@ Global Settings can be changed from the Options dialog ![](https://user-images.g
 
 - _Scan Filter MS Level_- User may choose to import only MS1 or MS2 scans. This feature can be used with MS/MS data.
 
-- _Scan Filter Minimum Intensity_- Set a minimum threshold for reading in intensity values. 
+- _Scan Filter Minimum Intensity_- Set a minimum threshold for reading in intensity values. All data points with intensity below this value will not be imported.
 
 - _Scan Filter Intensity Minimum Quantile Cutoff_- Scans with x% of their intensity values below the threshold will be filtered out during import.
 
-- _Enable Multiprocessing_- In order to reduce sample load time, El-MAVEN uses multiprocessing. This behavior can be changed by the user.
+- _Enable Multiprocessing_- In order to reduce sample load time, El-MAVEN uses multiprocessing. This behavior can be changed by the user if there are performance issues but is not recommended.
 
 #### Peak Detection
 ![](https://user-images.githubusercontent.com/28925846/29772498-b16c2c16-8c16-11e7-8ada-783f974307c0.png "Peak Detection")
 
 **Peak Detection and Grouping Settings**
-- _EIC Smoothing Algorithm_- Smoothing of data points helps in increasing the signal/noise ratio. There are three algorithms provided for EIC smoothing: 
+- _EIC Smoothing Algorithm_- Smoothing of data points is required to get rid of random noise in the signal. There are three algorithms provided for EIC smoothing: 
 a) Savitzky-Golay- It preserves the original shape and features of the signal better than most other filters ([Learn more](https://www.researchgate.net/publication/270819321_Smoothing_and_Differentiation_of_Data_by_Simplified_Least_Squares_Procedures))
 b) Gaussian- It reduces noise by averaging over the neighborhood with the central pixel having higher weight but successfully preserves sharp edges.
 ([Learn more](https://people.csail.mit.edu/asolar/papers/pldi276-chaudhuri.pdf))
 c) Moving Average- It takes the simple average of all points over time. Signal behavior is not natural. Least preferred method for smoothing ([Learn more](https://www.wavemetrics.com/products/igorpro/dataanalysis/signalprocessing/smoothing.htm))  
 
-- _EIC Smoothing Window_- Number of scans used for fitting in the smoothing algorithm can be adjusted here.
+- _EIC Smoothing Window_- The smoothing algorithm uses a sliding window over the intensity array. The number of scans used at a time can be adjusted here. Increase the value in case of noisy data till there are smooth peaks.
 
 - _Max Retention Time Difference Between Peaks_- Set a limit to RT difference between peaks in a group. Increase the value if alignment fails to center peaks satisfactorily.
 
 **Baseline Calculation**
-- _Drop top x% intensities from chromatogram_- Set the baseline for every peak. Baseline is obtained once x% of the highest intensities in a peak are removed from consideration. Baseline should be set high when there is more noise in the data.
+El-MAVEN provides two algorithms for baseline calculation. Thresholding is a naive algorithm that sets the baseline at a user-defined threshold. AsLSS is a weighted smoothing algorithm that returns a more natural fit than thresholding. AsLSS is currently in beta mode and can be slower on some machines so thresholding remains the default algorithm till optimisations are done in AsLSS. 
 
-- _Baseline Smoothing_- Number of scans used for fitting in the smoothing algorithm can be adjusted here.
+***Thresholding***
+- _Drop top x% intensities from chromatogram_- Set a threshold below the top x% intensities in an EIC. Baseline will be drawn either at this threshold or the actual signal, whichever is lower. A correct baseline should fit the base of the peaks.
+
+- _Baseline Smoothing_- A sliding window is used to perform smoothing over the intensity array. The window size can be set here. It defines the number of scans used for smoothing at a time.
+
+***AsLSS***
+
+- _Smoothness (λ)_- Flexibility. This value is represented as a linear scale for log of λ. 
+
+- _Asymmetry (_p_)_- Position. 
+
+	The two parameters can be tuned in tandem to get the correct fit in case the default values do not provide the best fit.
 
 **Peak Filtering**
 
