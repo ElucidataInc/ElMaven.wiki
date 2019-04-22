@@ -26,7 +26,7 @@ Global Settings can be changed from the Options dialog ![](https://user-images.g
 #### Instrumentation
 ![](https://user-images.githubusercontent.com/28925846/29772499-b16d721a-8c16-11e7-89d6-0f0d0e2f111e.png "Instrumentation")
 
-- _Polarity/Ionization mode_- Ionization mode used in the experiment can be auto-detected from the sample file (the first sample loaded in El-MAVEN) or manually set. This can affect m/z calculation.
+- _Polarity/Ionization mode_- Polarity information is required for m/z calculation. User can set the polarity of the metabolites in their experiment from the drop-down list or set it to Auto-detect.
 
 - _Ionization type_- Ionization methods can affect m/z calculation. Drop-down provides a list of the most popular ionization types.
 
@@ -45,41 +45,30 @@ Global Settings can be changed from the Options dialog ![](https://user-images.g
 
 - _Scan Filter MS Level_- User may choose to import only MS1 or MS2 scans. This feature can be used with MS/MS data.
 
-- _Scan Filter Minimum Intensity_- Set a minimum threshold for reading in intensity values. All data points with intensity below this value will not be imported.
+- _Scan Filter Minimum Intensity_- Set a minimum threshold for reading in intensity values. 
 
 - _Scan Filter Intensity Minimum Quantile Cutoff_- Scans with x% of their intensity values below the threshold will be filtered out during import.
 
-- _Enable Multiprocessing_- In order to reduce sample load time, El-MAVEN uses multiprocessing. This behavior can be changed by the user if there are performance issues but is not recommended.
+- _Enable Multiprocessing_- In order to reduce sample load time, El-MAVEN uses multiprocessing. This behavior can be changed by the user.
 
 #### Peak Detection
 ![](https://user-images.githubusercontent.com/28925846/29772498-b16c2c16-8c16-11e7-8ada-783f974307c0.png "Peak Detection")
 
 **Peak Detection and Grouping Settings**
-- _EIC Smoothing Algorithm_- Smoothing of data points is required to get rid of random noise in the signal. There are three algorithms provided for EIC smoothing: 
+- _EIC Smoothing Algorithm_- Smoothing of data points helps in increasing the signal/noise ratio. There are three algorithms provided for EIC smoothing: 
 a) Savitzky-Golay- It preserves the original shape and features of the signal better than most other filters ([Learn more](https://www.researchgate.net/publication/270819321_Smoothing_and_Differentiation_of_Data_by_Simplified_Least_Squares_Procedures))
 b) Gaussian- It reduces noise by averaging over the neighborhood with the central pixel having higher weight but successfully preserves sharp edges.
 ([Learn more](https://people.csail.mit.edu/asolar/papers/pldi276-chaudhuri.pdf))
 c) Moving Average- It takes the simple average of all points over time. Signal behavior is not natural. Least preferred method for smoothing ([Learn more](https://www.wavemetrics.com/products/igorpro/dataanalysis/signalprocessing/smoothing.htm))  
 
-- _EIC Smoothing Window_- The smoothing algorithm uses a sliding window over the intensity array. The number of scans used at a time can be adjusted here. Increase the value in case of noisy data till there are smooth peaks.
+- _EIC Smoothing Window_- Number of scans used for fitting in the smoothing algorithm can be adjusted here.
 
 - _Max Retention Time Difference Between Peaks_- Set a limit to RT difference between peaks in a group. Increase the value if alignment fails to center peaks satisfactorily.
 
 **Baseline Calculation**
-El-MAVEN provides two algorithms for baseline calculation. Thresholding is a naive algorithm that sets the baseline at a user-defined threshold. AsLSS is a weighted smoothing algorithm that returns a more natural fit than thresholding. AsLSS is currently in beta mode and can be slower on some machines so thresholding remains the default algorithm till optimisations are done in AsLSS. 
+- _Drop top x% intensities from chromatogram_- Set the baseline for every peak. Baseline is obtained once x% of the highest intensities in a peak are removed from consideration. Baseline should be set high when there is more noise in the data.
 
-***Thresholding***
-- _Drop top x% intensities from chromatogram_- Set a threshold below the top x% intensities in an EIC. Baseline will be drawn either at this threshold or the actual signal, whichever is lower. A correct baseline should fit the base of the peaks.
-
-- _Baseline Smoothing_- A sliding window is used to perform smoothing over the intensity array. The window size can be set here. It defines the number of scans used for smoothing at a time.
-
-***AsLSS***
-
-- _Smoothness (λ)_- Flexibility. This value is represented as a linear scale for log of λ. 
-
-- _Asymmetry (_p_)_- Position. 
-
-	The two parameters can be tuned in tandem to get the correct fit in case the default values do not provide the best fit.
+- _Baseline Smoothing_- Number of scans used for fitting in the smoothing algorithm can be adjusted here.
 
 **Peak Filtering**
 
@@ -185,81 +174,86 @@ Reference file contains a list of metabolites and their properties that are used
 
 ![](https://user-images.githubusercontent.com/28925846/29772957-bb006dc6-8c18-11e7-9a52-0e8b5cf323e8.png "Compounds panel")  
 
-### 5. EIC Window
-![](https://user-images.githubusercontent.com/28925846/29777350-5f5f2bcc-8c29-11e7-8f70-d1fd87146fb8.png "EIC Window")
+### 5. EIC Widget
 
-An Extracted Ion Chromatogram  is a graph of Intensity vs. RT for a certain m/z range. EIC window displays the EIC for every group/compound selected or m/z range provided. The group name and/or the m/z range is displayed at the top. Following are the different menu options on top of the EIC window:
+![](https://user-images.githubusercontent.com/28925846/29777350-5f5f2bcc-8c29-11e7-8f70-d1fd87146fb8.png "EIC Widget")
 
-- ![](https://user-images.githubusercontent.com/28925846/29777565-236791c6-8c2a-11e7-92fe-69df2fb9e3b1.png) Zoom out- The EIC is initially zoomed-in to display the region near the expected RT of a group. This button will zoom out and display the whole RT range for the selected m/z range. User may zoom into a region by right dragging the mouse over it. Left-dragging will zoom-out.
-- ![](https://user-images.githubusercontent.com/28925846/29777566-23689864-8c2a-11e7-9e51-9e80ceee97d3.png) Copy Group Information to Clipboard- On clicking this button, group information is copied to the clipboard with every row representing a different sample. 
-- ![](https://user-images.githubusercontent.com/28925846/29777567-2369d526-8c2a-11e7-9ec6-ecf8c51834ae.png) Bookmark as Good group- User can manually curate a group as 'good' and store it in the bookmark table using this button. (Manual curation of groups has been covered [here]())
-![](https://user-images.githubusercontent.com/28925846/29778005-8d56eb4e-8c2b-11e7-9fba-e1fe91b6601c.png)
+An Extracted Ion Chromatogram  is a graph of Intensity vs. RT for a certain m/z range. EIC window displays the EIC for every compound selected or m/z range provided. The compound name and/or the m/z range is displayed at the top. Following are the different toolbar options available on top of the EIC window:
 
-- ![](https://user-images.githubusercontent.com/28925846/29777569-238061f6-8c2a-11e7-9b39-cafbe5dc6bc0.png) Bookmark as Bad group- User can manually curate a group as 'bad' and store it in the bookmark table using this button. (Manual curation of groups has been covered [here]())
-![](https://user-images.githubusercontent.com/28925846/29778007-8d5cf476-8c2b-11e7-9a7e-a083f9df3fba.png)
-
-- ![](https://user-images.githubusercontent.com/28925846/29778008-8d5dcd88-8c2b-11e7-91fe-4c8f59e4c632.png) History Back- EIC window display history is recorded. Clicking this button will display the previous state of the window.
-- ![](https://user-images.githubusercontent.com/28925846/29778006-8d5ccc62-8c2b-11e7-9174-ccb7192e627e.png) History Forward- EIC window display history is recorded. Clicking this button will display the next state of the window if available. 
-- ![](https://user-images.githubusercontent.com/28925846/29777568-2369d5d0-8c2a-11e7-90e0-26e1e59fc0ae.png) Save EIC image to PDF file- Saves the current EIC window display in a PDF file. 
-- ![](https://user-images.githubusercontent.com/28925846/29777563-233be40e-8c2a-11e7-93a6-7ef11c690eae.png) Copy EIC image to clipboard- Current EIC window display is copied to clipboard.
-- ![](https://user-images.githubusercontent.com/28925846/29777562-2339e83e-8c2a-11e7-92c5-a04f763e302d.png) Print EIC- Current EIC window display can be directly printed out.
-- ![](https://user-images.githubusercontent.com/28925846/29777559-233867ac-8c2a-11e7-9e4b-6242ab66863d.png) Auto Zoom- Auto Zoom is selected by default. It zooms-in and centers the EIC to the expected retention time. The expected retention time is depicted as a dashed red line.
+- ![](https://user-images.githubusercontent.com/28925846/29777565-236791c6-8c2a-11e7-92fe-69df2fb9e3b1.png) Zoom out - The EIC is initially zoomed-in to display the region near the expected RT of a group. This button will zoom out and display the whole RT range for the selected m/z range. User may zoom into a region by right dragging the mouse over it. Left-dragging will zoom-out.
+- ![](https://user-images.githubusercontent.com/28925846/29777566-23689864-8c2a-11e7-9e51-9e80ceee97d3.png) Copy Group Information to Clipboard - On clicking this button, group information is copied to the clipboard with every row representing a different sample.
+- ![](https://user-images.githubusercontent.com/28925846/29778008-8d5dcd88-8c2b-11e7-91fe-4c8f59e4c632.png) History Back - EIC window display history is recorded. Clicking this button will display the previous state of the EIC window.
+- ![](https://user-images.githubusercontent.com/28925846/29778006-8d5ccc62-8c2b-11e7-9174-ccb7192e627e.png) History Forward- EIC window display history is recorded. Clicking this button will display the next state of the EIC window if available.
+- [INSERT "Save as…" ICON HERE] Export the current EIC display in different formats. Clicking this button drops down the a menu where the user can select the following options:
+	- ![](https://user-images.githubusercontent.com/28925846/29777568-2369d5d0-8c2a-11e7-90e0-26e1e59fc0ae.png) Save EIC image to PDF file - Saves the current EIC window display in a PDF file. 
+	- ![](https://user-images.githubusercontent.com/28925846/29777563-233be40e-8c2a-11e7-93a6-7ef11c690eae.png) Copy EIC image to clipboard - Current EIC window display is copied to clipboard.
+	- ![](https://user-images.githubusercontent.com/28925846/29777562-2339e83e-8c2a-11e7-92c5-a04f763e302d.png) Print EIC - Current EIC window display can be directly printed out.
+- ![](https://user-images.githubusercontent.com/28925846/29777559-233867ac-8c2a-11e7-9e4b-6242ab66863d.png) Auto Zoom - Auto Zoom is selected by default. It zooms-in and centers the EIC to the expected retention time. The expected retention time is depicted as a dashed red line.
 ![](https://user-images.githubusercontent.com/28925846/29876325-1349dc72-8dba-11e7-9961-d7195f694e17.png)
-
-- ![](https://user-images.githubusercontent.com/28925846/29777564-233daa82-8c2a-11e7-917e-e74752141853.png) Show TICs- Displays the Total Ion Current. TIC is the sum of all intensities in a scan.
-- ![](https://user-images.githubusercontent.com/28925846/29777560-2338f0d2-8c2a-11e7-916f-11077adb5e4a.png) Show Bar plot- Displays the peak intensity for a group in every sample. Intensity can be calculated by various methods known as quantitation types in El-MAVEN. User can change the quantitation type from the drop-down list on the top right or choose to display other parameters like retention time and peak quality.
+- ![](https://user-images.githubusercontent.com/28925846/29777564-233daa82-8c2a-11e7-917e-e74752141853.png) Show TICs - Displays the Total Ion Current. TIC is the sum of all intensities in a scan.
+- ![](https://user-images.githubusercontent.com/28925846/29777560-2338f0d2-8c2a-11e7-916f-11077adb5e4a.png) Show Bar plot - Displays the peak intensity for a group in every sample. Intensity can be calculated by various methods known as quantitation types in El-MAVEN. User can change the quantitation type from the drop-down list on the top right or choose to display other parameters like retention time and peak quality.
 ![](https://user-images.githubusercontent.com/28925846/29876673-18d6f49e-8dbb-11e7-92da-3c9132aafeed.png)
-
-- ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) Show Isotope Plot- Displays the isotope plot for a group. Each bar in the plot represents the relative percentage of different isotopic species for the selected group in a sample.
+- ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) Show Isotope Plot - Displays the isotope plot for a group. Each bar in the plot represents the relative fractions (percentage) of different isotopic species for the selected group in a sample.
 ![](https://user-images.githubusercontent.com/28925846/29966908-9b79f35c-8f31-11e7-9516-b2746f444234.png)
 
-- ![](https://user-images.githubusercontent.com/28925846/29778091-caab440e-8c2b-11e7-81ba-0c16107af759.png) Show Box plot- Displays the boxplot for a group. The box plot shows the spread of intensities in the group and where each peak lies in relation to the median. Median of the intensities is the vertical line between the boxes.
+- ![](https://user-images.githubusercontent.com/28925846/29778091-caab440e-8c2b-11e7-81ba-0c16107af759.png) Show Box plot - Displays the boxplot for a group. The box plot shows the spread of intensities in the group and where each peak lies in relation to the median. Median of the intensities is the vertical line between the boxes.
 
-Apart from the top menu, there are other features in the EIC window. Right-click anywhere in the window and go to Options. 
+Apart from the top menu, there are other features in the EIC window. Right-click anywhere in the window and go to Options.
 ![](https://user-images.githubusercontent.com/28925846/29876811-5a203f50-8dbb-11e7-95bb-33fa673f8e00.png)
 
 Some of the important options are:
-
-- Show Peaks- Peaks are marked by the colored circles that represent the quality score of the peak. Bigger the circle, better the peak quality. This option allows the user to show/hide the peak quality score.
-- Group Peaks Automatically- Peak grouping happens automatically when grouping parameters are changed. To prevent automatic grouping, user can uncheck this option.
-- Show Baseline- Hide/Show the baseline for every peak. (Read more about baseline [here]())
-- Show Merged EIC- Merged EIC is the sum average of EICs across samples. It smoothens the data and helps in grouping peaks. 
-- Show EIC as lines- In case of large number of samples, it can get difficult to look at short individual peaks as they are obscured by larger peaks. Showing EIC as lines cleans up the display window and allows the user to look at small peaks.
+- Show Peaks - Peaks are marked by the colored circles that represent the quality score of the peak. Bigger the circle, better the peak quality. This option allows the user to show/hide the peak quality score.
+- Group Peaks Automatically - Peak grouping happens automatically when grouping parameters are changed. To prevent automatic grouping, user can uncheck this option.
+- Show Baseline - Hide/Show the baseline for every peak. (Read more about baseline [here](INSERT CORRECT URL HERE PLEASE).
+- Show Merged EIC - Merged EIC is the sum average of EICs across samples. It smoothens the data and helps in grouping peaks.
+- Show EIC as lines - In case of large number of samples, it can get difficult to look at short individual peaks as they are obscured by larger peaks. Showing EIC as lines cleans up the display window and allows the user to look at small peaks.
 
 ### 6. Mass Spectra
 
-Mass Spectra Widget displays each peak, its mass, and intensity for a scan. As the widget shows all detected masses in a scan, the ppm window for the EIC and consequently grouping can be adjusted accordingly. This feature is especially useful for MS/MS data and isotopic detection. 
+Mass Spectra Widget displays each peak, its mass, and intensity for a scan. As the widget shows all detected masses in a scan, the ppm window for the EIC and consequently grouping can be adjusted accordingly. This feature is especially useful for MS/MS data and isotopic detection.
+
+When focused, the user can navigate between last and next scans using left and right arrow keys respectively.
+
 ![](https://user-images.githubusercontent.com/28925846/29877841-5dc3e7a8-8dbe-11e7-804c-a897c15fe763.JPG)
 
 ### 7. Alignment  
 
-Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak RTs in every sample to correct for this drift and brings the peaks closer to median RT of the group. 
+Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak RTs in every sample to correct for this drift and brings the peaks closer to median RT of the group.
 
-Click on the _Align_ button ![](https://user-images.githubusercontent.com/28925846/29511344-9741e6cc-867c-11e7-8c85-e8a4cee544f6.png "align") and adjust the settings.  
+Click on the _Align_ button ![](https://user-images.githubusercontent.com/28925846/29511344-9741e6cc-867c-11e7-8c85-e8a4cee544f6.png "Align") and adjust the settings.
 
-![](https://user-images.githubusercontent.com/28925846/29772954-bafb7f3c-8c18-11e7-8a86-50aadee6298e.png "Alignment settings")  
+![](https://user-images.githubusercontent.com/28925846/29772954-bafb7f3c-8c18-11e7-8a86-50aadee6298e.png "Alignment settings")
 
-The first panel in Alignment options is for Group Selection criteria. 'Group' here refers to a set of peaks across samples that is annotated as a particular ion.  
+The first panel in Alignment options is for Group Selection criteria. 'Group' here refers to a set of peaks across samples that is annotated as a particular ion.
 
 - _Group must contain at least [X] good peaks_ : The value of x is set to filter out groups that do not have at least x good peaks from the alignment process. As there is only one peak per sample for a group, this value should not exceed the number of samples in your project. This option allows the user to discard groups with very few good peaks under the assumption that those could be stray peaks.
-- _Limit total number of groups in alignment to_ : User can change the number of groups being used for alignment in case there are too many groups detected after the peak detection process. 
-- _Peak Grouping Window_ : This value controls the number of scans required to get the most accurate peaks. Enter a high number if the reproducibility is low to ensure best results.  
+- _Limit total number of groups in alignment to_ : User can change the number of groups being used for alignment in case there are too many groups detected after the peak detection process.
+- _Peak Grouping Window_ : This value controls the number of scans required to get the most accurate peaks. Enter a high number if the reproducibility is low to ensure best results.
 
 The next panel is for _Peak Selection_ settings:
 
-- _Minimum Peak Intensity_ : The intensity value can be adjusted to only look at high or low intensity peaks in case you have prior information about the concentration of metabolite you are looking for. 
+- _Minimum Peak Intensity_ : The intensity value can be adjusted to only look at high or low intensity peaks in case you have prior information about the concentration of metabolite you are looking for.
 - _Minimum peak S/N ratio_ : This is the minimum signal to noise ratio of your experiment. Increase the value if you see too much noise in the data.
 - _Minimum Peak Width_ : This is the least number of scans to be considered to evaluate the width of any peak. -
 - _Peak Detection Algorithm_ : Select the _Compound Database Search_ algorithm and then choose an appropriate database from the next drop-down menu.
 
 The _Alignment Algorithm_ panel provides the following options:
-- _Alignment Algorithm_ : There are alignment algorithms available in El-MAVEN- Poly fit and Loess fit. Loess fit has been released as a beta feature for now.
-- _Maximum number of Iterations_ : This parameter is only required for Poly fit algorithm. Enter the number of times El-MAVEN should fit a model to the data in order to align it. 
-- _Polynomial Degree_ : This is the degree of the non-linear model we are trying to fit. Recommended settings are entered by default. 
+- _Alignment Algorithm_ : There are three different algorithms for aligning peaks across samples:
+	1. OBI-Warp  - Currently in beta, is the best of all three algorithms which aligns scan data by taking one of the samples for reference RT values.
+	2. Poly fit - An algorithm that performs automated group detection and then aligns them.
+	3. Loess fit - This algorithm also performs group detection along with alignment, but has now been deprecated (will be removed in future releases) due to poor alignment efficiency.
+- _Maximum number of Iterations_ : This parameter is only required for Poly fit algorithm. Enter the number of times El-MAVEN should fit a model to the data in order to align it.
+- _Polynomial Degree_ : This is the degree of the non-linear model we are trying to fit for Poly fit algorithm. Recommended settings are entered by default.
 
-Click on _Align_ at the bottom.  
+When OBI-Warp is selected from the algorithm drop-down menu, the dialog changes and only options required for the algorithm are then available. These options are:
+- _Choose reference sample_: One of the samples can be chosen as the reference sample from this drop-down menu.
+- _Show Advance Params_: Shows the advance parameters for the OBI-Warp algorithm. The default values set here work well for most chromatographic data.
 
-#### Alignment Visualizations  
+Finally the _Align_ button at the bottom can be clicked to start alignment process. The progress bar informs the user about the status of completion. Alignment can be cancelled at any time while the operation is going on, which will roll back all the changes done to scan data. Unfortunately, the extra peaks added to bookmarks table, in case of using Loess fit or Poly fit, are not removed as of now.
+
+Even after the completion of alignment, the user can revert back to (unaligned) original state by clicking the _Undo Alignment_ button, which only becomes active once alignment process has been completed, at least once.
+
+#### Alignment Visualizations
 
 El-MAVEN provides three visualizations for alignment analysis.
 - Show Alignment Visualization: Click on ![](https://user-images.githubusercontent.com/28925846/29519321-9d41d366-869a-11e7-8b66-858af8c2a42a.png) in the widget bar to open this visualization. Click on any grouped peak to look at its delta Rt vs Rt graph as shown.
