@@ -21,6 +21,7 @@ El-MAVEN accepts the following input formats:
 - mzXML
 - mzML
 - CDF
+- emDB (project format)
 - mzrollDB (MAVEN project format)
 
 Click on the "Open" button, select all samples from an experiment and open them. If you have an mzrollDB file from MAVEN, you can import that into El-MAVEN and continue your session as well.
@@ -29,9 +30,24 @@ Click on the "Open" button, select all samples from an experiment and open them.
 You can see the loaded samples in the sample widget on the left. If you have the cohort information for this dataset, you can enter that information in the _Set_ column and sort your samples by cohort.
 
 ## 3. Load spectral library
+Reference spectral libraries are created by fragmentation of known metabolites in controlled conditions. One such source of libraries is the MoNA database ([link](http://mona.fiehnlab.ucdavis.edu/downloads)). You can download the MS/MS library of your choice for both positive and negative polarity datasets, or create one for your lab.
+
 [Screenshot of MSP file]
 
-Spectral libraries are available in 
+The NIST format (.msp) is human-readable, and contains general metabolite information like name, chemical formula, molecular structure in the form of SMILES, along with experimental information like collision energy, polarity, instrument type and most importantly, the fragments and their relative abundance.
+
+You can import the spectral library into El-MAVEN in the same way as a usual compound database. Open the compound widget, click on 'Open' and navigate to the folder where the library exists as shown below.  
+[Screenshot of Ligand widget open and cursor pointed at "Open". Compound widget tab and sidebar menu highlighted]
+
+Once the library has been loaded, you can browse through the metabolites. Double-clicking on a metabolite in this list will display the formula and expected m/z of different fragments.
+
 ## 4. Automated peak detection
+[Screenshot of Peaks dialog with Compound search, report isotopes and match fragmentation on and msp file loaded]
+
+El-MAVEN provides a number of parameters that can be tweaked to create a peak list basedYou can automatically detect peaks using the fragmentation patterns from the spectral library. Go to _Peaks_ dialog and switch on _Compound Database Search_ to find the parent peaks using the selected library and the mass resolution of your instrument.
+
+Switch on _Match Fragmentation_ if you want to use the fragmentation pattern of the groups for higher specificity of metabolite assignment. The following parameters can be used to 
+
+
 ## 5. Peak curation
 ## 6. Export
