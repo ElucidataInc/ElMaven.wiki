@@ -5,10 +5,10 @@ These fragmentation patterns depend on the structure of the metabolite and there
 This is a step-by-step tutorial for the complete DDA workflow to help you get the best results from your MS/MS data.
 
 ## 1. Launch El-MAVEN
-[Screenshot of UI]
+![](https://ibb.co/3h87QHN)
 
-## 2. Import settings
-[Screenshot of Options dialog with Import tab open and selection box over the Options button]
+## 2. Set import filters
+![](https://ibb.co/vzcwkjg)
 
 Go to the _Options_ dialog and move to the _Import_ tab. These settings need to be changed at the start of the analysis before any samples are loaded. If the data was collected for different polarities, processing should be done in two different sessions. One with the "Positive Scans Only" option and another with the "Negative Scans Only" option selected from the drop-down.
 
