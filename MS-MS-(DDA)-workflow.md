@@ -1,4 +1,4 @@
-DDA or data-dependant acquisition is a standard way of running MS/MS experiments. In every cycle, there is one MS1 full-scan to survey the metabolite intensities and identify high intensity metabolites to fragment, and a series of MS2 scans where the forementioned precursors are isolated and fragmented to collect their product ion spectra.
+DDA or data-dependant acquisition is a standard way of running MS/MS experiments. There is one MS1 full-scan to survey the metabolite intensities and identify high intensity metabolites to fragment, and a series of MS1 and MS2 scans running in parallel where the aforementioned precursors are isolated and fragmented to collect their product ion spectra.
 
 These fragmentation patterns depend on the structure of the metabolite and therefore differ between two ions of the same m/z. Comparing the fragmentation pattern of a metabolite to publicly available spectral libraries can help in identifying metabolites much more accurately than LC-MS experiments.
 
@@ -44,10 +44,58 @@ Once the library has been loaded, you can browse through the metabolites. Double
 ## 4. Automated peak detection
 [Screenshot of Peaks dialog with Compound search, report isotopes and match fragmentation on and msp file loaded]
 
-El-MAVEN provides a number of parameters that can be tweaked to create a peak list basedYou can automatically detect peaks using the fragmentation patterns from the spectral library. Go to _Peaks_ dialog and switch on _Compound Database Search_ to find the parent peaks using the selected library and the mass resolution of your instrument.
+Automated peak detection is used to find peak groups based on the selected compound database/spectral library. You can also set a number of parameters to filter out groups that are not relevant to your interests. 
 
-Switch on _Match Fragmentation_ if you want to use the fragmentation pattern of the groups for higher specificity of metabolite assignment. The following parameters can be used to 
+The _Match Fragmentation_ section is enabled for MS/MS data when a spectral library is selected. Switching it on would ensure that metabolites are only assigned to a group if the fragmentation spectra of the group matches the reference spectra for that metabolite. You can tweak certain parameters to determine what qualifies as a match and what does not.
+- _Fragment Mass Tolerance_- This value depends on the mass resolution of the instrument this data was collected on. It could be the same as the precursor mass resolution or lower.
+- _Match at least X peaks_- X denotes the minimum number of fragments that must be in common with the reference spectra for the metabolite to be considered a match
+- _Minimum Score_- A match score is calculated for every spectra, based on the number of fragments in the group and reference spectrum as well as the number of matches and mismatches between the two. The scoring algorithm is based on hypergeometric distribution. Higher the score, greater the probability of a genuine match. You can set the minimum threshold for MS2 score based on observation.
 
+For labeled experiments, you can switch on _Report Isotopic Peaks_ and select the relavent labels from the _Isotope Detection Options_ within it.
+
+Group filtering settings are used to reduce the number of irrelevant groups based on intensity and quality thresholds, baseline intensity and more.
+
+Click on _Find Peaks_ once the parameters have been set to your preference and a _Peak Table_ will be generated with the list of groups that qualify for manual curation.
 
 ## 5. Peak curation
+[Screenshot of a Peak Table with green and some white rows in ligand widget]
+
+Manual curation is an important step in processing data through El-MAVEN. Even if you set high thresholds for MS2 score and group filtration, there might be some metabolites that have more than one peak group assigned to them. It is recommended that you go through such groups to determine the best match for a metabolite using the MS1 peaks, MS2 scores and the corresponding fragmentation spectra.
+
+[Screenshot of Peak table with a group selected and frag spectra open]
+
+Clicking on a group in the _Peak Table_ will bring up the _Fragmentation Spectra_ widget where you can see the reference spectra overlaid with the average observed spectra for the group. The matching reference fragments show up blue and the mismatches are colored red. Fewer the mismatches, greater the probability of correct annotation.
+
+_Tip_:
+The _Fragmentation Spectra_ widget shows a purity percentage in the title. A low purity percentage denotes that there were 2 or more different precursors during the fragmentation event. This information can be very valuable when evaluating a spectral match. For example, most of the reference fragments might have a match but there are additional fragments in the observed spectra without any corresponding fragments in the reference. If the purity of this spectra is low, you can be reasonably sure that the extra fragments are coming from some other precursor. 
+
+_Other factors to consider_:
+[Screenshot of frag events widget]
+
+Since the average group spectra is created from multiple fragmentation events across samples, the number of MS2 events and their retention times can help during curation. In case of DDA experiments, you will see certain markers (solid triangles) on the EIC x-axis. These markers denote a fragmentation event (or MS2 event) for the corresponding sample. Clicking on a marker will bring up the individual spectra obtained during that fragmentation event. The obtained spectra is more reliable if the markers are closer to the peak top. 
+The _MS2 Events List_ lists all the fragmentation events for the selected EIC and can be toggled from the right hand tool bar.
+
+## 6. Manual bookmarking
+
+Metabolites in the spectral library are marked green if one or more groups in the _Peak Table_ have been annotated as that metabolite. Once you have selected one group per metabolite in your peak list, you can go through the library to manually bookmark metabolites that might have been missed during automated peak detection.
+
+Open the _Fragmentation Spectra_ widget from the right hand tool bar [Image of icon]. Clicking on any peak group with MS2 events should pull up the fragmentation and reference spectra. If the match seems good, you can double-click the peak highlights. This will open a new _Bookmark Table_ with the selected group added to the list.
+
+Once all metabolites have been found, the _Bookmark Table_ can be merged with your _Peak Table_ by clicking on the [Image of merge icon] icon in the toolbar and selecting the desired _Peak Table_.
+
 ## 6. Export
+
+Once the peak list has been curated, you can export the data for further analysis. There are multiple export formats in El-MAVEN:
+
+- _Export to SpreadSheet_- You can export your _Peak Table_ to a spreadsheet by clicking on [image of CSV] icon in the toolbar. This format is a condensed version of your curated data in a comma separated file, usually preferred for its concise nature. Some of the important data points are compound name, rt, MS2 scores, sample-wise intensities, isotope abundance etc.
+- _Export EICs to JSON_- This option is available in the _Peak Table_ toolbar [image of JSON] to export the EIC data points in a JSON file. Since this format is very data-heavy, it is usually exported as an input to downstream pipelines.
+- _Export as SQLite_- You can save your session as a SQLite database file by clicking on the _Save Project_ option under the _File_ menu. This format is recommended for automating downstream pipelines as SQLite databases are much easier to parse than JSONs.
+- _Export to Polly_- Polly is a cloud platform for metabolomic data analysis and visualisation. Data from El-MAVEN can directly be used for flux analysis or for absolute quantification. You can find more information on Polly and its services [here](https://polly.elucidata.io/prelogin/home)
+
+## 7. Save session
+
+El-MAVEN allows you to save your project at any point in your analysis. This project stores all generated peak tables, relevant file paths and user settings in a SQLite file (.emDB). Importing this project in El-MAVEN will restore your analysis to its previous state. 
+
+The project can be saved using _Save Project_ option under the _File_ menu, or by pressing Ctrl+S or Command+S.
+
+Note: Application configurations are not saved as part of the project. The state or position of your widgets will not be restored on loading a project. 
