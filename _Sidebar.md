@@ -8,6 +8,7 @@
 **Tutorials**  
 * [Unlabeled LC-MS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow)
 * [Labeled LC-MS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow)
+* [MSMS (DDA) Workflow](https://github.com/ElucidataInc/ElMaven/wiki/MS-MS-(DDA)-workflow)
 * [Labeled LC-MSMS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MSMS-Workflow)
 
 **Validation**
