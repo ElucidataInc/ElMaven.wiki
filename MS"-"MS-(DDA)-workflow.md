@@ -44,9 +44,10 @@ You can import the spectral library into El-MAVEN in the same way as a usual com
 Once the library has been loaded, you can browse through the metabolites. Double-clicking on a metabolite in this list will display the formula and expected m/z of different fragments.
 
 ## 4. Automated peak detection
-![image](https://user-images.githubusercontent.com/28925846/56824118-40406300-6873-11e9-93fe-8f9aed7f0f0b.png)
 
-Automated peak detection is used to find peak groups based on the selected compound database/spectral library. You can also set a number of parameters to filter out groups that are not relevant to your interests. 
+Automated peak detection is used to find peak groups based on the selected compound database/spectral library and generate a _Peak Table_ with . You can also set a number of parameters to filter out groups that are not relevant to your interests. 
+
+![image](https://user-images.githubusercontent.com/28925846/56824118-40406300-6873-11e9-93fe-8f9aed7f0f0b.png)
 
 The _Match Fragmentation_ section is enabled for MS/MS data when a spectral library is selected. Switching it on would ensure that metabolites are only assigned to a group if the fragmentation spectra of the group matches the reference spectra for that metabolite. You can tweak certain parameters to determine what qualifies as a match and what does not.
 - _Fragment Mass Tolerance_- This value depends on the mass resolution of the instrument this data was collected on. It could be the same as the precursor mass resolution or lower.
@@ -100,4 +101,4 @@ El-MAVEN allows you to save your project at any point in your analysis. This pro
 
 The project can be saved using _Save Project_ option under the _File_ menu, or by pressing Ctrl+S or Command+S.
 
-Note: Application configurations are not saved as part of the project. The state or position of your widgets will not be restored on loading a project. 
+Note: Application layout is not saved as part of the project. The state or position of your widgets will not be restored on loading a project. 
