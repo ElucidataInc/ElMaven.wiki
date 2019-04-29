@@ -45,7 +45,7 @@ Once the library has been loaded, you can browse through the metabolites. Double
 
 ## 4. Automated peak detection
 
-Automated peak detection is used to find peak groups based on the selected compound database/spectral library and generate a _Peak Table_ with . You can also set a number of parameters to filter out groups that are not relevant to your interests. 
+Automated peak detection is used to find peak groups based on the selected compound database/spectral library and generate a _Peak Table_ with group statistics. You can also set a number of parameters to filter out groups that are not relevant to your interests in the _Peaks_ dialog. ![image](https://user-images.githubusercontent.com/28925846/56877964-47cc5b80-6a6f-11e9-923f-6fc1f9973165.png)
 
 ![image](https://user-images.githubusercontent.com/28925846/56824118-40406300-6873-11e9-93fe-8f9aed7f0f0b.png)
 
@@ -72,11 +72,11 @@ Clicking on a group in the _Peak Table_ will bring up the _Fragmentation Spectra
 _Tip_:
 The _Fragmentation Spectra_ widget shows a purity percentage in the title. A low purity percentage denotes that there were 2 or more different precursors during the fragmentation event. This information can be very valuable when evaluating a spectral match. For example, most of the reference fragments might have a match but there are additional fragments in the observed spectra without any corresponding fragments in the reference. If the purity of this spectra is low, you can be reasonably sure that the extra fragments are coming from some other precursor. 
 
-_Other factors to consider_:
+_Other factors to consider_:  
 ![image](https://user-images.githubusercontent.com/28925846/56824229-83023b00-6873-11e9-99a6-a4be06febb79.png)
 
 Since the average group spectra is created from multiple fragmentation events across samples, the number of MS2 events and their retention times can help during curation. In case of DDA experiments, you will see certain markers (solid triangles) on the EIC x-axis. These markers denote a fragmentation event (or MS2 event) for the corresponding sample. Clicking on a marker will bring up the individual spectra obtained during that fragmentation event. The obtained spectra is more reliable if the markers are closer to the peak top. 
-The _MS2 Events List_ lists all the fragmentation events for the selected EIC and can be toggled from the right hand tool bar.
+The _MS2 Events List_ lists all the fragmentation events for the selected EIC and can be toggled from the right hand tool bar ![image](https://user-images.githubusercontent.com/28925846/56878067-c5906700-6a6f-11e9-9068-b30879770921.png).
 
 ## 6. Manual bookmarking
 
