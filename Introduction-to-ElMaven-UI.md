@@ -17,189 +17,172 @@ Following is the general workflow involved in El-MAVEN:
 - [Export](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#export-options)  
 
 ### 1. El-MAVEN UI
-![Important spaces in El-MAVEN UI](https://user-images.githubusercontent.com/28925846/29776240-a784fee4-8c25-11e7-95bd-079bda3bddbe.png "Main Window")
+![Important spaces in El-MAVEN UI](https://user-images.githubusercontent.com/28925846/El-MAVENUI.png "Main Window")
 
 ### 2. Global Settings
 
 Global Settings can be changed from the Options dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png).
 
 #### Instrumentation
-![](https://user-images.githubusercontent.com/28925846/29772499-b16d721a-8c16-11e7-89d6-0f0d0e2f111e.png "Instrumentation")
+![](https://user-images.githubusercontent.com/28925846/Instrumentation.png "Instrumentation")
 
-- _Polarity/Ionization mode_- Polarity information is required for m/z calculation. User can set the polarity of the metabolites in their experiment from the drop-down list or set it to Auto-detect.
+- _Polarity/Ionization mode_- Polarity information is required for m/z calculation. User can set the polarity of the metabolites in their experiment from the drop-down list or set it to Auto-detect. The Auto-detect option will automatically detect the polarity of the uploaded files.
 
-- _Ionization type_- Ionization methods can affect m/z calculation. Drop-down provides a list of the most popular ionization types.
+- _Ionization type_- Ionization methods can affect m/z calculation. Drop-down provides a list of the most commonly used ionization types.
 
-- _Q1 accuracy_- This is the mass resolution in amu of the first quadrapole
+- _Q1 accuracy_- This is the mass resolution in amu of the first quadrapole.
 
-- _Q3 accuracy_- This is the mass resolution in amu of the third quadrapole
+- _Q3 accuracy_- This is the mass resolution in amu of the third quadrapole.
 
-- _Filterline_- The drop-down lists different mass ranges and allows the user to process the data in these ranges separately with different parameters. Primarily used for polarity-switching experiments.
+- _Filterline_- The drop-down lists different mass ranges and allows the user to process the data in these ranges separately with different parameters. This option is primarily used for polarity-switching experiments.
 
 #### File Import
-![](https://user-images.githubusercontent.com/28925846/29772500-b16e6850-8c16-11e7-952e-6b7a3551c18f.png "File Import")
+![](https://user-images.githubusercontent.com/28925846/file_import.png "File Import")
 
-- _Centroid Scans_- Centroid acquisition is an acquisition method where only centroid m/z and intensity are stored. Centroid m/z is calculated based on the average m/z value weighted by the intensity and m/z values are assigned based on a calibration file. User may leave the box unchecked if they have centroid data. Check the box if centroiding has to be done in El-MAVEN.
+- _Centroid Scans_- Centroid acquisition is an acquisition method where only centroid m/z and intensity are stored. Centroid m/z is calculated based on the average m/z value weighted by the intensity and m/z values are assigned based on a calibration file. User may leave the box unchecked if they already have centroid data.
 
-- _Scan Filter Polarity_- User may choose to import scans based on the polarity of ions in the scan. Especially helpful in polarity-switching experiments.
+- _Scan Filter Polarity_- User can choose to import scans based on the polarity of ions in the scan. This is helpful especially in polarity-switching experiments.
 
-- _Scan Filter MS Level_- User may choose to import only MS1 or MS2 scans. This feature can be used with MS/MS data.
+- _Scan Filter MS Level_- User can choose to import only MS1 or MS2 scans. This feature can be used with MS/MS data.
 
-- _Scan Filter Minimum Intensity_- Set a minimum threshold for reading in intensity values. 
+- _Scan Filter Minimum Intensity_- User can set a minimum threshold for reading the intensity values. 
 
-- _Scan Filter Intensity Minimum Quantile Cutoff_- Scans with x% of their intensity values below the threshold will be filtered out during import.
+- _Scan Filter Intensity Minimum Quantile Cutoff_- This option filters out scans with x% of the intensity values below the threshold during import.
 
-- _Enable Multiprocessing_- In order to reduce sample load time, El-MAVEN uses multiprocessing. This behavior can be changed by the user.
+- _Enable Multiprocessing_- In order to reduce sample load time, El-MAVEN uses multiprocessing. User can check/uncheck this option based on the type and size of the data.
 
 #### Peak Detection
-![](https://user-images.githubusercontent.com/28925846/29772498-b16c2c16-8c16-11e7-8ada-783f974307c0.png "Peak Detection")
+![](https://user-images.githubusercontent.com/28925846/peak_detection.png "Peak Detection")
 
 **Peak Detection and Grouping Settings**
 - _EIC Smoothing Algorithm_- Smoothing of data points helps in increasing the signal/noise ratio. There are three algorithms provided for EIC smoothing: 
-a) Savitzky-Golay- It preserves the original shape and features of the signal better than most other filters ([Learn more](https://www.researchgate.net/publication/270819321_Smoothing_and_Differentiation_of_Data_by_Simplified_Least_Squares_Procedures))
-b) Gaussian- It reduces noise by averaging over the neighborhood with the central pixel having higher weight but successfully preserves sharp edges.
+a) Savitzky-Golay- This algorithm preserves the original shape and features of the signal better than most other filters ([Learn more](https://www.researchgate.net/publication/270819321_Smoothing_and_Differentiation_of_Data_by_Simplified_Least_Squares_Procedures))
+b) Gaussian- This algorithm reduces noise by averaging over the neighborhood with the central pixel having higher weight but successfully preserves the sharp edges.
 ([Learn more](https://people.csail.mit.edu/asolar/papers/pldi276-chaudhuri.pdf))
-c) Moving Average- It takes the simple average of all points over time. Signal behavior is not natural. Least preferred method for smoothing ([Learn more](https://www.wavemetrics.com/products/igorpro/dataanalysis/signalprocessing/smoothing.htm))  
+c) Moving Average- This algorithm takes the simple average of all points over time. Least preferred method for smoothing as its signal behaviour is not natural. ([Learn more](https://www.wavemetrics.com/products/igorpro/dataanalysis/signalprocessing/smoothing.htm))  
 
-- _EIC Smoothing Window_- Number of scans used for fitting in the smoothing algorithm can be adjusted here.
+- _EIC Smoothing Window_- User can adjust number of scans used for fitting in the smoothing algorithm.
 
-- _Max Retention Time Difference Between Peaks_- Set a limit to RT difference between peaks in a group. Increase the value if alignment fails to center peaks satisfactorily.
+- _Max Retention Time Difference Between Peaks_- User can set a limit to RT difference between peaks in a group. Increase the value if alignment fails to center peaks as expected.
 
 **Baseline Calculation**
-- _Drop top x% intensities from chromatogram_- Set the baseline for every peak. Baseline is obtained once x% of the highest intensities in a peak are removed from consideration. Baseline should be set high when there is more noise in the data.
+- _Drop top x% intensities from chromatogram_- The baseline for every peak can be set by the user. Baseline is obtained once x% of the highest intensities in a peak are removed from consideration. Baseline should be set high when there is more noise in the data.
 
-- _Baseline Smoothing_- Number of scans used for fitting in the smoothing algorithm can be adjusted here.
+- _Baseline Smoothing_- User can adjust number of scans used for fitting in the smoothing algorithm here.
 
-**Peak Filtering**
+#### Peak Filtering
+![](https://user-images.githubusercontent.com/28925846/peak_filtering.png "Peak Filtering")
 
-- _Min. Signal Baseline Difference_- Set the minimum difference between intensity and baseline to detect any signal as a valid peak.
+- _Isotope Peak Filtering is same as Peak Filtering_- User can check/uncheck this option if parameters in Isotope Peak Filtering should be same as Parent Peak Filtering.
 
-#### Isotope Detection
-![](https://user-images.githubusercontent.com/28925846/29772496-b1680ec4-8c16-11e7-81ea-2308c552a30d.png "Isotope Detection")
+**Parent Peak Filtering**
 
-**Are Sample Labeled?**
-- _Bookmarks, peak detection, file export_- Select the labeled atoms that should be used in bookmarking, peak detection and export. D2: Deuterium, C13: Labeled carbon, N15: Labeled nitrogen, S34: Labeled sulphur.
+- _Min. Signal Baseline Difference_- Minimum difference between intensity and baseline to detect any signal as a valid peak can be set using this option.
 
-- _Isotopic barplot_- Select the labeled atoms that should be displayed in the isotopic barplot. D2: Deuterium, C13: Labeled carbon, N15: Labeled nitrogen, S34: Labeled sulphur.
-
-- _Isotopic widget_- Select the labeled atoms that should be displayed in the isotopic widget. D2: Deuterium, C13: Labeled carbon, N15: Labeled nitrogen, S34: Labeled sulphur.
-
-- _Number of M+n isotopes_- Set the maximum number of labeled atoms per ion in the experiment. 
-
-- _Abundance Threshold_- Set the minimum threshold for isotopic abundance. Isotopic abundance is the ratio of intensity of isotopic peak over the parent peak.
-
-**Filter Isotopic Peaks based on these criteria**
-- _Minimum Isotope-Parent Correlation_- Set the minimum threshold for isotope-parent peak correlation. This correlation is a measure of how often they appear together.
-
-- _Isotope is within [X] scans of parent_- Set the maximum scan difference between isotopic and parent peaks. This is a measure of how closely they appear together on the RT scale. 
-
-- _Maximum % Error to Natural Abundance_- Set the maximum natural abundance error expected. Natural abundance of an isotope is the expected ratio of amount of isotope over the amount of parent molecule in nature. Error is the difference between observed and natural abundance as a fraction of natural abundance.
-
-- _Correct for Natural C13 Isotope Abundance_- Check the box to correct for natural C13 abundance.
+- _Min. Peak Quality_- 
 
 #### EIC (XIC) [BETA]
-![](https://user-images.githubusercontent.com/28925846/29772495-b1675da8-8c16-11e7-9263-ff7d355cfc15.png "EIC (XIC) [BETA]")
+![](https://user-images.githubusercontent.com/28925846/EIC_XIC.png "EIC (XIC) [BETA]")
 
-- _EIC Type_- Select a method to merge EICs over m/z. There are two options:
+- _EIC Type_- User can select a method to merge EICs over m/z. It consists of two options:
 a) MAX- Merged EIC is created by taking the maximum intensity across the m/z window at a particular scan.
 b) SUM- Merged EIC is created by taking the sum average of intensities across the m/z window at a particular scan.
 
 #### Peak Grouping
-![](https://user-images.githubusercontent.com/28925846/29772494-b1392604-8c16-11e7-8b9e-94323ca93b27.png "Peak Grouping")
+![](https://user-images.githubusercontent.com/28925846/peak_grouping.png "Peak Grouping")
 
 - _Peak Grouping Score_ - Peaks are assigned a grouping score to determine whether they should be grouped together. There are two formulas for grouping score calculation:
 a) score = 1.0/((distX*A)+0.01)/((distY*B)+0.01)*(C*overlap)
 b) score = 1.0/((distX*A)+0.01)/((distY*B)+0.01)
 
-The score depends on the following 3 parameters and their weights:
+The score depends on the following parameters and their weights:
 
-a) RT difference or DistX- Difference in RT between the peaks under comparison. Closer peaks are assigned a higher score.  
-b) Intensity difference or DistY- Difference in intensity between peaks under comparison. Smaller difference accounts for a higher score.  
-c) Overlap- Fraction of RT overlap between the peaks under comparison. Greater overlap accounts for a higher score. 
+a) RT difference or DistX- This denotes the difference in RT between the peaks under comparison. Closer the peaks are assigned, higher the score.  
+b) Intensity difference or DistY- This denotes the difference in intensity between peaks under comparison. Smaller difference accounts for higher score.  
+c) Overlap- This denotes the fraction of RT overlap between the peaks under comparison. Greater the overlap higher the score. 
 
-- _Consider Overlap_- Uncheck this box to calculate grouping score without overlap. 
+- _Consider Overlap_- Uncheck this box if user wants to calculate grouping score without overlap. 
 
 - Sliders are provided to adjust the weights attached to each of the three parameters. 
 
 #### Group Rank
-![](https://user-images.githubusercontent.com/28925846/29772493-b10d2dce-8c16-11e7-8712-06558f025c14.png "Group Rank")
+![](https://user-images.githubusercontent.com/group_rank.png "Group Rank")
 
-- _Group Rank Formula_- Group rank is one of the parameters for group filtering. There are two formulas below for group rank calculation:
+- _Group Rank Formula_- Group rank is one of the parameters for group filtering. It consists of two formulas for group rank calculation:
 
 a) Group Rank = ((1.1 - Q)^A) * (1 /( log(I + 1))^B)  
 b) Group Rank = ((1.1 - Q)^A) * (1 /( log(I + 1))^B) * (dRT)^(2*C)
 
-The score depends on the following 3 parameters and their respective weights A, B and C:
+The score depends on the following parameters and their respective weights A, B and C:
 
-i) Q or Group Quality- Maximum peak quality of a group. Peaks are assigned a quality score by a machine learning algorithm in El-MAVEN. Better quality leads to a higher rank.  
-ii) I or Group Intensity- Maximum intensity of a group. Better intensity leads to a higher rank.  
-iii) dRT or RT difference- Difference between expected RT and group mean RT. 
+i) Q or Group Quality- This denotes maximum peak quality of a group. Here peaks are assigned a quality score by a machine learning algorithm in El-MAVEN. Better the quality of the peak higher the rank.  
+ii) I or Group Intensity- This denotes maximum intensity of a group. Better intensity leads to a higher rank.  
+iii) dRT or RT difference- This denotes difference between expected RT and group mean RT.
 
-- _Consider Retention Time_- Check the box to use formula (b) for group rank calculation. Formula (a) is used by default.
+- _Consider Retention Time_- User can check/uncheck the box to use formula (b) for group rank calculation. Formula (a) is used by default.
 
-- _Quality Weight_- Adjust slider to set weight for group quality in group rank calculation.
+- _Quality Weight_- Slider can be adjusted to set weight for group quality in group rank calculation by the user.
 
-- _Intensity Weight_- Adjust slider to set weight for group intensity in group rank calculation.
+- _Intensity Weight_- Slider can be adjusted to set weight for group intensity in group rank calculation by the user.
 
-- _dRT Weight_- Adjust slider to set weight for RT difference in group rank calculation. The slider is disabled if _Consider Retention Time_ is unchecked.
+- _dRT Weight_- Slider can be adjusted to set weight for RT difference in group rank calculation by the user. The slider is disabled if _Consider Retention Time_ is unchecked.
 
 ### 3. Load Sample Files 
 
-Load ![](https://user-images.githubusercontent.com/28925846/29509582-5c19b986-8676-11e7-9919-0d17ed00a01f.png "Load samples") sample files into El-MAVEN and click on _Show Samples Widget_ ![](https://user-images.githubusercontent.com/28925846/29509592-61a2d91e-8676-11e7-9873-5423566f0dce.png "Show samples") on the widget bar to show/hide the project space. Blanks will not show up in the sample list if the file names start with 'blan' or 'blank'. 
-![](https://user-images.githubusercontent.com/28925846/29875495-d8b177d4-8db7-11e7-9784-d360fb067dd8.png "Samples loaded")
+Load ![](https://user-images.githubusercontent.com/28925846/open.png "Load samples") sample files into El-MAVEN and click on _Show Samples Widget_ ![](https://user-images.githubusercontent.com/28925846/show_samples_widget.png "Show samples") on the widget bar to show/hide the project space. Blanks will not show up in the sample list if the file names start with 'blan' or 'blank'. 
+![](https://user-images.githubusercontent.com/28925846/samples_upload.png "Samples loaded")
 
 There are three columns in the project space:
-- _Sample_: This column has the sample name and the random color assigned to the sample. Double-click the sample name to change the color.
-- _Set_: The set column holds the cohort name for every sample. Example: subjects and controls.
-- _Scaling_: This column holds the normalization constant for every sample. For example, all intensities in a sample will be halved if the constant is two. This is done to normalize data if sample volumes are different.
+- _Sample_: This column contains the sample name and the random color assigned to the sample. Double-click the sample name to change the color.
+- _Set_: This column is filled by the user to enter cohorts each sample belongs to. Example: subjects and controls. This is optional.
+- _Scaling_: This column holds the normalization constant for every sample. For example, all intensities in a sample will be halved if the constant is two. This is done to normalize data if sample volumes are different. This is optional.
+- _Injection Order_: User can provide the order in which samples were injected into the Mass-spec. This is also an optional.
+- _Sample Number_: User can assign samples numbers to the sample files uploaded. 
 
 **Sample Space Menu**
 
-- ![](https://user-images.githubusercontent.com/28925846/29509582-5c19b986-8676-11e7-9919-0d17ed00a01f.png "Load Project") Load Project- Sample files can be loaded here.
-- ![](https://user-images.githubusercontent.com/28925846/29509800-0e02c80e-8677-11e7-8546-8991c1bc210e.png "load meta") Load Meta- User may upload a meta file with sample and set names in a comma separated file (.csv) or double-click to enter text. Meta file template is shown below:  
-![](https://user-images.githubusercontent.com/28925846/29875531-f457b408-8db7-11e7-85cb-355af8add94c.png "Sample Meta File")
+- ![](https://user-images.githubusercontent.com/28925846/load_samples.png "Load Project") Export Samples metadata- Exports a template file with sample names and which can be edited as a spreadsheet. This will ease the process of metadata file generation.
+- ![](https://user-images.githubusercontent.com/28925846/load_meta.png "load meta") Load Metadata- This option enables user to upload metadata file containing Samples, Cohort, Scaling factor and Injection Order columns. This file is in a comma separated file (.csv). Meta file template is shown below:  
+![](https://user-images.githubusercontent.com/28925846/meta_file.png "Sample Meta File") 
+- ![](https://user-images.githubusercontent.com/28925846/change_sample_color.png "Change Sample Color") Change Sample Color- Sample colors can be changed by either clicking on this menu button or double-clicking the sample name. User can pick a color of their choice to represent their samples.
+- ![](https://user-images.githubusercontent.com/28925846/remove_sample.png "Remove Samples") Remove Samples- Apart from deselecting samples, user can also remove samples from the sample space.
+- ![](https://user-images.githubusercontent.com/28925846/show_hide_sample.png "Show/Hide Selected Samples") Show/Hide Selected Samples- Samples can be selected/deselected in batches. This is especially helpful when dealing with large datasets as the EIC window gets increasingly messy with more samples.
+- ![](https://user-images.githubusercontent.com/28925846/set_blank_sample.png "Mark Sample as Blank") Mark Sample As Blank- User can select sample files and set them as blanks as depicted below. Clicking the button again will reverse the task.
 
-- ![](https://user-images.githubusercontent.com/28925846/29875387-8063eed6-8db7-11e7-99ee-d64a1858806f.png "Save Project As") Save Project As- Current state of El-MAVEN can be saved in a .mzroll file for future use. All the settings, EICs and peak tables are stored in the file and may be reloaded at any point in the future. 
-- ![](https://user-images.githubusercontent.com/28925846/29875386-80629c0c-8db7-11e7-8a9a-194d6027e637.png "Change Sample Color") Change Sample Color- Sample colors can be changed by either clicking on this menu button or double-clicking the sample name. User can pick a color of their choice to represent their samples.
-- ![](https://user-images.githubusercontent.com/28925846/29875385-805597b4-8db7-11e7-9a34-4088e1a6f3e5.png "Remove Samples") Remove Samples- Apart from deselecting samples, user also has the option to remove samples from the project space. The sample files will not be deleted, only removed from El-MAVEN's project space. 
-- ![](https://user-images.githubusercontent.com/28925846/29875384-805226b0-8db7-11e7-86da-f3f0cd7ea959.png "Show/Hide Selected Samples") Show/Hide Selected Samples- Samples can be selected/deselected in batches. This is especially helpful when dealing with large datasets as the EIC window gets increasingly noisy with more samples.
-- ![](https://user-images.githubusercontent.com/28925846/29875383-8020ef3c-8db7-11e7-8b15-5dc275ead6c6.png "Mark Sample as Blank") Mark Sample As Blank- User can select sample files and set them as blanks as depicted below. Clicking the button again will reverse the move.
+### 4. Load Compound Database  
+![](https://user-images.githubusercontent.com/28925846/load_comp_db.png "Reference File")
 
-![](https://user-images.githubusercontent.com/28925846/29777176-af64cc0e-8c28-11e7-9aad-0d06af69c331.png "Setting blanks")  
+A compound database file contains list of metabolites and their properties that are used for peak detection. This is in the CSV or tab-separated (.tab) file containing compound name, id, formula, mass, expected retention time and category. The mandatory spaces to be filled include compound name and either mass or formula. Rest all is optional. In case both mass and formula are provided by the user, formula will be used to calculate the m/z. El-MAVEN has two in-house databases that can be used for peak-picking at MS level ('KNOWNS') and SRM analysis ('SRM2'). The - ![](https://user-images.githubusercontent.com/28925846/show_comp_widg.png "Show Compound Widget") _Show Compounds Widget_ on the widget toolbar enables user to view the compounds panel. 
+- Users can import their custom database by importing it from local folder using ![](https://user-images.githubusercontent.com/lib_manager.png "Library Manager") Library Manager. If the compound database uploaded is shifted to another folder, the status of this database in Library Manager changes to 'Missing'. In this case, the user should re-import the database from the new folder. The figure below shows the Library Manager.
 
-### 4. Load Reference File  
-![](https://user-images.githubusercontent.com/28925846/29772955-bafcf4fc-8c18-11e7-861c-7214a750c5f3.png "Reference File")
+![](https://user-images.githubusercontent.com/28925846/lib_manager_import.png "Compounds panel")  
 
-Reference file contains a list of metabolites and their properties that are used for peak detection. This is a comma separated (.csv) or tab separated (.tab) file with compound name, id, formula, mass, expected retention time and category. It is preferable but not necessary to have retention time information in the reference file but either mass or formula is required. In case both mass and formula are provided, formula will be used to calculate the m/z. Click on the _Show Compounds Widget_ on the widget toolbar to view the compounds panel. User may upload a new reference file or use any of the default files loaded on start-up.
+#### 5. EIC Widget
 
-![](https://user-images.githubusercontent.com/28925846/29772957-bb006dc6-8c18-11e7-9a52-0e8b5cf323e8.png "Compounds panel")  
-
-### 5. EIC Widget
-
-![](https://user-images.githubusercontent.com/28925846/29777350-5f5f2bcc-8c29-11e7-8f70-d1fd87146fb8.png "EIC Widget")
+![](https://user-images.githubusercontent.com/28925846/EIC_widget.png "EIC Widget")
 
 An Extracted Ion Chromatogram  is a graph of Intensity vs. RT for a certain m/z range. EIC window displays the EIC for every compound selected or m/z range provided. The compound name and/or the m/z range is displayed at the top. Following are the different toolbar options available on top of the EIC window:
 
-- ![](https://user-images.githubusercontent.com/28925846/29777565-236791c6-8c2a-11e7-92fe-69df2fb9e3b1.png) Zoom out - The EIC is initially zoomed-in to display the region near the expected RT of a group. This button will zoom out and display the whole RT range for the selected m/z range. User may zoom into a region by right dragging the mouse over it. Left-dragging will zoom-out.
-- ![](https://user-images.githubusercontent.com/28925846/29777566-23689864-8c2a-11e7-9e51-9e80ceee97d3.png) Copy Group Information to Clipboard - On clicking this button, group information is copied to the clipboard with every row representing a different sample.
-- ![](https://user-images.githubusercontent.com/28925846/29778008-8d5dcd88-8c2b-11e7-91fe-4c8f59e4c632.png) History Back - EIC window display history is recorded. Clicking this button will display the previous state of the EIC window.
-- ![](https://user-images.githubusercontent.com/28925846/29778006-8d5ccc62-8c2b-11e7-9174-ccb7192e627e.png) History Forward- EIC window display history is recorded. Clicking this button will display the next state of the EIC window if available.
-- [INSERT "Save as…" ICON HERE] Export the current EIC display in different formats. Clicking this button drops down the a menu where the user can select the following options:
-	- ![](https://user-images.githubusercontent.com/28925846/29777568-2369d5d0-8c2a-11e7-90e0-26e1e59fc0ae.png) Save EIC image to PDF file - Saves the current EIC window display in a PDF file. 
-	- ![](https://user-images.githubusercontent.com/28925846/29777563-233be40e-8c2a-11e7-93a6-7ef11c690eae.png) Copy EIC image to clipboard - Current EIC window display is copied to clipboard.
-	- ![](https://user-images.githubusercontent.com/28925846/29777562-2339e83e-8c2a-11e7-92c5-a04f763e302d.png) Print EIC - Current EIC window display can be directly printed out.
-- ![](https://user-images.githubusercontent.com/28925846/29777559-233867ac-8c2a-11e7-9e4b-6242ab66863d.png) Auto Zoom - Auto Zoom is selected by default. It zooms-in and centers the EIC to the expected retention time. The expected retention time is depicted as a dashed red line.
-![](https://user-images.githubusercontent.com/28925846/29876325-1349dc72-8dba-11e7-9961-d7195f694e17.png)
-- ![](https://user-images.githubusercontent.com/28925846/29777564-233daa82-8c2a-11e7-917e-e74752141853.png) Show TICs - Displays the Total Ion Current. TIC is the sum of all intensities in a scan.
-- ![](https://user-images.githubusercontent.com/28925846/29777560-2338f0d2-8c2a-11e7-916f-11077adb5e4a.png) Show Bar plot - Displays the peak intensity for a group in every sample. Intensity can be calculated by various methods known as quantitation types in El-MAVEN. User can change the quantitation type from the drop-down list on the top right or choose to display other parameters like retention time and peak quality.
-![](https://user-images.githubusercontent.com/28925846/29876673-18d6f49e-8dbb-11e7-92da-3c9132aafeed.png)
-- ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) Show Isotope Plot - Displays the isotope plot for a group. Each bar in the plot represents the relative fractions (percentage) of different isotopic species for the selected group in a sample.
-![](https://user-images.githubusercontent.com/28925846/29966908-9b79f35c-8f31-11e7-9516-b2746f444234.png)
+- ![](https://user-images.githubusercontent.com/28925846/zoom_out.png) Zoom out - The EIC is by default zoomed-in to display the region near the expected RT of a group. This button will zoom out and display the whole RT range for the selected m/z range. User can zoom into a region by right-dragging the mouse over it. Left-dragging will zoom-out.
+- ![](https://user-images.githubusercontent.com/28925846/bookmark_table.png) Bookmark Group - On clicking this option, user can bookmark a peak group while performing manual curation. When a peak group is bookmarked, a red line appears on the X-axis (RT) showing RT range considered to calculate the area. This can also be done by Shift+Drag on the peak. A bookmark table is auto-generated upon using this option.
+- ![](https://user-images.githubusercontent.com/28925846/copy_group_info.png) Copy Group Information to Clipboard - On clicking this option, group information is copied to the clipboard with every row representing a different sample.
+- ![](https://user-images.githubusercontent.com/28925846/history_back.png) History Back - EIC window display history is recorded. Clicking this button will display the previous state of the EIC window.
+- ![](https://user-images.githubusercontent.com/28925846/history_forward.png) History Forward- EIC window display history is recorded. Clicking this button will display the next state of the EIC window if available.
+- ![](https://user-images.githubusercontent.com/28925846/save_as.png) Save As...: Export the current EIC display in different formats. Clicking this button drops down the a menu where the user can select the following options:
+- Save EIC image to PDF file - Saves the current EIC window display in a PDF file. 
+- Copy EIC image to clipboard - Current EIC window display is copied to clipboard.
+- Print EIC - Current EIC window display can be directly printed out.
+- ![](https://user-images.githubusercontent.com/28925846/auto_zoom.png) Auto Zoom - Auto Zoom is selected by default. It zooms-in and centers the EIC to the expected retention time. The expected retention time is depicted as a vertical-dashed red line.
+- ![](https://user-images.githubusercontent.com/28925846/show_TIC.png) Show TICs - Displays the Total Ion Current. TIC is the sum of all intensities in a scan.
+- ![](https://user-images.githubusercontent.com/28925846/show_barplot.png) Show Bar plot - Displays the peak intensity for a group in every sample. Intensity can be calculated by various methods known as quantitation types in El-MAVEN. User can change the quantitation type from the drop-down list on the top right or choose to display other parameters like retention time and peak quality.
+![](https://user-images.githubusercontent.com/28925846/show_barplot2.png)
+- ![](https://user-images.githubusercontent.com/28925846/show_isotope_plot.png) Show Isotope Plot - Displays the isotope plot for a group. Each bar in the plot represents the relative fractions (percentage) of different isotopic species for the selected group in a sample.
+![](https://user-images.githubusercontent.com/28925846/show_isotope_plot2.png)
 
-- ![](https://user-images.githubusercontent.com/28925846/29778091-caab440e-8c2b-11e7-81ba-0c16107af759.png) Show Box plot - Displays the boxplot for a group. The box plot shows the spread of intensities in the group and where each peak lies in relation to the median. Median of the intensities is the vertical line between the boxes.
+- ![](https://user-images.githubusercontent.com/28925846/show_boxplot.png) Show Box plot - Displays the boxplot for a group. The box plot shows the spread of intensities in the group and where each peak lies in relation to the median. Median of the intensities is the vertical line between the boxes.
 
 Apart from the top menu, there are other features in the EIC window. Right-click anywhere in the window and go to Options.
-![](https://user-images.githubusercontent.com/28925846/29876811-5a203f50-8dbb-11e7-95bb-33fa673f8e00.png)
+![](https://user-images.githubusercontent.com/28925846/right_click_EIC.png)
 
 Some of the important options are:
 - Show Peaks - Peaks are marked by the colored circles that represent the quality score of the peak. Bigger the circle, better the peak quality. This option allows the user to show/hide the peak quality score.
