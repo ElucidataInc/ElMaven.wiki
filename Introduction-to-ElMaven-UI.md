@@ -197,95 +197,111 @@ Mass Spectra Widget displays each peak, its mass, and intensity for a scan. As t
 
 When focused, the user can navigate between last and next scans using left and right arrow keys respectively.
 
-![](https://user-images.githubusercontent.com/28925846/29877841-5dc3e7a8-8dbe-11e7-804c-a897c15fe763.JPG)
+![](https://user-images.githubusercontent.com/28925846/28925846/mass_spectra.png "Mass spectra")
 
 ### 7. Alignment  
 
 Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak RTs in every sample to correct for this drift and brings the peaks closer to median RT of the group.
 
-Click on the _Align_ button ![](https://user-images.githubusercontent.com/28925846/29511344-9741e6cc-867c-11e7-8c85-e8a4cee544f6.png "Align") and adjust the settings.
+Click on the _Align_ button ![](https://user-images.githubusercontent.com/28925846/align_1.png "Align") and adjust the settings.
 
-![](https://user-images.githubusercontent.com/28925846/29772954-bafb7f3c-8c18-11e7-8a86-50aadee6298e.png "Alignment settings")
+![](https://user-images.githubusercontent.com/28925846/align_2.png "Alignment settings")
 
-The first panel in Alignment options is for Group Selection criteria. 'Group' here refers to a set of peaks across samples that is annotated as a particular ion.
+There are three different algorithms for aligning peaks across samples:
+	1. OBI-Warp  
+	2. Poly fit 
 
-- _Group must contain at least [X] good peaks_ : The value of x is set to filter out groups that do not have at least x good peaks from the alignment process. As there is only one peak per sample for a group, this value should not exceed the number of samples in your project. This option allows the user to discard groups with very few good peaks under the assumption that those could be stray peaks.
-- _Limit total number of groups in alignment to_ : User can change the number of groups being used for alignment in case there are too many groups detected after the peak detection process.
-- _Peak Grouping Window_ : This value controls the number of scans required to get the most accurate peaks. Enter a high number if the reproducibility is low to ensure best results.
+- _OBI-Warp_ :This is the best of all three algorithms which aligns scan data by taking one of the samples for reference RT values.
 
-The next panel is for _Peak Selection_ settings:
+- _Choose Reference Sample_: This option is for choosing reference sample from the list of samples, which would be used as a reference to perform alignment on other sample groups. 
 
-- _Minimum Peak Intensity_ : The intensity value can be adjusted to only look at high or low intensity peaks in case you have prior information about the concentration of metabolite you are looking for.
-- _Minimum peak S/N ratio_ : This is the minimum signal to noise ratio of your experiment. Increase the value if you see too much noise in the data.
-- _Minimum Peak Width_ : This is the least number of scans to be considered to evaluate the width of any peak. -
-- _Peak Detection Algorithm_ : Select the _Compound Database Search_ algorithm and then choose an appropriate database from the next drop-down menu.
+- _Advanced parameters for OBI-Warp_: In case, user wants to look at advanced parameters, check on 'Show advanced Parameters' option. It shows the advance parameters for the OBI-Warp algorithm. The default values set here work well for most chromatographic data.
 
-The _Alignment Algorithm_ panel provides the following options:
-- _Alignment Algorithm_ : There are three different algorithms for aligning peaks across samples:
-	1. OBI-Warp  - Currently in beta, is the best of all three algorithms which aligns scan data by taking one of the samples for reference RT values.
-	2. Poly fit - An algorithm that performs automated group detection and then aligns them.
-	3. Loess fit - This algorithm also performs group detection along with alignment, but has now been deprecated (will be removed in future releases) due to poor alignment efficiency.
+- 1. Score: ![](https://user-images.githubusercontent.com/28925846/alignment_score.png)
+- 2. Response:
+- 3. Gap-init:
+- 4. Factor diag:
+- 5. Bin size:
+- 6. Gap-extend:
+- 7. Factor-gap:
+- 8. Local: 
+
+- _Reset advanced parameters_ : This option resets the default parameters set for chromatographic alignment.
+
+- _Polly-Fit_ : This algorithm performs automated group detection and then aligns them. 
+![](https://user-images.githubusercontent.com/28925846/alignment_poly-fit.png)
+
 - _Maximum number of Iterations_ : This parameter is only required for Poly fit algorithm. Enter the number of times El-MAVEN should fit a model to the data in order to align it.
 - _Polynomial Degree_ : This is the degree of the non-linear model we are trying to fit for Poly fit algorithm. Recommended settings are entered by default.
+- _Group Selection Criteria for use in alignment_ : 'Group' here refers to a set of peaks across samples that is annotated as a particular ion.
+- 1. Group must contain at least [X] good peak: The value of x is set to filter out groups that do not have at least x good peaks from the alignment process. As there is only one peak per sample for a group, this value should not exceed the number of samples in your project. This option allows the user to discard groups with very few good peaks under the assumption that those could be stray peaks.
+- 2. Limit total number of groups in alignment to: User can change the number of groups being used for alignment in case there are too many groups detected after the peak detection process.
+- 3. Peak Grouping Window: This value controls the number of scans required to get the most accurate peaks. Enter a high number if the reproducibility is low to ensure best results.
 
-When OBI-Warp is selected from the algorithm drop-down menu, the dialog changes and only options required for the algorithm are then available. These options are:
-- _Choose reference sample_: One of the samples can be chosen as the reference sample from this drop-down menu.
-- _Show Advance Params_: Shows the advance parameters for the OBI-Warp algorithm. The default values set here work well for most chromatographic data.
+- _Peak Selection_ settings_ :
+- 1. Minimum Peak Intensity: The intensity value can be adjusted to only look at high or low intensity peaks in case you have prior information about the concentration of metabolite you are looking for.
+- 2. Minimum peak S/N ratio: This is the minimum signal to noise ratio of your experiment. Increase the value if you see too much noise in the data.
+- 3. Minimum Peak Width: This is the least number of scans to be considered to evaluate the width of any peak. -
+- 4. Peak Detection Algorithm: Select the _Compound Database Search_ algorithm and then choose an appropriate database from the next drop-down menu.
 
-Finally the _Align_ button at the bottom can be clicked to start alignment process. The progress bar informs the user about the status of completion. Alignment can be cancelled at any time while the operation is going on, which will roll back all the changes done to scan data. Unfortunately, the extra peaks added to bookmarks table, in case of using Loess fit or Poly fit, are not removed as of now.
-
-Even after the completion of alignment, the user can revert back to (unaligned) original state by clicking the _Undo Alignment_ button, which only becomes active once alignment process has been completed, at least once.
+Finally the _Align_ button at the bottom can be clicked to start alignment process. The progress bar informs the user about the status of completion. Alignment can be cancelled at any time while the operation is going on, which will roll back all the changes done to scan data. Even after the completion of alignment, the user can revert back to (unaligned) original state by clicking the _Undo Alignment_ button, which only becomes active once alignment process has been completed, at least once.
 
 #### Alignment Visualizations
 
 El-MAVEN provides three visualizations for alignment analysis.
-- Show Alignment Visualization: Click on ![](https://user-images.githubusercontent.com/28925846/29519321-9d41d366-869a-11e7-8b66-858af8c2a42a.png) in the widget bar to open this visualization. Click on any grouped peak to look at its delta Rt vs Rt graph as shown.
+- Show Alignment Visualization: This icon ![](https://user-images.githubusercontent.com/28925846/align_viz1.png) in the widget bar opens visualization to view alignment. Click on any grouped peak to look at R-squared and compound RT values before and after alignment as shown.
 
-![](https://user-images.githubusercontent.com/28925846/29772958-bb02c3fa-8c18-11e7-8efb-2763fc64535a.png) 
+![](https://user-images.githubusercontent.com/28925846/align_viz2.png) 
 
-- Show Alignment Visualization (For All Groups): Click on ![](https://user-images.githubusercontent.com/28925846/29521026-51eac178-86a1-11e7-8050-7be9c8293676.png) in the widget bar for this visualization.  
+There are 3 different options to view the aligned peak groups, namely:
+         1. Per Group Deviation: ![](https://user-images.githubusercontent.com/28925846/align_viz_per_group_dev.png)
+         2. Sample Deviation:![](https://user-images.githubusercontent.com/28925846/align_viz_sample_dev.png)
+         3. All Groups Deviation: ![](https://user-images.githubusercontent.com/28925846/align_viz_all_group_dev.png)
 
-![](https://user-images.githubusercontent.com/28925846/29772953-bad88ef0-8c18-11e7-83bb-818adbf7d86c.png)
-
-- Show Alignment Polynomial Fit: Click on ![](https://user-images.githubusercontent.com/28925846/29552113-89fe53bc-8733-11e7-8e37-0b2a6979633a.png) in the widget bar for Poly fit alignment.
-
-![](https://user-images.githubusercontent.com/28925846/29772952-ba8b43d4-8c18-11e7-852d-34db2bf20ac6.png)
+![](https://user-images.githubusercontent.com/28925846/align_viz_deviations.png) 
 
 The above graphs give a clear indication of how aligned/misaligned the peaks are. User may run alignment again with different parameters if required (or with a different algorithm).
 
 ### 8. Peak Detection  
 
-Peak detection algorithm pulls the EICs, detects peaks and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Click on the _Peaks_ icon ![](https://user-images.githubusercontent.com/28925846/29552508-527c771e-8735-11e7-93a9-1b37029eb072.png) on the top to open the settings dialog.
+Peak detection algorithm pulls the EICs, detects peaks and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Click on the _Peaks_ icon ![](https://user-images.githubusercontent.com/28925846/peaks_option_mainmenu.png) on the top to open the settings dialog.
 
-There are 3 tabs for setting Peak Detection parameters:
+There are 2 tabs for setting Peak Detection parameters:
 
 #### Feature Detection Selection
-![](https://user-images.githubusercontent.com/28925846/29773647-f8a92dea-8c1b-11e7-8bab-65733fa07fd4.png "Feature Detection Selection")  
+![](https://user-images.githubusercontent.com/28925846//peaks_detection_algos.png "Feature Detection Selection")  
 
 First panel has the following parameters:
 
-**Automated Feature Detection**- This is one of the two strategies for finding peaks. Automated search creates thousands of mass slices across the whole m/z and retention time space to find all peaks present in the sample. This strategy is used when looking for new/unknown metabolites in the samples.
+**Automated Feature Detection**- This is one of the two strategies for finding peaks. Automated search creates thousands of mass slices across the whole m/z and retention time space to find all peaks present in the sample. This strategy is used when looking for new/unknown metabolites in the samples. This method is also called Discovery Metabolomics or Untargeted Metabolomics and this can be performed at both MS and MS/MS levels.
 
-- Mass Domain Resolution- This value defines the m/z range of every mass slice in parts per million
-- Time Domain Resolution- This value defines the scan range (or retention time range) of every mass slice
-- Limit Mass Range- User can limit the automated search to a range of m/z according to their requirements
-- Limit Time Range- User can limit the automated search to a retention time range according to their requirements
+- Mass Domain Resolution- This value defines the m/z range of every mass slice in parts per million.
+- Time Domain Resolution- This value defines the scan range (or retention time range) of every mass slice.
+- Limit Mass Range- User can limit the automated search to a range of m/z according to their requirements.
+- Limit Time Range- User can limit the automated search to a retention time range according to their requirements.
+- Identify using database- This feature allows user to select the database (uploaded from Library manager) to match features detected with the metabolites present in the database based on their m/z information. In case, user wants to detect only features, let the option be set to 'None'.
+- Match Retention Time (+/-)- In case the user opts to use the compound database and, the database contains RT information, this option can be used to match peak groups based on the RT information.
 
-**Compound Database Search**- Database search is used to search for compounds listed in the reference file using their m/z information. For better accuracy, retention time information can also be used for the search. 
+**Compound Database Search**- Database search is used to search for compounds listed in the reference file using their m/z information. For better accuracy, retention time information can also be used for the search. This algorithm is selected for Targeted experiments like MRM/SRM and Labeled experiments. 
 
-- Select database- Select a desired reference file for the search from the drop-down list
-- EIC Extraction Window- Provide a ppm buffer range to all compound masses. A larger window is useful for processing low resolution data. The window should be smaller for high resolution data to reduce noise.
-- Match Retention time- Enable/disable use of retention time information along with m/z to perform database search. Compounds can have different retention times in every experiment, therefore this option should only be checked if the reference file is specific to the experiment and the sampled used. Enter the time buffer in the accompanying box.
-- Limit Number of Reported Groups Per Compound- Multiple groups can be annotated as the same compound, especially when retention time is not taken into consideration for the search. User can set the value to only report X best groups according to their rank. The group rank formula will be discussed later in the tutorial.
+- Select database- Select a desired reference file for the search from the drop-down list.
+- EIC Extraction Window (+/-)- Provide a ppm buffer range to all compound masses. A larger window is useful for processing low resolution data. The window should be smaller for high resolution data to reduce noise.
+- Match Retention time (+/-)- This option is in the form of a checkbox. User can enable/disable use of retention time information along with m/z to perform database search. Compounds can have different retention times in every experiment, therefore this option should only be checked if the reference file is specific to the experiment and the sampled used. Enter the time buffer in the accompanying box.
+- Match Retention Time (+/-)- This option is to select the number of best groups that fall within the range of 'Match Retention Time' option above.
+- Detect Adducts within- This can be checked/unchecked if adduct informaton is needed by the user. User will have to enter the time range and percentage correlation of adducts to be detected with respect to the Parent ion.
 
-**Match Fragmentation**- This panel is activated for MS/MS data
+**Match Fragmentation**- This panel is activated for MS/MS data. This can be used in combination with either Automated Feature Detecton or Compound Database Search algorithm. For this purpose, the database to be used should be of .mgf/.msp format, which contains the spectral information of each compound present in the database.
 
-**Report Isotopic Peaks**- Check this box to find and report isotopic peaks for labelled data.
+- Fragment Mass tolerance- This option is required to set the fragment mass tolerance required to perform feature detection or compound database search. Higher the ppm value, lesser will be the quality of data acquired. It works on the same ideology as that of a Mass-spec experiment.
+- Match atleast X-peaks- 
+- Scoring algorithm- 
+- Minimum Score- 
+- Exclude unfragmented groups- This option can be enabled/disabled by the user, if unfragmented groups have to be detected or not.  
 
-To perform peak detection with reference, check the box next to _Compound Database Search_ and choose the appropriate database. The _EIC Extraction Window_ should be set according to the instrument's resolving power. Select the _Match Retention Time_ option if you wish to search for compounds using both the m/z ratio and rt value given in the database. In case of a generic database, searching by retention time is not recommended.   
+The _EIC Extraction Window_ should be set according to the instrument's resolving power. Select the _Match Retention Time_ option if you wish to search for compounds using both the m/z ratio and rt value given in the database. In case of a generic database, searching by retention time is not recommended.   
 
 #### Group Filtering  
-![](https://user-images.githubusercontent.com/28925846/29773646-f89a8786-8c1b-11e7-9347-5dd7ff0ef7bf.png "Group Filtering")
+![](https://user-images.githubusercontent.com/28925846/peak_detection_group_filtering.png "Group Filtering")
 
 After grouping is done, groups that do not fulfill the criteria shown above are filtered out.
 
@@ -299,15 +315,17 @@ After grouping is done, groups that do not fulfill the criteria shown above are 
 
 - Minimum Peak Width- Peak width is equal to the number of scans that a peak is spread over. Groups with no peak widths above this threshold are filtered out. Spurious signals can be filtered out using this option.
 
+- Minimum Good Peak/Group- 
+
 - Peak Classifier Model File- This is the default model that is used by the machine learning algorithm for classifying peaks according to their quality.
 
 Change the settings according to the data and click on _Find Peaks_ to run peak detection. For beginners, performing peak detection with default values at first is recommended. User may then adjust the settings depending on their results.
 
 #### Peak Table
 
-![](https://user-images.githubusercontent.com/28925846/29775112-8ff05c46-8c21-11e7-8132-15588a3829c3.png "Peak Table")
+![](https://user-images.githubusercontent.com/28925846/peak_table.png "Peak Table")
 
-Groups information obtained after Peak Detection is stored and displayed in the form of a Peak table with a row representing a group and its corresponding features in columns. User can show/hide the peak table by clicking on ![](https://user-images.githubusercontent.com/28925846/29773645-f87137d2-8c1b-11e7-9435-108f4cfa6cd7.png) on the widget bar.
+Groups information obtained after Peak Detection is stored and displayed in the form of a Peak table with a row representing a group and its corresponding features in columns. User can show/hide the peak table by clicking on ![](https://user-images.githubusercontent.com/28925846/show_peak_table.png) on the widget bar.
 
 **Peak Table Features**
 Following are the different features/columns in a peak table:
@@ -318,40 +336,56 @@ Following are the different features/columns in a peak table:
 - _Expected m/z_- is the m/z value provided in the reference file for the compound represented by the group. This field is populated only in case of Database search.
 - _rt_- is the median RT of the group.
 - _rt delta_- is the difference between expected RT from the reference file and the observed RT. This field is set to -1 in case of Automated Search.
-- _#peaks_- is the number of peaks in the group.
-- _#good_- is the number of good peaks in a group. A good peak is defined as one with its quality score above the defined threshold in Peak Detection dialog.
-- _Max Width_- is the maximum peak width in a group. Peak width is defined as the number of scans over which a peak is spread.
-- _Max AreaTop_- is the maximum peak AreaTop intensity in a group. AreaTop is one of the quantitation types used to represent peak intensity in El-MAVEN. Read more about the different quantitation types [here](). 
-- _Max S/N_- is the maximum peak signal/noise ratio in a group.
-- _Max Quality_- is the maximum peak quality score in a group.
+- _#peaks_- This is the number of peaks in the group.
+- _#good_- This is the number of good peaks in a group. A good peak is defined as one with its quality score above the defined threshold in Peak Detection dialog.
+- _Max Width_- This is the maximum peak width in a group. Peak width is defined as the number of scans over which a peak is spread.
+- _Max AreaTop_- This is the maximum peak AreaTop intensity in a group. AreaTop is one of the quantitation types used to represent peak intensity in El-MAVEN. Read more about the different quantitation types [here](). 
+- _Max S/N_- This is the maximum peak signal/noise ratio in a group.
+- _Max Quality_- This is the maximum peak quality score in a group.
+- _MS2 Score_- This is the score for MS2 features detected. this ranges form 0-1, with 0 being the least and 1 being the best score of a feature.
+- _#MS2 Events_- 
 - _Rank_- is the group rank. The formula and parameters involved have been explained [here]().
 
 **Peak table Menu Bar**
-![](https://user-images.githubusercontent.com/28925846/29775111-8fd4a1ae-8c21-11e7-9290-6a96a5655b8d.png)
+![](https://user-images.githubusercontent.com/28925846/peak_table_widget.png)
 
 Multiple groups can be annotated as the same compound especially when retention time information is not used during Database search. The peak table provides options for filtering, comparing or exporting data from the table. Following are the different menu options available in the peak table:
 
-- ![](https://user-images.githubusercontent.com/28925846/29773641-f86b52d6-8c1b-11e7-963c-270cba56b802.png) - This is the 'Switch between group and peak views' button. Switching to Peak view displays only Peak information. This includes group number, group ID, Expected m/z, Observed m/z, rt and intensity of all peaks in the group with sample names as the respective column headers. Peak intensity cells are colored based on their relative values in a group. Highest intensity value has the lightest color and vice-versa.
-![](https://user-images.githubusercontent.com/28925846/29775258-1a42b114-8c22-11e7-9952-ed6f69f089d3.png)
+- ![](https://user-images.githubusercontent.com/28925846/switch_group_peak.png) - This is the 'Switch between group and peak views' button. Switching to Peak view displays only Peak information. This includes group number, group ID, Expected m/z, Observed m/z, rt and intensity of all peaks in the group with sample names as the respective column headers. Peak intensity cells are colored based on their relative values in a group. Highest intensity value has the lightest color and vice-versa.
+![](https://user-images.githubusercontent.com/28925846/switch_group_peak2.png)
 
-- ![](https://user-images.githubusercontent.com/28925846/29773640-f86b261c-8c1b-11e7-95ae-6d03796a2094.png "Mark Group as Good") - 'Mark Group as Good' is used to manually curate selected peaks as 'good'. User can also press 'G' on their keyboard for the same. Manual curation has been described [here]().
-![](https://user-images.githubusercontent.com/28925846/29877213-9e839c7c-8dbc-11e7-90fd-7f6f24629734.png)
+- ![](https://user-images.githubusercontent.com/28925846/good_group.png "Mark Group as Good") - 'Mark Group as Good' is used to manually curate selected peaks as 'good'. User can also press 'G' on their keyboard for the same. Manual curation has been described [here]().
+![](https://user-images.githubusercontent.com/28925846/good_group2.png)
 
-- ![](https://user-images.githubusercontent.com/28925846/29773644-f86cd37c-8c1b-11e7-85e9-41809b405f77.png "Mark Group as Bad") - 'Mark Group as Bad' is used to manually reject peaks by marking them as 'bad'. User can also press 'B' on their keyboard for the same. Manual curation has been described [here](). 
-![](https://user-images.githubusercontent.com/28925846/29877301-d7033904-8dbc-11e7-9c1d-e20ed92b2662.png)
+- ![](https://user-images.githubusercontent.com/28925846/bad_group.png "Mark Group as Bad") - 'Mark Group as Bad' is used to manually reject peaks by marking them as 'bad'. User can also press 'B' on their keyboard for the same. Manual curation has been described [here](). 
+![](https://user-images.githubusercontent.com/28925846/bad_group2.png)
 
-- ![](https://user-images.githubusercontent.com/28925846/29773642-f86b8008-8c1b-11e7-92c8-311cf5dc8be5.png "Train Neural Net") - 'Train Neural Net' is used to retrain the neural net algorithm to recognize good/bad peaks. User manually curates 100 peaks to train the algorithm.
-- ![](https://user-images.githubusercontent.com/28925846/29773639-f83cfada-8c1b-11e7-8d61-06de71daaf42.png "Delete Group") - 'Delete Group' deletes the selected group(s) from the peak table. 
-- ![](https://user-images.githubusercontent.com/28925846/29773638-f810ad18-8c1b-11e7-8c48-7b028249b36d.png "Scatter Plot") - 'Show Scatter Plot' opens the Scatter plot widget used to compare different cohorts via Scatter plot and Volcano plot.
+- ![](https://user-images.githubusercontent.com/28925846/unmark.png "Unmark") - 'Unmark selected group from Good/Bad' is used to manually unmark any selected peak/group as 'Good' or 'Bad'. User can reverse the Good/Bad peak selection as shown in the picture below. 
+![](https://user-images.githubusercontent.com/28925846/unmark_2.png)
 
-The remaining are export options and will be detailed in the [Export](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#export-options) section.
+- ![](https://user-images.githubusercontent.com/28925846/remove_peak_table.png "Delete group") - 'Delete Group' is used to manually remove a peak group completely from the list. If the user finds a peak group that is not needed for further analysis and/or is not needed, this option can be used to delete that peak group. This is not reversible.
 
-#### Statistics Module  
+- ![](https://user-images.githubusercontent.com/28925846/peak_editor.png "Peak Editor") - 'Peak Editor' is a striking feature added in this version. User can manually edit the peak areas of individual samples, which results in re-calculation of peak area leading to an updated the peak-table. 
+The automated peak detection performed sometimes does not cover the complete peak as it performs peak detection with universally set parameters, as shown below. User can see the peak RT covered to calculate the area, by looking at the red-line located below the EIC of every compound. ![](https://user-images.githubusercontent.com/28925846/pre_peak_editor.png "Pre peak editor")
+For cases like these, peak editor allows user to manually change the coverage of individual peaks. The picture below shows how the function looks like, along with several functionalities that are required to re-calculated the area of the peak groups. A short video on how to perform iterations on Peak Editor can be viewed []here. ![](https://user-images.githubusercontent.com/28925846/peak_editor2.png "Peak Editor Function")
+
+- _Group Baseline Settings_ : This is same same parameter settings in Peak Detection option for Baseline calculation. Details on how to adjust these parameters can be found here.
+- _Editor Settings_ : The editor settings have the following options:
+- 1. Min. RT: This option sets the minimum RT required to perform the manual curation of peaks of individual samples. This can also be done by dragging the left-slider on the graph above.
+- 2. Max. RT: This option sets the maximum RT required to perform the manual curation of peaks of individual samples. This can also be done by dragging the right-slider on the graph above.
+- 3. Y-axis fits highest peak in the group: This can be checked/unchecked by the user, based on the Y axis covered in each peak. To apply the same Y axis for shorter peaks same as the highest peak, user can enable this option.
+-  4. Sync range of all other isotopologues: In case of a Labeled experiment, user can apply the same RT range selected during manual curation to all isotopologues. In case it is not checked, the iterations will only be applicable to the parent ion.For Untargeted experiment this option is not needed.
+
+User can select all samples at once and edit the Max. and Min. RT (applicable universally) or choose to individually edit for individual sample. After performing the necessary changes, click on 'Apply Edits'. This will update the area covered in the peak table for that particular compound. the picture below shows the edited peaks and the recalculated area and other details on the peak table. ![](https://user-images.githubusercontent.com/28925846/peak_editor3.png "Final Result")
+
+- ![](https://user-images.githubusercontent.com/28925846/settings_log2.png "Settings Log")- 'Settings Log' can be used by the user to check the log of settings used to perform the intergration of selected peak-groups. A Settings log look like the picture below. ![](https://user-images.githubusercontent.com/28925846/settings_log2.png)
+
+##### Statistical module
 
 El-MAVEN comes equipped with a statistics module for comparing data across different cohorts. User can set the sample cohorts either by editing the Set column in the Sample space, or upload a meta file with sample and cohort names as detailed above under the "Sample space Menu" section.
 
 The statistics module can be accessed through the Peak Table menu.  
-![image](https://user-images.githubusercontent.com/28925846/38939042-a52afe60-4344-11e8-8a97-a5d828b7a49b.png)
+![image](https://user-images.githubusercontent.com/28925846/scatter_plot2.png)
 
 - _Set1_/_Set2_- Select two cohorts to be compared
 - _Min Log2 Fold Diff_- Fold difference is a measure of how much the intensity of a group changes from one cohort to another. User can set the minimum threshold for this value in log(base 2) format.  
@@ -360,25 +394,25 @@ The statistics module can be accessed through the Peak Table menu.
 - _Set Missing Values_- User can set the default intensity value to be used in case the group is missing from a sample.  
 - _Min. Good Sample_- Groups should have a minimum number of good peaks (based on peak quality score) to be considered for comparison.  
 - _FDR Correction_- False discovery rate is the expected proportion of false positives in a test. There are a number of ways to correct for false positives. ([Read More](http://nebc.nerc.ac.uk/courses/GeneSpring/GS_Mar2006/Multiple%20testing%20corrections.pdf))  
-- _Compare Sets_- Click to get comparison results.  
 
-_Compare Sets_ opens the scatter plot by default  
-![](https://user-images.githubusercontent.com/28925846/39074185-137a9ae0-450e-11e8-845f-160d0df2524d.png)  
-
-- ![image](https://user-images.githubusercontent.com/28925846/39097144-0fe3b718-4676-11e8-88bb-4a932f0482be.png)- Zoom out of the plot.  
-- ![image](https://user-images.githubusercontent.com/28925846/39097160-6cc56490-4676-11e8-9427-baeed4cefa49.png)- Opens the Compare samples dialog again to adjust settings.  
-- ![image](https://user-images.githubusercontent.com/28925846/39097175-8f733a80-4676-11e8-8f55-f5ab3c21f6f0.png)- Scatter Plot- The axes represent the average peak intensity (Peak Height) for sample 1 and 2 respectively. Each bubble is a group. The bubble size represents fold change between the samples. The significance (or p-value) of the fold change is represented by the bubble color. Red and blue signify higher intensity in sample 1 and 2 respectively. Opaqueness of the bubble represents the significance (or inverse of p-value) of the fold change between cohorts.  
-- ![image](https://user-images.githubusercontent.com/28925846/39097866-bc0f8a72-467f-11e8-939b-8e75b3ddc61f.png)- Volcano Plot- The axes represent Fold change and significance of fold change respectively. Red and blue bubbles represent positive and negative fold change.  
-- ![image](https://user-images.githubusercontent.com/28925846/39098175-836f56de-4684-11e8-90cd-9934e26f70bf.png)- Delete- Delete a data point from the graph.  
-- ![image](https://user-images.githubusercontent.com/28925846/39098196-b7ba09b6-4684-11e8-8916-735e17e19422.png)- Scatter Plot Table- A separate Peak table is created with all filtered groups being used for statistical analysis. User can also export these in a CSV or JSON.  
+- ![image](https://user-images.githubusercontent.com/28925846/zoom_out_comparison.png)- Zoom out of the plot.  
+- ![image](https://user-images.githubusercontent.com/28925846/compare_sets.png)- Opens the Compare samples dialog again to adjust settings.  
+- ![image](https://user-images.githubusercontent.com/28925846/scatter_plotpng)- Scatter Plot- The axes represent the average peak intensity (Peak Height) for sample 1 and 2 respectively. Each bubble is a group. The bubble size represents fold change between the samples. The significance (or p-value) of the fold change is represented by the bubble color. Red and blue signify higher intensity in sample 1 and 2 respectively. Opaqueness of the bubble represents the significance (or inverse of p-value) of the fold change between cohorts.  
+- ![image](https://user-images.githubusercontent.com/28925846/volcano_plot.png)- Volcano Plot- The axes represent Fold change and significance of fold change respectively. Red and blue bubbles represent positive and negative fold change.  
+- ![image](https://user-images.githubusercontent.com/28925846/delete_sets.png)- Delete- Delete a data point from the graph.  
+- ![image](https://user-images.githubusercontent.com/28925846/open_comparison_result.png)- Scatter Plot Table- A separate Peak table is created with all filtered groups being used for statistical analysis. User can also export these in a CSV or JSON.  
 
 #### Export options
 
-User can either save the state of the project or export only relevant data from the peak table. These are the different export options available in El-MAVEN:
+- ![](https://user-images.githubusercontent.com/28925846/cluster_groups.png "Cluster Groups")- 'cluster Groups' option  ![](https://user-images.githubusercontent.com/28925846/cluster_groups2.png)
 
-![](https://user-images.githubusercontent.com/28925846/29774399-edf408fe-8c1e-11e7-90d8-07640c60f734.png)
-- _Save Project As_- This option is available in the File menu. It saves all peak tables and current settings in a .mzroll file. On loading the .mzroll file, all sample files are uploaded and the peak tables and EIC are available. If the user wishes to save only certain Peak Tables, they can click ![](https://user-images.githubusercontent.com/28925846/29774397-edf1f3de-8c1e-11e7-8f93-0e4313656c93.png) on top of the Peak table(s). This will only store that specific peak table instead of all.
-- _Generate PDF Report_- This option is available on top of the Peak Table ![](https://user-images.githubusercontent.com/28925846/29774398-edf2ece4-8c1e-11e7-9d12-663fd692c925.png). It saves all EICs with their corresponding bar plots in a PDF file.
-- _Export Groups to SpreadSheet(.csv)_- This option is available on top of the Peak Table ![](https://user-images.githubusercontent.com/28925846/29774400-edf6a348-8c1e-11e7-9afd-993c0c5cffdc.png). You can choose to export the whole table or a subset of the data. There are 4 possible selections- export only selected groups, export all groups, export only good groups or export only bad groups. The data is stored in a comma separated file.
-![](https://user-images.githubusercontent.com/28925846/29774396-edf1b3a6-8c1e-11e7-84d6-a4b286557bf9.png)
-- _Export EICs to Json'_- This option is available on top of the Peak Table ![](https://user-images.githubusercontent.com/28925846/29774395-edf0fd1c-8c1e-11e7-8669-70ad1d08ccb7.png). It exports all EICs to a Json file. 
+- ![](https://user-images.githubusercontent.com/28925846/export_pdf.png "PDF")- 'Export PDF' option enables user to export selected or all peak groups from the peak table containing their EICs, adduct, intensity and m/z information into a PDF report as shown below. ![](https://user-images.githubusercontent.com/28925846/pdf2.png)
+
+- ![](https://user-images.githubusercontent.com/28925846/csv1.png "PDF")- 'Export csv' option enables user to export peak groups from the peak table in Group Summary (CSV format) or Peak-detailed Format (CSV Format). User can filter out metabolites based on the following options available while exporting, as shown in the picture below. These files can readily be used as input files for a wide- range of Polly Metabolomics workflows and Apps ![](https://user-images.githubusercontent.com/28925846/csv_options.png)
+
+- ![](https://user-images.githubusercontent.com/28925846/export_json.png "JSON")- 'Export EICs to JSON' option enables user to export all the EICs to .json format.
+
+- ![](https://user-images.githubusercontent.com/28925846/export_spectral_format.png "MSP")- 'Export table as spectral library' option enables user to export all the peak table to .msp format containing spectral information. This case is used when the data contains MS2 information.
+
+After all the above iterations are performed, user can either save the state of the project or export only relevant data from the peak table. 
+- _Save Project As_- This option is available in the File menu. It saves all peak tables and current settings in a emDB Project file. ![](https://user-images.githubusercontent.com/28925846/save_project_as.png)
