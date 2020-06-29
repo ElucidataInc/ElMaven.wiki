@@ -31,77 +31,49 @@ msConvert supports the following formats:
 - .d Agilent
 - .wiff format ABSciex
 
-The settings used for msConvert as a GUI tool are captured in the following screenshots:
-![](https://user-images.githubusercontent.com/31105033/29806555-76a41a08-8c7f-11e7-8801-24a47a992118.png)
+The settings used for msConvert as a GUI tool are captured in the following picture:
+![](https://user-images.githubusercontent.com/31105033/MSConvertGUI.png)
 
-NOTE: Zlib compression is enabled by default in msConvert. ElMAVEN in its current form does not support Zlib compression. It is important to uncheck "Use Zlib compression" box.
-
-**Output**
-
-msConvert can convert to an array of different formats but ElMaven primarily uses .mzXML and .mzML formats.
+NOTE: Zlib compression is enabled by default in msConvert. ElMAVEN now supports Zlib compression.
 
 ### Launch ElMaven
 
 Once sample files are ready for processing, launch ElMaven.
-![](https://user-images.githubusercontent.com/31105033/29807145-1c7de60a-8c82-11e7-86c1-f53d8c6f308c.JPG)
+![](https://user-images.githubusercontent.com/31105033/El-MAVENUI-new.JPG)
 
 ### Adjust Global Settings
 
-Global Settings can be changed from the _Options_ dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png). There are 9 tabs in the dialog. Each of these tabs has parameters related to a different module in ElMaven. For example, a tab for Instrumentation details, a tab for file import settings, et cetera.
-![](https://user-images.githubusercontent.com/31105033/29807196-5be60dd6-8c82-11e7-8280-dd0071ddc5e8.JPG)
+Global Settings can be changed from the _Options_ dialog ![](https://user-images.githubusercontent.com/28925846/options_thumbnail.png). There are 9 tabs in the dialog. Each of these tabs has parameters related to a different module in ElMaven.
+![](https://user-images.githubusercontent.com/31105033/file_import.png)
 
-To know more about the functionality of different tabs and their settings, user can see the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#2-global-settings). Please be sure to set the desired settings before processing an input file.
+To know more about the functionality of different tabs and their settings, go to [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#2-global-settings). Please be sure to set the desired settings before processing an input file.
 
 ### Load Samples
 
-User can go to File in the Menu, click on _Load Samples|Projects|Peaks_ option in the File menu. Then navigate to the folder containing the sample data, select all .mzXML or .mzml files and click Open. A loading bar displays the progress at the bottom.
-![](https://user-images.githubusercontent.com/31105033/29779454-3b31519c-8c30-11e7-9a5f-4f2c35380c4a.JPG)
-
-When the samples have loaded, user should see a sample panel on the left side. If it is not displayed automatically, click on the Show Samples Widget button on the toolbar. ElMaven automatically assigns a color to every sample. User can select/deselect any sample by clicking the checkbox on the left of the sample name.
-![](https://user-images.githubusercontent.com/31105033/29779455-3b3d85c0-8c30-11e7-89ef-027a7b36bf32.png)
+Load sample files by clicking on Open ![](https://user-images.githubusercontent.com/31105033/open_icon.png). Navigate to the folder containing the sample files in .mzXML or .mzml files and click Open. A loading bar displays the uploading progress at the bottom.
+![](https://user-images.githubusercontent.com/31105033/load_samples.png)
+When the samples have loaded, user should see a sample panel on the left side. If it is not displayed automatically, click on the Show Samples Widget ![](https://user-images.githubusercontent.com/31105033/show_samples_widget.png) option on the toolbar. El-Maven automatically assigns a color to every sample. User can select/deselect any sample by clicking the checkbox on the left of the sample name.
+![](https://user-images.githubusercontent.com/31105033/AfterUploadingSamples.png)
+User can select sample files and mark them as blanks by using the 'Set As a Blank Sample' ![](https://user-images.githubusercontent.com/31105033/set_blank_sample.png) option located in the sample space menu. Clicking the button again will reverse the task. Otherwise, before uploading the samples, user can rename the blank samples as 'blan' or 'blank'. After uploading, these will be color-coded as black.
 
 ### Load Compound Database
 
-User can click on _Compounds_ option in the leftmost menu, navigate to the folder containing the standard database file, select the appropriate .csv file and click _Open_.
-![](https://user-images.githubusercontent.com/31105033/29807262-b271e616-8c82-11e7-9136-43020c18a2fa.JPG)
+Users can import their custom database (CSV format) by importing it from local folder using  Library Manager or use the in-house databases provided in the compound space dropdown namely: KNOWNS and SRM2. The former is used for any LCMS data and the latter can be used for SRM experiments. If the user uploads custom database and the compound database uploaded is shifted to another folder, the status of this database in Library Manager changes to 'Missing'. In this case, the user should re-import the database from the new folder. The figure below shows the Library Manager.
+![](https://user-images.githubusercontent.com/31105033/lib_manager_import.png)
 
-This is a sample Compound Database:
-![](https://user-images.githubusercontent.com/31105033/29910126-4dbadbd6-8e46-11e7-9435-6ddeb696516d.PNG)
-It lists all metabolite names, chemical formula, HMDB ID, and the class/category of compounds they belong to (if known).
+A sample compound database looks the figure below. The mandatory spaces to be filled include compound name and either mass or formula. Rest all is optional. In case both mass and formula are provided by the user, formula will be used to calculate the m/z.
+![](https://user-images.githubusercontent.com/31105033/compound_db.png)
 
-### Mark Blank Samples
+### Alignment ![](https://user-images.githubusercontent.com/31105033/align_1.png)
 
-The user can mark the blanks by selecting the blank samples from the list on screen, and clicking on the _Set as a Blank Sample_ icon ![](https://user-images.githubusercontent.com/28925846/29875383-8020ef3c-8db7-11e7-8b15-5dc275ead6c6.png) in Samples menu.
-![](https://user-images.githubusercontent.com/31105033/29875739-667383f6-8d8a-11e7-9dc7-763864e629eb.png)
+Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak RTs in every sample to correct for this drift and brings the peaks closer to median RT of the group. In case, user finds the need to align some peak groups deviated from their RTs, they can set it right by selecting one of the two algorithms used to align the peak groups. A detailed information on how each peak-alignment algorithm works can be found [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#2-Alignment). The pictures below show EIC of UTP before and after alignment, respectively. Post-alignment the peaks in the group should appear closer to the median RT of the group.
 
-Multiple blanks can be marked together. The blanks will appear black as shown in the image below:
-![](https://user-images.githubusercontent.com/31105033/29875534-dadc4bc0-8d89-11e7-83b0-c02e2dbb5a74.JPG)
+![](https://user-images.githubusercontent.com/31105033/PeaksBeforeAlign.png)
+![](https://user-images.githubusercontent.com/31105033/AfterAlignment.png)
 
+- _Alignment visualization_: Details on alignment visualization and its usage can be found [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#2-Alignment).
 
-### Alignment
-
-Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak Rts in every sample to correct for this drift and brings the peaks closer to median Rt of the group.
-
-![](https://user-images.githubusercontent.com/31105033/29965245-892e5e74-8f2a-11e7-888c-5f2e1ebe5de0.PNG)
-
-In the above image, EIC for a UTP group is displayed. If the samples were aligned, all peaks would lie at the same RT. Since this is not the case the samples need to be aligned.
-
-_Alignment visualization_ ![](https://user-images.githubusercontent.com/28925846/29519321-9d41d366-869a-11e7-8b66-858af8c2a42a.png) can be used to judge the extent of deviation from median RT.
-![](https://user-images.githubusercontent.com/31105033/29817378-4ab73876-8ca7-11e7-9ccc-51cddf7675d9.JPG)
-
-In the above visualization, each box represents a peak from the selected group at its current RT. Samples are said to be perfectly aligned when all peak boxes lie on the same vertical axis. The peaks are considerably scattered in the above image and therefore the samples should be aligned for better grouping of peaks. 
-
-**Perform Alignment**
-
-Alignment settings can be adjusted using the Align button ![](https://user-images.githubusercontent.com/28925846/29511344-9741e6cc-867c-11e7-8c85-e8a4cee544f6.png). This example was aligned with _Loess fit_ algorithm with default parameters.
-![](https://user-images.githubusercontent.com/31105033/29779459-3b64d6fc-8c30-11e7-86d8-41892a011795.png)
-
-Post-alignment the peaks in the group should appear closer to the median Rt of the group.
-![](https://user-images.githubusercontent.com/31105033/29779462-3b772a64-8c30-11e7-9113-a7682f42d9b2.png)
-
-![](https://user-images.githubusercontent.com/31105033/29817379-4ab90a70-8ca7-11e7-987c-53990b5e265d.JPG)
-
-Pre-alignment, the peaks were considerably scattered while the aligned peaks lie nearly on the same axis. User can run alignment again with different parameters if required (or with a different algorithm). Further details on Alignment settings are available on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#7-alignment).
+User can run alignment again with different parameters if required (or with a different algorithm). Further details on Alignment settings are available on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#7-alignment).
 
 ### Peak Grouping
 
