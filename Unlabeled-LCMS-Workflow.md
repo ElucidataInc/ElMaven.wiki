@@ -16,6 +16,8 @@ This is a tutorial for processing Unlabeled LC/MS data files through ElMaven.
 - [Guidelines for Peak Picking](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#guidelines-for-peak-picking)
 - [Export options](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#export-options)
 
+Follow the following steps to perform Untargeted MS1 or MS2 analysis.
+
 ### Preprocessing
 
 msConvert is a command-line/ GUI tool that is used to convert between various mass spectroscopy data formats, developed and maintained by proteoWizard. Raw data files obtained from mass spectrometers need to be converted to certain acceptable formats before processing in ElMaven.
