@@ -16,7 +16,7 @@ This is a tutorial for processing Unlabeled LC/MS data files through ElMaven.
 - [Guidelines for Peak Picking](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#guidelines-for-peak-picking)
 - [Export options](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#export-options)
 
-Follow the following steps to perform Untargeted MS1 or MS2 analysis.
+Follow the below mentioned steps to perform Untargeted MS1/MS2 analysis.
 
 ### Preprocessing
 
@@ -41,7 +41,7 @@ NOTE: Zlib compression is enabled by default in msConvert. ElMAVEN now supports 
 ### Launch ElMaven
 
 Once sample files are ready for processing, launch ElMaven.
-![](https://user-images.githubusercontent.com/31105033/El-MAVENUI-new.JPG)
+![](https://user-images.githubusercontent.com/31105033/El-MAVENUI-new.png)
 
 ### Adjust Global Settings
 
@@ -79,20 +79,9 @@ User can run alignment again with different parameters if required (or with a di
 
 ### Peak Grouping
 
-Peak grouping is an integral part of the ElMaven workflow that categorizes all detected peaks into groups on the basis of certain user-controlled parameters. A group score is calculated for every peak during the process. The formula for this score takes into account the difference in Rt and intensities between peaks (smaller difference leads to a better score) and any existing overlap between them (higher extent of overlap leads to better score). All three parameters have certain weights attached to them that can be controlled by the user. The formula for the score is shown in the image. More details on it can be found on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI).
+Go to Options dialog and select Peak Grouping tab. In case the data contains noise and user wants to change the baseline by avoiding this noise, these parameters can be set according to the user. More details on it can be found on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI).
 
-![](https://user-images.githubusercontent.com/21240516/28222428-181bd7ea-68e5-11e7-875a-e77318a978c0.png)
-![](https://user-images.githubusercontent.com/21240516/28222406-0183c6d2-68e5-11e7-8e29-514f434491f4.png)
-
-The above image shows two groups in the EIC window. The highlighted (solid circles) peaks belong to group A, the peaks to its left with empty circles belong to another group B. The short peaks in group A that are close to the baseline and peaks in group B come from the same samples. Additionally, the high intensity peaks of group A have a similar peak shape to group B peaks. These peaks might have been wrongly classified into separate groups because of the difference in Rt range of the two sets of peaks. The weights attached to difference in Rt and intensities, and extent of overlap can be adjusted for better grouping.
-
-Grouping parameters can be changed from the Options dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png)
-
-![](https://user-images.githubusercontent.com/21240516/28223059-845df24c-68e7-11e7-936d-93aa680fa9e0.png)
-![](https://user-images.githubusercontent.com/31105033/30319855-a30fd906-97ce-11e7-98b9-903841e13b63.png)
-Giving less priority to difference in RTs and intensities results in the two groups being merged into a single group while the peaks that lay close to the baseline are no longer classified as valid peaks.
-
-### Baseline
+### Baseline Smoothing
 
 When measuring a number of peaks, it is often more effective to subtract an estimated baseline from the data. This baseline should be set where ideally no peaks occur. Although sometimes the program sets a particular baseline such that one or more peaks occur below that baseline value. In the following image, the dashed line represents each baseline:
 ![](https://user-images.githubusercontent.com/31105033/29868874-4e8121fe-8d9e-11e7-90fa-c8ba833c09bf.JPG)
