@@ -1,4 +1,4 @@
-This is a tutorial for processing Labeled LC/MS data files through ElMaven.
+This is a tutorial for processing Labeled LC-MS and LC-MS/MSdata files through El-MAVEN.
 
 #### Content
 
@@ -19,7 +19,7 @@ This is a tutorial for processing Labeled LC/MS data files through ElMaven.
 
 ### Preprocessing
 
-msConvert is a command-line/ GUI tool that is used to convert between various mass spectroscopy data formats, developed and maintained by proteoWizard. Raw data files obtained from mass spectrometers need to be converted to certain acceptable formats before processing in ElMaven.
+msConvert is a command-line/GUI tool that is used to convert between various mass spectroscopy data formats, developed and maintained by ProteoWizard. Raw data files obtained from mass spectrometers need to be converted to certain acceptable formats before processing in El-MAVEN.
 
 **Input**
 
@@ -33,20 +33,16 @@ msConvert supports the following formats:
 - .wiff format ABSciex
 
 The settings used for msConvert as a GUI tool are captured in the following screenshots:
-![](https://user-images.githubusercontent.com/31105033/29806555-76a41a08-8c7f-11e7-8801-24a47a992118.png)
+![](https://user-images.githubusercontent.com/31105033/MSConvertGUI.png)
 
-NOTE: Zlib compression is enabled by default in msConvert. ElMAVEN in its current form does not support Zlib compression. It is important to uncheck "Use Zlib compression" box.
+NOTE: Zlib compression is enabled by default in msConvert. ElMAVEN now supports Zlib compression. 
 
-**Output**
+- Output: msConvert can convert to an array of different formats but El-MAVEN primarily uses .mzXML and .mzML formats.
 
-msConvert can convert to an array of different formats but ElMaven primarily uses .mzXML and .mzML formats.
+### Launch El-MAVEN
 
-
-### Launch ElMaven
-
-Once sample files are ready for processing, launch ElMaven.
-![](https://user-images.githubusercontent.com/31105033/29807145-1c7de60a-8c82-11e7-86c1-f53d8c6f308c.JPG)
-
+Once sample files are ready for processing, launch El-MAVEN.
+![](https://user-images.githubusercontent.com/31105033/El-MAVENUI-new.png)
 
 ### Adjust Global Settings
 
