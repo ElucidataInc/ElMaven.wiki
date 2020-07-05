@@ -1,4 +1,4 @@
-This is a tutorial for processing Unlabeled LC/MS data files through ElMaven.
+This is a tutorial for performing Untargeted LC-MS and LC-MS/MS analysis through El-MAVEN.
 
 ### Content
 
@@ -16,7 +16,7 @@ This is a tutorial for processing Unlabeled LC/MS data files through ElMaven.
 - [Guidelines for Peak Picking](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#guidelines-for-peak-picking)
 - [Export options](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#export-options)
 
-Follow the below mentioned steps to perform Untargeted MS1/MS2 analysis.
+Follow the below mentioned steps to perform Untargeted MS and MS/MS analysis.
 
 ### Preprocessing
 
