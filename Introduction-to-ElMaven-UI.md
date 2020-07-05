@@ -68,7 +68,7 @@ c) Moving Average- This algorithm takes the simple average of all points over ti
 **Baseline Calculation**
 - _Drop top x% intensities from chromatogram_- The baseline for every peak can be set by the user. Baseline is obtained once x% of the highest intensities in a peak are removed from consideration. Baseline should be set high when there is more noise in the data.
 
-- _Baseline Smoothing_- User can adjust number of scans used for fitting in the smoothing algorithm here.
+- _Baseline Smoothing_- When measuring a number of peaks, it is often more effective to subtract an estimated baseline from the data. This baseline should be set where ideally no peaks occur. Although sometimes the program sets a particular baseline such that one or more peaks occur below that baseline value. User can adjust number of scans used for fitting in the smoothing algorithm here. 
 
 #### Peak Filtering
 ![](https://user-images.githubusercontent.com/28925846/peak_filtering.png "Peak Filtering")
@@ -177,7 +177,7 @@ A compound database file contains list of metabolites and their properties that 
 An Extracted Ion Chromatogram  is a graph of Intensity vs. RT for a certain m/z range. EIC window displays the EIC for every compound selected or m/z range provided. The compound name and/or the m/z range is displayed at the top. Following are the different toolbar options available on top of the EIC window:
 
 - ![](https://user-images.githubusercontent.com/28925846/zoom_out.png) Zoom out - The EIC is by default zoomed-in to display the region near the expected RT of a group. This button will zoom out and display the whole RT range for the selected m/z range. User can zoom into a region by right-dragging the mouse over it. Left-dragging will zoom-out.
-- ![](https://user-images.githubusercontent.com/28925846/bookmark_table.png) Bookmark Group - On clicking this option, user can bookmark a peak group while performing manual curation. When a peak group is bookmarked, a red line appears on the X-axis (RT) showing RT range considered to calculate the area. This can also be done by Shift+Drag on the peak. A bookmark table is auto-generated upon using this option.
+- ![](https://user-images.githubusercontent.com/28925846/bookmark_table.png) Bookmark Group - On clicking this option, user can bookmark a peak group while performing manual curation. When a peak group is bookmarked, a red line appears on the X-axis (RT) showing RT range considered to calculate the area. This can also be done by Shift+Drag on the peak or double-clicking on the peak group of interest. A bookmark table is auto-generated upon using this option.
 - ![](https://user-images.githubusercontent.com/28925846/copy_group_info.png) Copy Group Information to Clipboard - On clicking this option, group information is copied to the clipboard with every row representing a different sample.
 - ![](https://user-images.githubusercontent.com/28925846/history_back.png) History Back - EIC window display history is recorded. Clicking this button will display the previous state of the EIC window.
 - ![](https://user-images.githubusercontent.com/28925846/history_forward.png) History Forward- EIC window display history is recorded. Clicking this button will display the next state of the EIC window if available.
