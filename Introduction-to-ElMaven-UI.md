@@ -21,7 +21,7 @@ Following is the general workflow involved in El-MAVEN:
 
 ### 2. Global Settings
 
-Global Settings can be changed from the Options dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png).
+Global Settings can be changed from the Options dialog ![](https://user-images.githubusercontent.com/28925846/options_thumbnail.png).
 
 #### Instrumentation
 ![](https://user-images.githubusercontent.com/28925846/Instrumentation.png "Instrumentation")
@@ -300,13 +300,13 @@ First panel has the following parameters:
 - Select database- Select a desired reference file for the search from the drop-down list.
 - EIC Extraction Window (+/-)- Provide a ppm buffer range to all compound masses. A larger window is useful for processing low resolution data. The window should be smaller for high resolution data to reduce noise.
 - Match Retention time (+/-)- This option is in the form of a checkbox. User can enable/disable use of retention time information along with m/z to perform database search. Compounds can have different retention times in every experiment, therefore this option should only be checked if the reference file is specific to the experiment and the sampled used. Enter the time buffer in the accompanying box.
-- Match Retention Time (+/-)- This option is to select the number of best groups that fall within the range of 'Match Retention Time' option above.
-- Detect Adducts within- This can be checked/unchecked if adduct informaton is needed by the user. User will have to enter the time range and percentage correlation of adducts to be detected with respect to the Parent ion.
+- Limit number of Reported Groups per Compound- This option is to select the number of best groups that fall within the range of 'Match Retention Time' option above.
+- Detect Adducts within- This can be checked/unchecked if adduct information is needed by the user. User will have to enter the time range and percentage correlation of adducts to be detected with respect to the Parent ion.
 
-**Match Fragmentation**- This panel is activated for MS/MS data. This can be used in combination with either Automated Feature Detecton or Compound Database Search algorithm. For this purpose, the database to be used should be of .mgf/.msp format, which contains the spectral information of each compound present in the database.
+**Match Fragmentation**- This panel is activated for MS/MS data. This can be used in combination with either Automated Feature Detection or Compound Database Search algorithm. For this purpose, the database to be used should be of .mgf/.msp format, which contains the spectral information of each compound present in the database.
 
 - Fragment Mass tolerance- This option is required to set the fragment mass tolerance required to perform feature detection or compound database search. Higher the ppm value, lesser will be the quality of data acquired. It works on the same ideology as that of a Mass-spec experiment.
-- Match atleast X-peaks- 
+- Match atleast X fragments- 
 - Scoring algorithm- 
 - Minimum Score- 
 - Exclude unfragmented groups- This option can be enabled/disabled by the user, if unfragmented groups have to be detected or not.  
