@@ -6,8 +6,8 @@
 * [Introduction to El-MAVEN CLI](https://github.com/ElucidataInc/ElMaven/wiki/El-MAVEN-Command-Line-Interface)
 
 **Tutorials**  
-* [Unlabeled LC-MS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow)
-* [Labeled LC-MS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LCMS-Workflow)
+* [Unlabeled LC-MS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/Untargeted-LC-MS-and-LC-MS-MS-Workflow)
+* [Labeled LC-MS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MS-and-LC-MS-MS-Workflow)
 * [MS/MS (DDA) Workflow](https://github.com/ElucidataInc/ElMaven/wiki/MSMS-(DDA)-workflow)
 * [Labeled LC-MSMS Workflow](https://github.com/ElucidataInc/ElMaven/wiki/Labeled-LC-MSMS-Workflow)
 
