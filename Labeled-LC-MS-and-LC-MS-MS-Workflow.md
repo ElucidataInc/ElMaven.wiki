@@ -33,7 +33,7 @@ msConvert supports the following formats:
 - .wiff format ABSciex
 
 The settings used for msConvert as a GUI tool are captured in the following screenshots:
-![](https://user-images.githubusercontent.com/31105033/MSConvertGUI.png)
+![](https://user-images.githubusercontent.com/images/MSConvertGUI.png)
 
 NOTE: Zlib compression is enabled by default in msConvert. ElMAVEN now supports Zlib compression. 
 
@@ -42,92 +42,51 @@ NOTE: Zlib compression is enabled by default in msConvert. ElMAVEN now supports 
 ### Launch El-MAVEN
 
 Once sample files are ready for processing, launch El-MAVEN.
-![](https://user-images.githubusercontent.com/31105033/El-MAVENUI-new.png)
+![](https://user-images.githubusercontent.com/images/El-MAVENUI-new.png)
 
 ### Adjust Global Settings
 
-Global Settings can be changed from the _Options_ dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png). There are 9 tabs in the dialog. Each of these tabs has parameters related to a different module in ElMaven. For example, 
-a tab for Instrumentation details, a tab for file import settings, et cetera.
-![](https://user-images.githubusercontent.com/31105033/29807196-5be60dd6-8c82-11e7-8280-dd0071ddc5e8.JPG)
-
-The user has an option to set _Ionization_ mode to _Positive, Negative or Neutral_ from the top left part of the screen:
-![](https://user-images.githubusercontent.com/31105033/29995851-c1ff44c0-9010-11e7-9aff-67a66a257a91.png)
-
-The _[m/z]_ option scans the groups to find any specific m/z value and plot its corresponding EIC. The _+/-_ option to its right is to specify the expected mass resolution error in parts per million (ppm).  
-![](https://user-images.githubusercontent.com/31105033/29995850-c1fedb20-9010-11e7-90cf-e3b7ee65b519.png) 
+Global Settings can be changed from the _Options_ dialog ![](https://user-images.githubusercontent.com/images/options_thumbnail.png). There are 9 tabs in the dialog. Each of these tabs has parameters related to a different module in El-MAVEN. 
 
 To know more about the functionality of different tabs and their settings, user can see the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Different-widgets-in-El-Maven-and-their-uses). Please be sure to set the desired settings before processing an input file.
 
 
 ### Load Samples
 
-User can go to File in the Menu, click on _Load Samples|Projects|Peaks_ option in the File menu. Then navigate to the folder containing the sample data, select all .mzXML or .mzml files and click Open. A loading bar displays the progress at the bottom.
-![](https://user-images.githubusercontent.com/31105033/29779454-3b31519c-8c30-11e7-9a5f-4f2c35380c4a.JPG)
-
-When the samples have loaded, user should see a sample panel on the left side. If it is not displayed automatically, click on the _Show Samples Widget_ button ![](https://user-images.githubusercontent.com/28925846/29509592-61a2d91e-8676-11e7-9873-5423566f0dce.png) on the toolbar. ElMaven automatically assigns a color to every sample. User can select/deselect any sample by clicking the checkbox on the left of the sample name.
-![](https://user-images.githubusercontent.com/31105033/29779455-3b3d85c0-8c30-11e7-89ef-027a7b36bf32.png)
-
+Load sample files by clicking on _Open_ ![](https://user-images.githubusercontent.com/images/open_icon.png). Navigate to the folder containing the sample files in .mzXML or .mzml files and click Open. A loading bar displays the uploading progress at the bottom.
+![](https://user-images.githubusercontent.com/images/load_samples.png)
+When the samples have loaded, user should see a sample panel on the left side. If it is not displayed automatically, click on the Show Samples Widget ![](https://user-images.githubusercontent.com/images/show_samples_widget.png) option on the toolbar. El-MAVEN automatically assigns a color to every sample. User can select/deselect any sample by clicking the checkbox on the left of the sample name.
+![](https://user-images.githubusercontent.com/images/AfterUploadingSamples.png)
+User can select sample files and mark them as blanks by using the 'Set As a Blank Sample' ![](https://user-images.githubusercontent.com/images/set_blank_sample.png) option located in the sample space menu. Clicking the button again will reverse the task. Otherwise, before uploading the samples, user can rename the blank samples as 'blan' or 'blank'. After uploading, these will be color-coded as black.
 
 ### Compound Database
 
-User can click on _Compounds_ option in the leftmost menu, navigate to the folder containing the standard database file, select the appropriate .csv or .tab file and click _Open_.
-![](https://user-images.githubusercontent.com/31105033/29807262-b271e616-8c82-11e7-9136-43020c18a2fa.JPG)
+Users can import their custom database (CSV format) by importing it from local folder using  Library Manager or use the in-house databases provided in the compound space dropdown namely: KNOWNS and SRM2. The former is used for any LCMS data and the latter can be used for SRM experiments. If the user uploads custom database and the compound database uploaded is shifted to another folder, the status of this database in Library Manager changes to 'Missing'. In this case, the user should re-import the database from the new folder. The figure below shows the Library Manager.
+![](https://user-images.githubusercontent.com/images/lib_manager_import.png)
 
-This is a sample Compound Database:
-![](https://user-images.githubusercontent.com/31105033/29910126-4dbadbd6-8e46-11e7-9435-6ddeb696516d.PNG)
-It lists all metabolite names, chemical formula, HMDB ID, and the class/category of compounds they belong to (if known).
+A sample compound database looks the figure below. The mandatory spaces to be filled include compound name and either mass or formula. Rest all is optional. In case both mass and formula are provided by the user, formula will be used to calculate the m/z.
+![](https://user-images.githubusercontent.com/images/compound_db.png)
 
-**Marking Blanks**
-
-The user can mark the blanks by selecting the blank samples from the list in sample space, and clicking on the _Mark the Blanks_ icon ![](https://user-images.githubusercontent.com/28925846/29875383-8020ef3c-8db7-11e7-8b15-5dc275ead6c6.png) in Samples menu.
-![](https://user-images.githubusercontent.com/31105033/29875739-667383f6-8d8a-11e7-9dc7-763864e629eb.png)
-
-Multiple blanks can be marked together. The blanks will appear black as shown in the image below:
-![](https://user-images.githubusercontent.com/31105033/29875534-dadc4bc0-8d89-11e7-83b0-c02e2dbb5a74.JPG)
-
+### Isotope settings ![](https://user-images.githubusercontent.com/images/isotopes_setting.png)
+Make sure that the_ Isotopes_ option is enabled/checked for any kind of Labeled analysis, as shown in the figure below.
+![](https://user-images.githubusercontent.com/images/enable_isotope.png)
 
 ### Alignment
 
-Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak Rts in every sample to correct for this drift and brings the peaks closer to median Rt of the group.
+Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak RTs in every sample to correct for this drift and brings the peaks closer to median RT of the group. In case, user finds the need to align some peak groups deviated from their RTs, they can set it right by selecting one of the two algorithms used to align the peak groups. A detailed information on how each peak-alignment algorithm works can be found [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#2-Alignment). The pictures below show EIC of UTP before and after alignment, respectively. Post-alignment the peaks in the group should appear closer to the median RT of the group.
 
-![](https://user-images.githubusercontent.com/31105033/29965245-892e5e74-8f2a-11e7-888c-5f2e1ebe5de0.PNG)
+![](https://user-images.githubusercontent.com/images/PeaksBeforeAlign.png)
+![](https://user-images.githubusercontent.com/images/AfterAlignment.png)
 
-In the above image, EIC for a UTP group is displayed. If the samples were aligned, all peaks would lie at the same RT. Since this is not the case the samples need to be aligned.
+- _Alignment visualization_: Details on alignment visualization and its usage can be found [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#2-Alignment).
 
-_Alignment visualization_ ![](https://user-images.githubusercontent.com/28925846/29519321-9d41d366-869a-11e7-8b66-858af8c2a42a.png) can be used to judge the extent of deviation from median RT.
-![](https://user-images.githubusercontent.com/31105033/29817378-4ab73876-8ca7-11e7-9ccc-51cddf7675d9.JPG)
-
-In the above visualization, each box represents a peak from the selected group at its current RT. Samples are said to be perfectly aligned when all peak boxes lie on the same vertical axis. The peaks are considerably scattered in the above image and therefore the samples should be aligned for better grouping of peaks. 
-
-**Perform Alignment**
-
-Alignment settings can be adjusted using the Align button ![](https://user-images.githubusercontent.com/28925846/29511344-9741e6cc-867c-11e7-8c85-e8a4cee544f6.png). This example was aligned with _Loess fit_ algorithm with default parameters.
-![](https://user-images.githubusercontent.com/31105033/29779459-3b64d6fc-8c30-11e7-86d8-41892a011795.png)
-
-Post-alignment the peaks in the group should appear closer to the median Rt of the group.
-![](https://user-images.githubusercontent.com/31105033/29779462-3b772a64-8c30-11e7-9113-a7682f42d9b2.png)
-
-![](https://user-images.githubusercontent.com/31105033/29817379-4ab90a70-8ca7-11e7-987c-53990b5e265d.JPG)
-
-Pre-alignment, the peaks were considerably scattered while the aligned peaks lie nearly on the same axis. User can run alignment again with different parameters if required (or with a different algorithm). Further details on Alignment settings are available on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#7-alignment).
-
+User can run alignment again with different parameters if required (or with a different algorithm). Further details on Alignment settings are available on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#2-Alignment).
 
 ### Peak Grouping
 
-Peak grouping is an integral part of the ElMaven workflow that categorizes all detected peaks into groups on the basis of certain user-controlled parameters. A group score is calculated for every peak during the process. The formula for this score takes into account the difference in Rt and intensities between peaks (smaller difference leads to a better score) and any existing overlap between them (higher extent of overlap leads to better score). All three parameters have certain weights attached to them that can be controlled by the user. The formula for the score is shown in the image. More details on it can be found on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI).
+### Peak Grouping
 
-![](https://user-images.githubusercontent.com/21240516/28222428-181bd7ea-68e5-11e7-875a-e77318a978c0.png)
-![](https://user-images.githubusercontent.com/21240516/28222406-0183c6d2-68e5-11e7-8e29-514f434491f4.png)
-
-The above image shows two groups in the EIC window. The highlighted (solid circles) peaks belong to group A, the peaks to its left with empty circles belong to another group B. The short peaks in group A that are close to the baseline and peaks in group B come from the same samples. Additionally, the high intensity peaks of group A have a similar peak shape to group B peaks. These peaks might have been wrongly classified into separate groups because of the difference in Rt range of the two sets of peaks. The weights attached to difference in Rt and intensities, and extent of overlap can be adjusted for better grouping.
-
-Grouping parameters can be changed from the Options dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png)
-
-![](https://user-images.githubusercontent.com/21240516/28223059-845df24c-68e7-11e7-936d-93aa680fa9e0.png)
-![](https://user-images.githubusercontent.com/31105033/30319855-a30fd906-97ce-11e7-98b9-903841e13b63.png)
-
-Giving less priority to difference in RTs and intensities results in the two groups being merged into a single group while the peaks that lay close to the baseline are no longer classified as valid peaks.
-
+Go to Options dialog and select Peak Grouping tab. In case the data contains noise and user wants to change the baseline by avoiding this noise, these parameters can be set according to the user. More details on it can be found on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI).
 
 ### Baseline
 
@@ -142,173 +101,86 @@ The baseline correction can be done in the _Peak Detection_ tab by clicking on _
 
 Further details on settings can be accessed [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#peak-detection).
 
+### Manual Peak Settings
 
-### Isotope Detection
+The user has an option to set _Ionization_ mode to _Positive, Negative or Neutral_ from the top left part of the screen. El-MAVEN auto-detects the polarity once the user uploads the raw mzml/mzxml files. The _[m/z]_ option scans the groups to find any specific m/z value and plot its corresponding EIC. The _+/-_option to its right is to specify the expected mass resolution error in parts per million (ppm). 
+![](https://user-images.githubusercontent.com/images/El-MAVENUI-manual_options.png)
 
-**Samples are labeled?**
-The _Peaks_ dialog ![](https://user-images.githubusercontent.com/28925846/29552508-527c771e-8735-11e7-93a9-1b37029eb072.png) can be used to detect labeled peaks along with the unlabeled ones in the Peaks Table.
-![](https://user-images.githubusercontent.com/31105033/29967885-7d866498-8f36-11e7-9424-4ba4a27ffd9c.PNG)
+### Mass Spectra Widget
 
-On opening the _Feature Detection Selection_ tab, the _Report Isotopic Peaks_ box must be checked. Clicking on the _Isotope Detection Options_ gives the following window. Alternately, these settings can also be accessed from the _Options_ dialog.
-![](https://user-images.githubusercontent.com/31105033/29968316-b93262e2-8f38-11e7-9be9-366b2f1b75a1.PNG)
+Mass Spectra Widget ![](https://user-images.githubusercontent.com/images/show_mass_spectra.png) displays each peak, its mass, and intensity for a scan. As the widget shows all detected masses in a scan, the ppm window for the EIC and consequently grouping can be adjusted accordingly. This feature is especially useful for MS/MS data and isotopic detection. 
+![](https://user-images.githubusercontent.com/images/spectra_viz.png)
 
-- _Bookmarks, peak detection, file export_- To select the labeled atoms that should be used in bookmarking, peak detection and export. D2: Deuterium, C13: Labeled carbon, N15: Labeled nitrogen, S34: Labeled sulphur.
+### Isotope settings ![](https://user-images.githubusercontent.com/images/isotopes_setting.png)
 
-- _Isotopic barplot_- To select the labeled atoms that should be displayed in the isotopic barplot. D2: Deuterium, C13: Labeled carbon, N15: Labeled nitrogen, S34: Labeled sulphur.
-
-- _Isotopic widget_- To select the labeled atoms that should be displayed in the isotopic widget. D2: Deuterium, C13: Labeled carbon, N15: Labeled nitrogen, S34: Labeled sulphur.
-
-- _Number of M+n isotopes_- To set the maximum number of labeled atoms per ion in the experiment. 
-
-- _Abundance Threshold_- To set the minimum threshold for isotopic abundance. Isotopic abundance is the ratio of intensity of isotopic peak over the parent peak.
-
-**Filter Isotopic Peaks based on these criteria**
-- _Minimum Isotope-Parent Correlation_- To set the minimum threshold for isotope-parent peak correlation. This correlation is a measure of how often they appear together.
-
-- _Isotope is within [X] scans of parent_- To set the maximum scan difference between isotopic and parent peaks. This is a measure of how closely they appear together on the RT scale. 
-
-- _Maximum % Error to Natural Abundance_- To set the maximum natural abundance error expected. Natural abundance of an isotope is the expected ratio of amount of isotope over the amount of parent molecule in nature. Error is the difference between observed and natural abundance as a fraction of natural abundance.
-
-- _Correct for Natural C13 Isotope Abundance_- The box should be checked to correct for natural C13 abundance.
-
-In the image below, Peak Table 3 has a drop down button with metabolites that shows all labeled isotopologues of that particular metabolite.
-![](https://user-images.githubusercontent.com/31105033/30014680-38dd3c5e-916b-11e7-9988-87e43249fdd5.PNG)
-![](https://user-images.githubusercontent.com/31105033/30014681-38e34374-916b-11e7-9db2-62d6d7dffda5.PNG)
-![](https://user-images.githubusercontent.com/31105033/30014679-38dbfb5a-916b-11e7-9729-a002b5c40f49.PNG)
-
-**Show Isotope Plots**
-
-This icon ![](https://user-images.githubusercontent.com/28925846/29777561-2339944c-8c2a-11e7-93b2-57a3c20e7f8d.png) on top displays the isotope plots for a group. The red colored bar plot for UTP group is shown below. Each bar in the plot represents the relative percentage of different isotopic species for the selected group in a sample.
-![](https://user-images.githubusercontent.com/31105033/29994683-ec601960-8ff2-11e7-8433-f5c709c893aa.PNG)
-
-
-### Mass Spectra
-
-Mass Spectra Widget ![](https://user-images.githubusercontent.com/28925846/29878828-26c4c8c8-8dc1-11e7-8ff6-f0962ce07bb4.png) displays each peak, its mass, and intensity for a scan. As the widget shows all detected masses in a scan, the ppm window for the EIC and consequently grouping can be adjusted accordingly. This feature is especially useful for MS/MS data and isotopic detection. 
-![](https://user-images.githubusercontent.com/28925846/29877841-5dc3e7a8-8dbe-11e7-804c-a897c15fe763.JPG)
-
+This option has to be checked for performing labeled analysis. For more information on adjusting the parameters, click [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#isotope detection)
+![](https://user-images.githubusercontent.com/images/enable_isotope.png)
 
 ### Peak Curation
 
-Generally there are two broad workflows to curate peaks in ElMaven:
+There are multiple ways to curate peaks in El-MAVEN. Users can following these two broad workflows:
 - Manual Peak Curation using Compound DB widget
 - Automated Peak Curation
 
-Although, for labeled data Automatic Peak Curation is not meaningful because it will not curate any labeled groups.
+- **Manual Peak Curation using Compound DB widget**
 
+To use manual curation using the compound DB widget, the user has to iterate over all the compounds from the compound DB selected. Upon selecting a compound, El-MAVEN shows the highest ranked group for that m/z. The user can now choose a group or reject it. There are two ways of doing this.
 
-**Manual Peak Curation using Compound DB widget**
+1. In the first workflow, the user needs to double-click or Shift_Drag on the peak group of interest after selecting the manual integration icon from the EIC widget toolbar ![](https://user-images.githubusercontent.com/images/manual_integration_option.png). This will get the RT line to the median of the group and also add the metabolite to the bookmarks table (as shown in the image below). User can read more about the bookmarks table [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#5-eic-window).
 
-Clicking the _Peaks_ icon ![](https://user-images.githubusercontent.com/28925846/29552508-527c771e-8735-11e7-93a9-1b37029eb072.png) on the top opens the settings dialog.
+![](https://user-images.githubusercontent.com/images/manual_peak_curation1.png)
+This peak group gets auto-saved and if user wants to return to the original state of the peak-group or repeat the iteration can go to _History back_ option ![](https://user-images.githubusercontent.com/images/history_back.png)
+If user tends to reiterate over an already bookmarked peak group, considering different area to be selected, a dialog pops up asking if the peak group of the same metabolite has to be added or not. If yes, then it names the bookmarked peak group with the metabolite name followed by a number.
+![](https://user-images.githubusercontent.com/images/manual_peak_curation2.png)
 
-![](https://user-images.githubusercontent.com/31105033/30030139-88bc8ade-91a9-11e7-980d-617a9b1d5ed1.PNG)
+2. The other sub-workflow is to mark peaks good or bad from the top of the EIC as shown in the screenshot below.
+![](https://user-images.githubusercontent.com/images/bad_manual_integration.png
 
-The user must check the box for _Report Isotopic Peaks_ in the _Group Filtering_ tab.
+Qualifying peaks as good or bad is explained in the next few sections.
 
-NOTE: The user should not click on _Find peaks_ after checking the box for manual curation. Clicking on that option would start Automatic Peak Detection. For adjusting other settings the user can access them through the _Options_ dialog ![](https://user-images.githubusercontent.com/28925846/29875919-f56a4454-8db8-11e7-8173-f5e587bbf76d.png).
+- **Automated Peak Curation**
 
-For more details on how to access Peak Detection settings, read this [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#peak-detection).
+El-MAVEN can automatically select high intensity and high quality groups. This workflow is called automatic peak curation. To enable this workflow the user has to click on the _Peaks_ widget ![](https://user-images.githubusercontent.com/images/peaks_option_mainmenu.png) present in the Main widget toolbar. Upon clicking the widget the user will see the following dialog box.
+![](https://user-images.githubusercontent.com/images/peak_detection_algos.png)
+The user can read more about it [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#8-peak-detection). 
 
-To use manual curation using the compound DB widget, the user has to iterate over all the compounds in the compound DB on the extreme left of the window, as highlighted in the images below.
-![](https://user-images.githubusercontent.com/31105033/30030236-0a48d4c2-91aa-11e7-8fa1-d3fca015017f.PNG)
-![](https://user-images.githubusercontent.com/31105033/30030237-0a5a60ac-91aa-11e7-83fa-54183097ba0e.PNG)
+For a labeled/targeted analysis, user has to choose the _Compound Database Search_ algorithm. Upon selecting the default parameters, the user can click on _Find peaks_ to select the most important peaks. 
+![](https://user-images.githubusercontent.com/images/compounddb_selection.png)
+ In case, compound database contains RT information, check on _Match Retention Time_ option. El-MAVEN also supports detection of adducts, by checking the option _Detect Adducts Within_ option.
 
-Once on a compound, ElMaven shows the highest ranked group for that m/z. The user can now choose a group or reject it. There are two ways to do this.
+### Peak Table/Bookmark Table
 
-In the first workflow, the user needs to double click on the peak group of his choice. This will get the Rt line to the median of the group and also add the metabolite to the bookmarks table (as shown in the image below). User can read more about the bookmarks table [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#5-eic-window).
-![](https://user-images.githubusercontent.com/31105033/30028325-411b8f42-91a2-11e7-8b9d-7595821b631c.PNG)
-![](https://user-images.githubusercontent.com/31105033/30028324-411aa870-91a2-11e7-8914-0651acf34042.PNG)
+Once the peak detection is completed, a peak table shows up at the bottom of the window containing metabolites and its isotopologues. In the image shown below, user can click on the tiny arrow in front of every parent label to check the isotopologues detected.
+![](https://user-images.githubusercontent.com/images/labeled_peak_table.png)
+The user can iterate over these peaks by marking them as good or bad by clicking on the good or bad buttons present in the peaks table as shown below.
+![](https://user-images.githubusercontent.com/images/labeled_good_bad.png)
 
-When the user selects the first group they would be asked if they would like to auto-save the state of the application. This feature allows the user to go back to his curated peaks if they so wishes in future.
-![](https://user-images.githubusercontent.com/31105033/30028322-411873e8-91a2-11e7-8ea2-699abc17a7cc.PNG)
+If the detected peaks derived out of automated peak curation or manual integration need more iterations, user can go to _Peak Editor_ ![](https://user-images.githubusercontent.com/images/peak_editor.png) widget on the Peak Table widget toolbar. More details on peak editor can be found [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#8-peak-detection). 
 
-The user can then use dropdown arrow on bookmarked group to mark all its isotopologues as good or bad.
-![](https://user-images.githubusercontent.com/31105033/30028324-411aa870-91a2-11e7-8914-0651acf34042.PNG)
+**Isotopes Widget** ![](https://user-images.githubusercontent.com/images/isotope_widget.png)
+This option lists out the parent metabolite and its isotopologues on another window, as shown below. ![](https://user-images.githubusercontent.com/images/isotope_widget2.png)
 
-After marking all the groups for a compound, the user can scroll down to the next compound and decide on the basis of shown EIC if the group should be marked for curation.
-![](https://user-images.githubusercontent.com/31105033/30028831-41b19d32-91a4-11e7-9b88-dfead9da817f.PNG)
+**Isotopes Plot** ![](https://user-images.githubusercontent.com/images/show_isotope_plot.png)
+This plot enables user to view the percentage label contributed by parent ion and its isotopologues in  every sample.
+![](https://user-images.githubusercontent.com/images/show_isotope_plot2.png)
 
-Double clicking on any peak(solid coloured circle) moves the Rt line along the group. And the group moves to the bookmark table.
-![](https://user-images.githubusercontent.com/31105033/30028830-41ae60e0-91a4-11e7-8eca-f0f0e1d8efed.PNG)
+### Export options
 
-Qualifying peaks as good or bad is explained in the next section.
+- There are multiple export options available for storing marked peak data. User can either generate a PDF report to save the EIC for every metabolite, export data for a particular group in .csv format, or export the EICs to a Json file as shown below.
+![](https://user-images.githubusercontent.com/images/export_options.png)
 
+- User can select _All, Good, Bad or Selected peaks_ to export.
+![](https://user-images.githubusercontent.com/images/csv_options.png)
 
+- The _Export Groups to CSV_ option ![](https://user-images.githubusercontent.com/images/csv1.png) lets the user save the 'good'/'bad' labels along with the peak table. User also has the option to filter out rows that have a certain label while exporting the table.
 
-### Guidelines for Peak Picking
+- _Generate PDF Report_ option ![](https://user-images.githubusercontent.com/images/pdf.png) saves all EICs with their corresponding bar plots in a PDF file.
 
-1. Peak’s width and shape are two very crucial things to look at while classifying a peak as good or bad. Peak’s shape should have a Gaussian distribution and width should not be spread across a wide range of RT.
-![](https://user-images.githubusercontent.com/31105033/30046002-3e19b3e0-9225-11e7-95fb-0076b62d813e.png)
+- _Export EICs to Json_ option ![](https://user-images.githubusercontent.com/images/export_json.png) exports all EICs in .json file format.
 
-2. Peak Intensities for a group are plotted as bar plots for all the samples. These bar plots have heights relative to the other samples.Thus, for a good peak the intensities should be high.
-![](https://user-images.githubusercontent.com/31105033/30046061-9b6ff1f8-9225-11e7-8aa1-f9dfcacd436e.png)
-         
-3. Intensity Barplot heights should be higher for all the samples than Blank samples, as shown above. We use intensities of Blank samples to set our group baseline. Blank intensities are used to calibrate intensity values across zero concentration.
+- Another option is to export the peak data in .emDB format that can be directly loaded into El-MAVEN by clicking on the File menu. For this, go to the _File_ option in the menu bar, and click on _'Save Project'_.
+![](https://user-images.githubusercontent.com/images/save_as.png)
 
-4. A good peak should have standards with varying intensity in a particular fashion (increasing or decreasing).
+### Pushing data to Polly ![](https://user-images.githubusercontent.com/images/export_polly.png)
 
-5. Quality Control (QC) samples give us information about the quality of the data, i.e., it assesses reproducibility and software performance. Samples whose intensities and concentrations are already known are used as QCs to determine if the instrument are working as expected. Values (and scales) can be calibrated using QCs.
-
-6. If peak groups of a particular metabolite are separated apart (not aligned well) then we should use stringent alignment parameters to overcome this problem.
-
-7. For a particular metabolite, let’s say if it has n number of groups, then the group which is much closer to the above guidelines should be selected as good peak. Multiple groups can also be selected in case of ambiguity (if Rt information is not provided).
-
-**A good peak would look similar to the following peaks:**
-
-![](https://user-images.githubusercontent.com/31105033/30046003-3e19bb9c-9225-11e7-98b2-d25f8361c5e8.PNG)
-![](https://user-images.githubusercontent.com/31105033/30046009-3e29f976-9225-11e7-8440-178605db6e27.PNG)
-![](https://user-images.githubusercontent.com/31105033/30046008-3e295e1c-9225-11e7-9015-34230dc9e5b0.PNG)
-
-- Gaussian shape
-- Perfect grouping, narrow Rt
-- Good sample intensities
-- Low blank intensities
-- QCs look good
-- An observable trend in intensity bars of standards, as well as samples. 
-
-## Some examples of bad peaks are given below:
-
-1. The peaks have a good Gaussian shape. But the blank intensity bars are high. All the sample intensity bars are shorter or roughly equal to the blank intensities, implying the peaks are most likely noise.
-![](https://user-images.githubusercontent.com/31105033/30047512-41a223da-922f-11e7-92d4-dd12ade6fcac.PNG)
-
-2. The intensity levels are low relatively. The peaks are spread over a long range of RTs. They have poor shape, poor grouping and lie close to noise. If the signal to noise ratio was improved, this peak would probably not be detected.
-![](https://user-images.githubusercontent.com/31105033/30046893-9d678d4e-922b-11e7-8fb1-cc556091411c.PNG)
-
-3. In the following image, many sample intensities are missing from the intensities bar plots. Peaks do not have a Gaussian shape, nor good grouping. These peaks are probably noise which have been wrongly annotated.
-![](https://user-images.githubusercontent.com/31105033/30046577-7603bdec-9229-11e7-907b-4b781967802a.PNG)
-
-4. This is a noisy group. There are no discrete peaks visible in the image. The X-axis is crowded with noise. The peak shape is sharp, triangular, or line-like; not Gaussian. The intensity levels are high, but so are noise levels.
-![](https://user-images.githubusercontent.com/31105033/30046022-4d86d57e-9225-11e7-92f0-487a2404b1cf.PNG)
-More examples of noisy peaks:
-![](https://user-images.githubusercontent.com/31105033/30046020-4d850a1e-9225-11e7-80e3-fc1936582e9a.PNG) 
-![](https://user-images.githubusercontent.com/31105033/30046021-4d8545f6-9225-11e7-8653-9a8933167340.PNG)                                                               
-
-5. The peaks don’t have a Gaussian shape, and are also noisy. The intensity values are very low.
-![]("https://user-images.githubusercontent.com/31105033/30046431-514041a2-9228-11e7-98f6-2d6c8c3b2e81.PNG)
-
-6. For low intensity groups like this, the peak characteristics can be determined by zooming in.
-![](https://user-images.githubusercontent.com/31105033/30046333-8e60367e-9227-11e7-9a77-64e2dcd7bacf.PNG)
-The mouse can be used to select the area of the peak as shown below
-![](https://user-images.githubusercontent.com/31105033/30046340-9b063e64-9227-11e7-89b8-4f6495048852.PNG)
-On zooming, it will be easy to make a decision on peak quality
-![](https://user-images.githubusercontent.com/31105033/30046341-9b0855f0-9227-11e7-93a6-589a52693dd1.PNG)
-
-NOTE: The user can mark any ambiguous peaks as good, and can review all such peaks later in the process.
-
-### Exporting data files out of ElMaven
-
-There are multiple export options available for storing marked peak data. User can either generate a PDF report to save the EIC for every metabolite, export data for a particular group in .csv format, or export the EICs to a Json file as shown below.
-![](https://user-images.githubusercontent.com/31105033/29780575-e9373970-8c33-11e7-9807-31d4a06306f3.png)
-
-User can select _All, Good, Bad or Selected peaks_ to export.
-![](https://user-images.githubusercontent.com/31105033/29779468-3bc6e28e-8c30-11e7-9489-2dfca3ef8cae.png)
-
-The _Export Groups to CSV_ option ![](https://user-images.githubusercontent.com/28925846/29774400-edf6a348-8c1e-11e7-9afd-993c0c5cffdc.png) lets the user save the 'good'/'bad' labels along with the peak table. User also has the option to filter out rows that have a certain label while exporting the table.
-
-_Generate PDF Report_ option ![](https://user-images.githubusercontent.com/28925846/29774398-edf2ece4-8c1e-11e7-9d12-663fd692c925.png) saves all EICs with their corresponding bar plots in a PDF file.
-
-_Export EICs to Json_ option ![](https://user-images.githubusercontent.com/28925846/29774395-edf0fd1c-8c1e-11e7-8669-70ad1d08ccb7.png) exports all EICs to a Json file.
-
-Another option is to export the peak data in .mzroll format that can be directly loaded into ElMaven by clicking on the Load _Samples|Projects|Peaksoption_ in the File menu. For this, user go the File option in the menu bar, and click on _'Save Project'_.
-
-![](https://user-images.githubusercontent.com/31105033/29780576-e93d083c-8c33-11e7-9c44-db900946a36c.png)
+Users having Polly subscription can use this option to export their labeled LCMS result directly to PollyPhi. PollyPhi enables users to process labeled LCMS with insightful visualizations. The application performs natural abundance (NA) correction and provides fractional enrichment, pool totals and NA corrected intensity visualizations across selected cohorts. A detailed workflow of how to push data to EL-MAVEN-PollyPhi integration can be accessed [here](https://polly-docs.readthedocs.io/en/latest/Apps/Metabolomic%20Data/El-MAVEN%20Phi%20Relative%20LC-MS.html)
