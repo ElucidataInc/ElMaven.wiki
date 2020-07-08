@@ -24,7 +24,7 @@ Following is the general workflow involved in El-MAVEN:
 Global Settings can be changed from the Options dialog. [[images/options_thumbnail.PNG|]]
 
 #### Instrumentation
-[[images/Instrumentation.png|]]
+[[images/Instrumentation.PNG]]
 
 - _Polarity/Ionization mode_- Polarity information is required for m/z calculation. Users can set the polarity of the metabolites in their experiment from the drop-down list or set it to Auto-detect. The Auto-detect option will automatically detect the polarity of the uploaded files.
 
