@@ -53,7 +53,7 @@ When the samples have loaded, the user should see a sample panel on the left sid
 [[images/AfterUploadingSamples.png]]
 Users can select sample files and mark them as blanks by using the 'Set As a Blank Sample' [[images/set_blank_sample.PNG]] option located in the sample space menu. Clicking the button again will reverse the task. Otherwise, before uploading the samples, the user can rename the blank samples as 'blan' or 'blank'. After uploading, these will be color-coded as black.
 
-### 5. Compound Database
+### 5. Load Compound Database
 
 - Users can import their custom database (CSV format) by importing it from the local folder using  Library Manager [[images/lib_manager.PNG]] or use the in-house databases provided in the compound space dropdown namely: KNOWNS and SRM2. The former is used for any LCMS data, and the latter can be used for SRM experiments. 
 - If the user uploads a custom database and the compound database uploaded is shifted to another folder, the status of this database in Library Manager changes to 'Missing'. In this case, the user should re-import the database from the new folder. The figure below shows the Library Manager.
@@ -61,11 +61,9 @@ Users can select sample files and mark them as blanks by using the 'Set As a Bla
 -A sample compound database looks like the picture below. The mandatory spaces to be filled include the compound name and either mass or formula. Rest all is optional. In case both mass and formula are provided by the user, the formula will be used to calculate the m/z.
 [[images/compound_db.PNG]]
 
-### ### 6. Isotope settings [[images/isotopes_settings.PNG]]
+### 6. Isotope settings [[images/isotopes_settings.PNG]]
 Make sure that the_ Isotopes_ option is enabled/checked for any kind of Labeled analysis, as shown in the figure below.
 [[images/enable_isotope.PNG]]
-
-### Alignment
 
 ### 7. Alignment [[images/align_1.PNG]]
 
