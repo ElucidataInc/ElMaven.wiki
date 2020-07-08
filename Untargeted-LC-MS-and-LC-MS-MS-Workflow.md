@@ -136,6 +136,7 @@ For an **Untargeted analysis**, the user has to choose the _Automated Feature De
 ### 13. Peak Table 
 
 Once the peak detection is completed, a peak table shows up at the bottom of the window containing 'features'. The format of these 'features' identified is 'm/z@rt'. If the _Identify using Database_ option has been enabled, the peak table will contain both matched and unmatched features, as shown below. 
+[[images/identify_using_db2.PNG]]
 The user can now iterate over these peaks by marking them as good or bad by clicking on the 'Good' and 'Bad' buttons present in the peaks table as shown below.
 [[images/identify_using_db2.PNG]]
 
