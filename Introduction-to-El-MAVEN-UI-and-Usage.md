@@ -1,6 +1,6 @@
 Following is the general workflow involved in El-MAVEN:  
 
-[[images/elucidata_elmaven.png|[]]  
+[[images/elucidata_elmaven.png|]]  
 *El-MAVEN Workflow. Peak detection, alignment, grouping and scoring are done multiple times for best results. Data from different cohorts can be compared using visualization tools and easily exported to other formats.*  
 
 ### Contents  
