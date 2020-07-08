@@ -21,7 +21,7 @@ Following is the general workflow involved in El-MAVEN:
 
 ### 2. Global Settings
 
-Global Settings can be changed from the Options dialog. [[images/options_thumbnail.png|]]
+Global Settings can be changed from the Options dialog. [[images/options_thumbnail.PNG|]]
 
 #### Instrumentation
 [[images/Instrumentation.png|]]
