@@ -17,14 +17,14 @@ Following is the general workflow involved in El-MAVEN:
 - [Export](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#export-options)  
 
 ### 1. El-MAVEN UI
-[images/El-MAVENUI.png|[]]
+[[images/El-MAVENUI.png|[]]
 
 ### 2. Global Settings
 
-Global Settings can be changed from the Options dialog. [images/options_thumbnail.png|[]]
+Global Settings can be changed from the Options dialog. [[images/options_thumbnail.png|[]]
 
 #### Instrumentation
-[images/Instrumentation.png|[]]
+[[images/Instrumentation.png|[]]
 
 - _Polarity/Ionization mode_- Polarity information is required for m/z calculation. User can set the polarity of the metabolites in their experiment from the drop-down list or set it to Auto-detect. The Auto-detect option will automatically detect the polarity of the uploaded files.
 
@@ -37,7 +37,7 @@ Global Settings can be changed from the Options dialog. [images/options_thumbnai
 - _Filterline_- The drop-down lists different mass ranges and allows the user to process the data in these ranges separately with different parameters. This option is primarily used for polarity-switching experiments.
 
 #### File Import
-[images/file_import.png|[]]
+[[images/file_import.png|[]]
 
 - _Centroid Scans_- Centroid acquisition is an acquisition method where only centroid m/z and intensity are stored. Centroid m/z is calculated based on the average m/z value weighted by the intensity and m/z values are assigned based on a calibration file. User may leave the box unchecked if they already have centroid data.
 
@@ -52,7 +52,7 @@ Global Settings can be changed from the Options dialog. [images/options_thumbnai
 - _Enable Multiprocessing_- In order to reduce sample load time, El-MAVEN uses multiprocessing. User can check/uncheck this option based on the type and size of the data.
 
 #### Peak Detection
-[images/peak_detection.png|[]]
+[[images/peak_detection.png|[]]
 
 **Peak Detection and Grouping Settings**
 - _EIC Smoothing Algorithm_- Smoothing of data points helps in increasing the signal/noise ratio. There are three algorithms provided for EIC smoothing: 
@@ -71,7 +71,7 @@ c) Moving Average- This algorithm takes the simple average of all points over ti
 - _Baseline Smoothing_- When measuring a number of peaks, it is often more effective to subtract an estimated baseline from the data. This baseline should be set where ideally no peaks occur. Although sometimes the program sets a particular baseline such that one or more peaks occur below that baseline value. User can adjust number of scans used for fitting in the smoothing algorithm here. 
 
 #### Peak Filtering
-[images/peak_filtering.png|[]]
+[[images/peak_filtering.png|[]]
 
 - _Isotope Peak Filtering is same as Peak Filtering_- User can check/uncheck this option if parameters in Isotope Peak Filtering should be same as Parent Peak Filtering.
 
@@ -82,14 +82,14 @@ c) Moving Average- This algorithm takes the simple average of all points over ti
 - _Min. Peak Quality_- 
 
 #### EIC (XIC) [BETA]
-[images/EIC_XIC.png|[]]
+[[images/EIC_XIC.png|[]]
 
 - _EIC Type_- User can select a method to merge EICs over m/z. It consists of two options:
 a) MAX- Merged EIC is created by taking the maximum intensity across the m/z window at a particular scan.
 b) SUM- Merged EIC is created by taking the sum average of intensities across the m/z window at a particular scan.
 
 #### Peak Grouping
-[images/peak_grouping.png|[]]
+[[images/peak_grouping.png|[]]
 
 - _Peak Grouping Score_ - Peaks are assigned a grouping score to determine whether they should be grouped together. There are two formulas for grouping score calculation:
 a) score = 1.0/((distX*A)+0.01)/((distY*B)+0.01)*(C*overlap)
@@ -119,7 +119,7 @@ The above image shows two groups in the EIC window. The highlighted (solid circl
 Giving less priority to difference in RTs and intensities results in the two groups being merged into a single group while the peaks that lay close to the baseline are no longer classified as valid peaks.
 
 #### Group Rank
-[images/group_rank.png|[]]
+[[images/group_rank.png|[]]
 
 - _Group Rank Formula_- Group rank is one of the parameters for group filtering. It consists of two formulas for group rank calculation:
 
@@ -142,8 +142,8 @@ iii) dRT or RT difference- This denotes difference between expected RT and group
 
 ### 3. Load Sample Files 
 
-Load [images/open.png|[]] sample files into El-MAVEN and click on _Show Samples Widget_ [images/show_samples_widget.png|[]] on the widget bar to show/hide the project space. Blanks will not show up in the sample list if the file names start with 'blan' or 'blank'. 
-[images/samples_upload.png|[]]
+Load [[images/open.png|[]] sample files into El-MAVEN and click on _Show Samples Widget_ [[images/show_samples_widget.png|[]] on the widget bar to show/hide the project space. Blanks will not show up in the sample list if the file names start with 'blan' or 'blank'. 
+[[images/samples_upload.png|[]]
 
 There are three columns in the project space:
 - _Sample_: This column contains the sample name and the random color assigned to the sample. Double-click the sample name to change the color.
@@ -154,55 +154,54 @@ There are three columns in the project space:
 
 **Sample Space Menu**
 
-- [images/load_samples.png|[]] Export Samples metadata- Exports a template file with sample names and which can be edited as a spreadsheet. This will ease the process of metadata file generation.
-- [images/load_meta.png|[]] Load Metadata- This option enables user to upload metadata file containing Samples, Cohort, Scaling factor and Injection Order columns. This file is in a comma separated file (CSV format). Meta file template is shown below:  
-[images/meta_file.png|[]] 
-- [images/change_sample_color.png|[]] Change Sample Color- Sample colors can be changed by either clicking on this menu button or double-clicking the sample name. User can pick a color of their choice to represent their samples.
-- [images/remove_sample.png|[]] Remove Samples- Apart from deselecting samples, user can also remove samples from the sample space.
-- [images/show_hide_sample.png|[]] Show/Hide Selected Samples- Samples can be selected/deselected in batches. This is especially helpful when dealing with large datasets as the EIC window gets increasingly messy with more samples.
-- [images/set_blank_sample.png|[]] Mark Sample As Blank- User can select sample files and set them as blanks as depicted below. Clicking the button again will reverse the task.
+- [[images/load_samples.png|[]] Export Samples metadata- Exports a template file with sample names and which can be edited as a spreadsheet. This will ease the process of metadata file generation.
+- [[images/load_meta.png|[]] Load Metadata- This option enables user to upload metadata file containing Samples, Cohort, Scaling factor and Injection Order columns. This file is in a comma separated file (CSV format). Metafile template is shown below:  
+[[images/meta_file.png|[]] 
+- [[images/change_sample_color.png|[]] Change Sample Color- Sample colors can be changed by either clicking on this menu button or double-clicking the sample name. User can pick a color of their choice to represent their samples.
+- [[images/remove_sample.png|[]] Remove Samples- Apart from deselecting samples, user can also remove samples from the sample space.
+- [[images/show_hide_sample.png|[]] Show/Hide Selected Samples- Samples can be selected/deselected in batches. This is especially helpful when dealing with large datasets as the EIC window gets increasingly messy with more samples.
+- [[images/set_blank_sample.png|[]] Mark Sample As Blank- User can select sample files and set them as blanks as depicted below. Clicking the button again will reverse the task.
 
 ### 4. Load Compound Database  
-[images/load_comp_db.png|[]]
+[[images/load_comp_db.png|[]]
 
-A compound database file contains list of metabolites and their properties that are used for peak detection. This is in the CSV or tab-separated (.tab) file containing compound name, id, formula, mass, expected retention time and category. The mandatory spaces to be filled include compound name and either mass or formula. Rest all is optional. In case both mass and formula are provided by the user, formula will be used to calculate the m/z. El-MAVEN has two in-house databases that can be used for peak-picking at MS level ('KNOWNS') and SRM analysis ('SRM2'). The  _Show Compounds_ widget [images/show_comp_widg.png|[]]on the widget toolbar enables user to view the compounds panel. 
-- Users can import their custom database by importing it from local folder using [images/lib_manager.png|[]] Library Manager. If the compound database uploaded is shifted to another folder, the status of this database in Library Manager changes to 'Missing'. In this case, the user should re-import the database from the new folder. The figure below shows the Library Manager.
-
-[images/lib_manager_import.png|[]]  
+A compound database file contains list of metabolites and their properties that are used for peak detection. This is in the CSV or tab-separated (.tab) file containing compound name, id, formula, mass, expected retention time and category. The mandatory spaces to be filled include compound name and either mass or formula. Rest all is optional. In case both mass and formula are provided by the user, formula will be used to calculate the m/z. El-MAVEN has two in-house databases that can be used for peak-picking at MS level ('KNOWNS') and SRM analysis ('SRM2'). The  _Show Compounds_ widget [[images/show_comp_widg.png|[]]on the widget toolbar enables user to view the compounds panel. 
+- Users can import their custom database by importing it from local folder using [[images/lib_manager.png|[]] Library Manager. If the compound database uploaded is shifted to another folder, the status of this database in Library Manager changes to 'Missing'. In this case, the user should re-import the database from the new folder. The figure below shows the Library Manager.
+[[images/lib_manager_import.png|[]]  
 
 #### 5. EIC Widget
 
-[images/EIC_widget.png|[]]
+[[images/EIC_widget.png|[]]
 
 An Extracted Ion Chromatogram  is a graph of Intensity vs. RT for a certain m/z range. EIC window displays the EIC for every compound selected or m/z range provided. The compound name and/or the m/z range is displayed at the top. Following are the different toolbar options available on top of the EIC window:
 
-- [images/zoom_out.png|[]] Zoom out - The EIC is by default zoomed-in to display the region near the expected RT of a group. This button will zoom out and display the whole RT range for the selected m/z range. User can zoom into a region by right-dragging the mouse over it. Left-dragging will zoom-out.
-- [images/bookmark_table.png|[]] Bookmark Group - On clicking this option, user can bookmark a peak group while performing manual curation. When a peak group is bookmarked, a red line appears on the X-axis (RT) showing RT range considered to calculate the area. This can also be done by Shift+Drag on the peak or double-clicking on the peak group of interest. A bookmark table is auto-generated upon using this option.
-- [images/copy_group_info.png|[]] Copy Group Information to Clipboard - On clicking this option, group information is copied to the clipboard with every row representing a different sample.
-- [images/history_back.png|[]] History Back - EIC window display history is recorded. Clicking this button will display the previous state of the EIC window.
-- [images/history_forward.png|[]] History Forward- EIC window display history is recorded. Clicking this button will display the next state of the EIC window if available.
-- [images/save_as.png|[]] Save As: Export the current EIC display in different formats. Clicking this button drops down the a menu where the user can select the following options:
+- [[images/zoom_out.png|[]] Zoom out - The EIC is by default zoomed-in to display the region near the expected RT of a group. This button will zoom out and display the whole RT range for the selected m/z range. User can zoom into a region by right-dragging the mouse over it. Left-dragging will zoom-out.
+- [[images/bookmark_table.png|[]] Bookmark Group - On clicking this option, user can bookmark a peak group while performing manual curation. When a peak group is bookmarked, a red line appears on the X-axis (RT) showing RT range considered to calculate the area. This can also be done by Shift+Drag on the peak or double-clicking on the peak group of interest. A bookmark table is auto-generated upon using this option.
+- [[images/copy_group_info.png|[]] Copy Group Information to Clipboard - On clicking this option, group information is copied to the clipboard with every row representing a different sample.
+- [[images/history_back.png|[]] History Back - EIC window display history is recorded. Clicking this button will display the previous state of the EIC window.
+- [[images/history_forward.png|[]] History Forward- EIC window display history is recorded. Clicking this button will display the next state of the EIC window if available.
+- [[images/save_as.png|[]] Save As: Export the current EIC display in different formats. Clicking this button drops down the a menu where the user can select the following options:
 - Save EIC image to PDF file - Saves the current EIC window display in a PDF file. 
 - Copy EIC image to clipboard - Current EIC window display is copied to clipboard.
 - Print EIC - Current EIC window display can be directly printed out.
-- [images/auto_zoom.png|[]] Auto Zoom - Auto Zoom is selected by default. It zooms-in and centers the EIC to the expected retention time. The expected retention time is depicted as a vertical-dashed red line.
-- [images/show_TIC.png|[]] Show TICs - Displays the Total Ion Current. TIC is the sum of all intensities in a scan.
-- [images/show_barplot.png|[]] Show Bar plot - Displays the peak intensity for a group in every sample. Intensity can be calculated by various methods known as quantitation types in El-MAVEN. User can change the quantitation type from the drop-down list on the top right or choose to display other parameters like retention time and peak quality.
-[images/show_barplot2.png|[]]
-- [images/show_isotope_plot.png|[]] Show Isotope Plot - Displays the isotope plot for a group. Each bar in the plot represents the relative fractions (percentage) of different isotopic species for the selected group in a sample.
-[images/show_isotope_plot2.png|[]]
+- [[images/auto_zoom.png|[]] Auto Zoom - Auto Zoom is selected by default. It zooms-in and centers the EIC to the expected retention time. The expected retention time is depicted as a vertical-dashed red line.
+- [[images/show_TIC.png|[]] Show TICs - Displays the Total Ion Current. TIC is the sum of all intensities in a scan.
+- [[images/show_barplot.png|[]] Show Bar plot - Displays the peak intensity for a group in every sample. Intensity can be calculated by various methods known as quantitation types in El-MAVEN. User can change the quantitation type from the drop-down list on the top right or choose to display other parameters like retention time and peak quality.
+[[images/show_barplot2.png|[]]
+- [[images/show_isotope_plot.png|[]] Show Isotope Plot - Displays the isotope plot for a group. Each bar in the plot represents the relative fractions (percentage) of different isotopic species for the selected group in a sample.
+[[images/show_isotope_plot2.png|[]]
 
-- [images/show_boxplot.png|[]] Show Box plot - Displays the boxplot for a group. The box plot shows the spread of intensities in the group and where each peak lies in relation to the median. Median of the intensities is the vertical line between the boxes.
+- [[images/show_boxplot.png|[]] Show Box plot - Displays the boxplot for a group. The box plot shows the spread of intensities in the group and where each peak lies in relation to the median. Median of the intensities is the vertical line between the boxes.
 
 Apart from the top menu, there are other features in the EIC window. Right-click anywhere in the window and go to Options.
-[images/right_click_EIC.png|[]]
+[[images/right_click_EIC.png|[]]
 
 Some of the important options are:
 - Show Peaks - Peaks are marked by the colored circles that represent the quality score of the peak. Bigger the circle, better the peak quality. This option allows the user to show/hide the peak quality score.
-- Group Peaks Automatically - Peak grouping happens automatically when grouping parameters are changed. To prevent automatic grouping, user can uncheck this option.
+- Group Peaks Automatically - Peak grouping happens automatically when grouping parameters are changed. To prevent automatic grouping, the user can uncheck this option.
 - Show Baseline - Hide/Show the baseline for every peak. (Read more about baseline [here](INSERT CORRECT URL HERE PLEASE).
 - Show Merged EIC - Merged EIC is the sum average of EICs across samples. It smoothens the data and helps in grouping peaks.
-- Show EIC as lines - In case of large number of samples, it can get difficult to look at short individual peaks as they are obscured by larger peaks. Showing EIC as lines cleans up the display window and allows the user to look at small peaks.
+- Show EIC as lines - In case of a large number of samples, it can get difficult to look at short individual peaks as they are obscured by larger peaks. Showing EIC as lines clean up the display window and allows the user to look at small peaks.
 
 ### 6. Mass Spectra
 
@@ -210,15 +209,15 @@ Mass Spectra Widget displays each peak, its mass, and intensity for a scan. As t
 
 When focused, the user can navigate between last and next scans using left and right arrow keys respectively.
 
-[images/mass_spectra.png|[]]
+[[images/mass_spectra.png|[]]
 
 ### 7. Alignment  
 
-Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak RTs in every sample to correct for this drift and brings the peaks closer to median RT of the group.
+Prolonged use of the LC column can lead to a drift in retention time across samples. Alignment shifts the peak RTs in every sample to correct for this drift and brings the peaks closer to the median RT of the group.
 
-Click on the _Align_ button [images/align_1.png|[]] and adjust the settings.
+Click on the _Align_ button [[images/align_1.png|[]] and adjust the settings.
 
-[images/align_2.png|[]]
+[[images/align_2.png|[]]
 
 There are three different algorithms for aligning peaks across samples:
 	1. OBI-Warp  
@@ -230,7 +229,7 @@ There are three different algorithms for aligning peaks across samples:
 
 - _Advanced parameters for OBI-Warp_: In case, user wants to look at advanced parameters, check on 'Show advanced Parameters' option. It shows the advance parameters for the OBI-Warp algorithm. The default values set here work well for most chromatographic data.
 
-- 1. Score: [images/alignment_score.png|[]] For scoring there are four options available: 
+- 1. Score: [[images/alignment_score.png|[]] For scoring there are four options available: 
            i. cor-correlation
           ii. cov-covariance 
          iii. prd-product 
@@ -264,7 +263,7 @@ There are three different algorithms for aligning peaks across samples:
 
 Finally the _Align_ button at the bottom can be clicked to start alignment process. The progress bar informs the user about the status of completion. Alignment can be cancelled at any time while the operation is going on, which will roll back all the changes done to scan data. Even after the completion of alignment, the user can revert back to (unaligned) original state by clicking the _Undo Alignment_ button, which only becomes active once alignment process has been completed, at least once.
 
-#### Isotope Settings [images/isotopes_settings.png|[]]
+#### Isotope Settings [[images/isotopes_settings.png|[]]
 
 **Report Isotopes** - Check this option if user wants to perform labeled analysis. This option should be checked/unchecked before performing automated/manual peak picking based on the type of analysis.
 **Isotopic tracer** - El-MAVEN allows user to perform manual/automated peak detection for the following labels: D2, C13, N15 and S34.
@@ -272,34 +271,33 @@ Finally the _Align_ button at the bottom can be clicked to start alignment proce
 - _Minimum Isotope-Parent Correlation_- To set the minimum threshold for isotope-parent peak correlation. This correlation is a measure of how often they appear together.
 - _Isotope is within [X] scans of parent_- To set the maximum scan difference between isotopic and parent peaks. This is a measure of how closely they appear together on the RT scale. 
 **Link isotope peak RT range with parent peak** - In case user wants to match the RT ranges of the isotope peaks with the parent peak, this option can be checked.
-[images/IsotopeSelection.png|[]]
+[[images/IsotopeSelection.png|[]]
 
 #### Alignment Visualizations
 
 El-MAVEN provides three visualizations for alignment analysis.
-- Show Alignment Visualization: This icon [images/align_viz1.png|[]] in the widget bar opens visualization to view alignment. Click on any grouped peak to look at R-squared and compound RT values before and after alignment as shown.
-
-[images/align_viz2.png|[]] 
+- Show Alignment Visualization: This icon [[images/align_viz1.png|[]] in the widget bar opens visualization to view alignment. Click on any grouped peak to look at R-squared and compound RT values before and after alignment as shown.
+[[images/align_viz2.png|[]] 
 
 There are 3 different options to view the aligned peak groups, namely:
-         1. Per Group Deviation: [images/align_viz_per_group_dev.png|[]]
-         2. Sample Deviation: [images/align_viz_sample_dev.png|[]]
-         3. All Groups Deviation: [images/align_viz_all_group_dev.png|[]]
+         1. Per Group Deviation: [[images/align_viz_per_group_dev.png|[]]
+         2. Sample Deviation: [[images/align_viz_sample_dev.png|[]]
+         3. All Groups Deviation: [[images/align_viz_all_group_dev.png|[]]
 
-[images/align_viz_deviations.png|[]] 
+[[images/align_viz_deviations.png|[]] 
 
 The above graphs give a clear indication of how aligned/misaligned the peaks are. User may run alignment again with different parameters if required (or with a different algorithm).
 
 ### 8. Peak Detection  
 
-Peak detection algorithm pulls the EICs, detects peaks and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Click on the _Peaks_ icon [images/peaks_option_mainmenu.png|[]] on the top to open the settings dialog.
+Peak detection algorithm pulls the EICs, detects peaks and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Click on the _Peaks_ icon [[images/peaks_option_mainmenu.png|[]] on the top to open the settings dialog.
 
 There are 2 tabs for setting Peak Detection parameters:
 
 **Feature Detection Selection**
-[images/peaks_detection_algos.png|[]] 
+[[images/peaks_detection_algos.png|[]] 
 
-First panel has the following parameters:
+The first panel has the following parameters:
 
 **Automated Feature Detection**- This is one of the two strategies for finding peaks. Automated search creates thousands of mass slices across the whole m/z and retention time space to find all peaks present in the sample. This strategy is used when looking for new/unknown metabolites in the samples. This method is also called Discovery Metabolomics or Untargeted Metabolomics and this can be performed at both MS and MS/MS levels.
 
@@ -323,13 +321,13 @@ First panel has the following parameters:
 - Fragment Mass tolerance- This option is required to set the fragment mass tolerance required to perform feature detection or compound database search. Higher the ppm value, lesser will be the quality of data acquired. It works on the same ideology as that of a Mass-spec experiment.
 - Match at least X fragments- User can provide the number of at least X fragments that should match with the overall spectra
 - Scoring algorithm- 
-- Minimum Score- This is a probabilistic score defining how sure El-MAVEN is about the matching of reference and group peaks and that it is not a random encounter. It basically correlate group spectra to reference and provides the score to give the likelihood of being random.
+- Minimum Score- This is a probabilistic score defining how sure El-MAVEN is about the matching of reference and group peaks and that it is not a random encounter. It basically correlates group spectra to reference and provides the score to give the likelihood of being random.
 - Exclude unfragmented groups- This option can be enabled/disabled by the user, if unfragmented groups have to be detected or not.  
 
-The _EIC Extraction Window_ should be set according to the instrument's resolving power. Select the _Match Retention Time_ option if you wish to search for compounds using both the m/z ratio and rt value given in the database. In case of a generic database, searching by retention time is not recommended.   
+The _EIC Extraction Window_ should be set according to the instrument's resolving power. Select the _Match Retention Time_ option if you wish to search for compounds using both the m/z ratio and rt value given in the database. In the case of a generic database, searching by retention time is not recommended.   
 
 #### Group Filtering  
-[images/peak_detection_group_filtering.png|[]]
+[[images/peak_detection_group_filtering.png|[]]
 
 After grouping is done, groups that do not fulfill the criteria shown above are filtered out.
 
@@ -351,9 +349,9 @@ Change the settings according to the data and click on _Find Peaks_ to run peak 
 
 #### Peak Table
 
-[images/peak_table.png|[]]
+[[images/peak_table.png|[]]
 
-Groups information obtained after Peak Detection is stored and displayed in the form of a Peak table with a row representing a group and its corresponding features in columns. User can show/hide the peak table by clicking on [images/show_peak_table.png|[]] on the widget bar.
+Groups information obtained after Peak Detection is stored and displayed in the form of a Peak table with a row representing a group and its corresponding features in columns. User can show/hide the peak table by clicking on [[images/show_peak_table.png|[]] on the widget bar.
 
 **Peak Table Features**
 Following are the different features/columns in a peak table:
@@ -372,76 +370,77 @@ Following are the different features/columns in a peak table:
 - _Max Quality_- This is the maximum peak quality score in a group.
 - _MS2 Score_- This is the score for MS2 features detected. this ranges from 0-1, with 0 being the least and 1 being the best score of a feature.
 - _#MS2 Events_- 
-- _Rank_- is the group rank. The formula and parameters involved have been explained [here]().
+- _Rank_- is the group rank. The formula and parameters involved have been explained [here].
 
 **Peak table Menu Bar**
-[images/peak_table_widget.png|[]]
+[[images/peak_table_widget.png|[]]
 
-Multiple groups can be annotated as the same compound especially when retention time information is not used during the database search. The peak table provides options for filtering, comparing or exporting data from the table. Following are the different menu options available in the peak table:
+Multiple groups can be annotated as the same compound especially when retention time information is not used during the database search. The peak table provides options for filtering, comparing, or exporting data from the table. Following are the different menu options available in the peak table:
 
-- [images/switch_group_peak.png|[]] - This is the 'Switch between group and peak views' button. Switching to Peak view displays only Peak information. This includes group number, group ID, Expected m/z, Observed m/z, rt and intensity of all peaks in the group with sample names as the respective column headers. Peak intensity cells are colored based on their relative values in a group. Highest intensity value has the lightest color and vice-versa.
-[images/switch_group_peak2.png|[]]
+- [[images/switch_group_peak.png|[]] - This is the 'Switch between group and peak views' button. Switching to Peak view displays only Peak information. This includes group number, group ID, Expected m/z, Observed m/z, rt and intensity of all peaks in the group with sample names as the respective column headers. Peak intensity cells are colored based on their relative values in a group. Highest intensity value has the lightest color and vice-versa.
+[[images/switch_group_peak2.png|[]]
 
-- [images/good_group.png|[]] - 'Mark Group as Good' is used to manually curate selected peaks as 'good'. User can also press 'G' on their keyboard for the same. Manual curation has been described [here]().
-[images/good_group2.png|[]]
+- [[images/good_group.png|[]] - 'Mark Group as Good' is used to manually curate selected peaks as 'good'. User can also press 'G' on their keyboard for the same. Manual curation has been described [here]().
+[[images/good_group2.png|[]]
 
-- [images/bad_group.png|[]] - 'Mark Group as Bad' is used to manually reject peaks by marking them as 'bad'. User can also press 'B' on their keyboard for the same. Manual curation has been described [here](). 
-[images/bad_group2.png|[]]
+- [[images/bad_group.png|[]] - 'Mark Group as Bad' is used to manually reject peaks by marking them as 'bad'. User can also press 'B' on their keyboard for the same. Manual curation has been described [here](). 
+[[images/bad_group2.png|[]]
 
-- [images/unmark.png|[]] - 'Unmark selected group from Good/Bad' is used to manually unmark any selected peak/group as 'Good' or 'Bad'. User can reverse the Good/Bad peak selection as shown in the picture below. 
-[images/unmark_2.png|[]]
+- [[images/unmark.png|[]] - 'Unmark selected group from Good/Bad' is used to manually unmark any selected peak/group as 'Good' or 'Bad'. User can reverse the Good/Bad peak selection as shown in the picture below. 
+[[images/unmark_2.png|[]]
 
-- [images/remove_peak_table.png|[]] - 'Delete Group' is used to manually remove a peak group completely from the list. If the user finds a peak group that is not needed for further analysis and/or is not needed, this option can be used to delete that peak group. This is not reversible.
+- [[images/remove_peak_table.png|[]] - 'Delete Group' is used to manually remove a peak group completely from the list. If the user finds a peak group that is not needed for further analysis and/or is not needed, this option can be used to delete that peak group. This is not reversible.
 
-- [images/peak_editor.png|[]] - 'Peak Editor' is a striking feature added in this version. User can manually edit the peak areas of individual samples, which results in re-calculation of peak area leading to an updated the peak-table. 
-The automated peak detection performed sometimes does not cover the complete peak as it performs peak detection with universally set parameters, as shown below. User can see the peak RT covered to calculate the area, by looking at the red-line located below the EIC of every compound. [images/pre_peak_editor.png|[]]
+- [[images/peak_editor.png|[]] - 'Peak Editor' is a striking feature added in this version. User can manually edit the peak areas of individual samples, which results in re-calculation of peak area leading to an updated the peak-table. 
+
+The automated peak detection performed sometimes does not cover the complete peak as it performs peak detection with universally set parameters, as shown below. User can see the peak RT covered to calculate the area, by looking at the red-line located below the EIC of every compound. [[images/pre_peak_editor.png|[]]
 For cases like these, peak editor allows user to manually change the coverage of individual peaks. The picture below shows how the function looks, along with several functionalities that are required to re-calculated the area of the peak groups. A short video on how to perform iterations on Peak Editor can be viewed [here]. 
-[images/peak_editor2.png|[]]
+[[images/peak_editor2.png|[]]
 
 - _Group Baseline Settings_ : This is same same parameter settings in Peak Detection option for Baseline calculation. Details on how to adjust these parameters can be found here.
 - _Editor Settings_ : The editor settings have the following options:
 - 1. Min. RT: This option sets the minimum RT required to perform the manual curation of peaks of individual samples. This can also be done by dragging the left-slider on the graph above.
 - 2. Max. RT: This option sets the maximum RT required to perform the manual curation of peaks of individual samples. This can also be done by dragging the right-slider on the graph above.
-- 3. Y-axis fits highest peak in the group: This can be checked/unchecked by the user, based on the Y axis covered in each peak. To apply the same Y axis for shorter peaks same as the highest peak, user can enable this option.
--  4. Sync range of all other isotopologues: In case of a Labeled experiment, user can apply the same RT range selected during manual curation to all isotopologues. In case it is not checked, the iterations will only be applicable to the parent ion. For the Untargeted experiment this option is not needed.
+- 3. Y-axis fits highest peak in the group: This can be checked/unchecked by the user, based on the Y-axis covered in each peak. To apply the same Y-axis for shorter peaks the same as the highest peak, user can enable this option.
+-  4. Sync range of all other isotopologues: In case of a Labeled experiment, user can apply the same RT range selected during manual curation to all isotopologues. In case it is not checked, the iterations will only be applicable to the parent ion. For the Untargeted experiment, this option is not needed.
 
-User can select all samples at once and edit the Max. and Min. RT (applicable universally) or choose to individually edit for individual sample. After performing the necessary changes, click on 'Apply Edits'. This will update the area covered in the peak table for that particular compound. the picture below shows the edited peaks and the recalculated area and other details on the peak table. ![][images/peak_editor3.png|[]]
+Users can select all samples at once and edit the Max. and Min. RT (applicable universally) or choose to individually edit for an individual sample. After performing the necessary changes, click on 'Apply Edits'. This will update the area covered in the peak table for that particular compound. the picture below shows the edited peaks and the recalculated area and other details on the peak table.[[images/peak_editor3.png|[]]
 
-- [images/settings_log2.png|[]]- 'Settings Log' can be used by the user to check the log of settings used to perform the intergration of selected peak-groups. A Settings log look like the picture below. [images/settings_log2.png|[]]
+- [[images/settings_log2.png|[]]- 'Settings Log' can be used by the user to check the log of settings used to perform the integration of selected peak-groups. A Settings log look like the picture below. [[images/settings_log2.png|[]]
 
 ##### Statistical module
 
 El-MAVEN comes equipped with a statistics module for comparing data across different cohorts. User can set the sample cohorts either by editing the Set column in the Sample space, or upload a metafile with sample and cohort names as detailed above under the "Sample space Menu" section.
 
 The statistics module can be accessed through the Peak Table menu.  
-[images/scatter_plot2.png|[]]
+[[images/scatter_plot2.png|[]]
 
 - _Set1_/_Set2_- Select two cohorts to be compared
-- _Min Log2 Fold Diff_- Fold difference is a measure of how much the intensity of a group changes from one cohort to another. User can set the minimum threshold for this value in log(base 2) format.  
+- _Min Log2 Fold Diff_- Fold difference is a measure of how much the intensity of a group changes from one cohort to another. Users can set the minimum threshold for this value in log(base 2) format.  
 - _Min Intensity_- Groups with all peak intensities less than this value will be filtered out from the comparison process.  
 - _p_-value- A t-test is performed to find if the intensity distributions of the two selected cohorts are significantly different from each other. This test returns a p-value indicating how significantly different a group behaves between the two cohorts. A lower p-value shows higher significance.  
 - _Set Missing Values_- User can set the default intensity value to be used in case the group is missing from a sample.  
 - _Min. Good Sample_- Groups should have a minimum number of good peaks (based on peak quality score) to be considered for comparison.  
 - _FDR Correction_- False discovery rate is the expected proportion of false positives in a test. There are a number of ways to correct for false positives. ([Read More](http://nebc.nerc.ac.uk/courses/GeneSpring/GS_Mar2006/Multiple%20testing%20corrections.pdf))  
 
-- [images/zoom_out_comparison.png|[]]- Zoom out of the plot.  
-- [images/compare_sets.png|[]]- Opens the Compare samples dialog again to adjust settings.  
-- [images/scatter_plot.png|[]]- Scatter Plot- The axes represent the average peak intensity (Peak Height) for sample 1 and 2 respectively. Each bubble is a group. The bubble size represents fold change between the samples. The significance (or _p_-value) of the fold change is represented by the bubble color. Red and blue signify higher intensity in sample 1 and 2 respectively. Opaqueness of the bubble represents the significance (or inverse of _p_-value) of the fold change between cohorts.  
-- [images/volcano_plot.png|[]]- Volcano Plot- The axes represent Fold change and significance of fold change respectively. Red and blue bubbles represent positive and negative fold change.  
-- [images/delete_sets.png|[]]- Delete- Delete a data point from the graph.  
-- [images/open_comparison_result.png|[]]- Scatter Plot Table- A separate Peak table is created with all filtered groups being used for statistical analysis. User can also export these in a CSV or Json.  
+- [[images/zoom_out_comparison.png|[]]- Zoom out of the plot.  
+- [[images/compare_sets.png|[]]- Opens the Compare samples dialog again to adjust settings.  
+- [[images/scatter_plot.png|[]]- Scatter Plot- The axes represent the average peak intensity (Peak Height) for sample 1 and 2 respectively. Each bubble is a group. The bubble size represents fold change between the samples. The significance (or _p_-value) of the fold change is represented by the bubble color. Red and blue signify higher intensity in sample 1 and 2 respectively. Opaqueness of the bubble represents the significance (or inverse of _p_-value) of the fold change between cohorts.  
+- [[images/volcano_plot.png|[]]- Volcano Plot- The axes represent Fold change and significance of fold change respectively. Red and blue bubbles represent positive and negative fold change.  
+- [[images/delete_sets.png|[]]- Delete- Delete a data point from the graph.  
+- [[images/open_comparison_result.png|[]]- Scatter Plot Table- A separate Peak table is created with all filtered groups being used for statistical analysis. User can also export these in a CSV or Json formats.
 
 #### Export options
 
-- [images/cluster_groups.png|[]]- 'cluster Groups' option  [images/cluster_groups2.png|[]]
+- [[images/cluster_groups.png|[]]- 'cluster Groups' option [[images/cluster_groups2.png|[]]
 
-- [images/export_pdf.png|[]]- 'Export PDF' option enables user to export selected or all peak groups from the peak table containing their EICs, adduct, intensity and m/z information into a PDF report as shown below. [images/pdf2.png|[]]
+- [[images/export_pdf.png|[]]- 'Export PDF' option enables users to export selected or all peak groups from the peak table containing their EICs, adduct, intensity, and m/z information into a PDF report as shown below. [[images/pdf2.png|[]]
 
-- [images/csv1.png|[]]- 'Export csv' option enables user to export peak groups from the peak table in Group Summary (CSV format) or Peak-detailed Format (CSV Format). User can filter out metabolites based on the following options available while exporting, as shown in the picture below. These files can readily be used as input files for a wide- range of Polly Metabolomics workflows and Apps [images/csv_options.png|[]]
+- [[images/csv1.png|[]]- 'Export CSV' option enables users to export peak groups from the peak table in Group Summary (CSV format) or Peak-detailed Format (CSV Format). Users can filter out metabolites based on the following options available while exporting, as shown in the picture below. These files can readily be used as input files for a wide- range of Polly Metabolomics workflows and Apps [[images/csv_options.png|[]]
 
-- [images/export_json.png|[]]- 'Export EICs to JSON' option enables user to export all the EICs to .json format.
+- [[images/export_json.png|[]]- 'Export EICs to JSON' option enables user to export all the EICs to .json format.
 
-- [images/export_spectral_format.png|[]]- 'Export table as spectral library' option enables user to export all the peak table to .msp format containing spectral information. This case is used when the data contains MS2 information.
+- [[images/export_spectral_format.png|[]]- 'Export table as spectral library' option enables user to export all the peak table to .msp format containing spectral information. This case is used when the data contains MS2 information.
 
-After all the above iterations are performed, user can either save the state of the project or export only relevant data from the peak table. 
-- _Save Project As_- This option is available in the File menu. It saves all peak tables and current settings in a emDB Project file. [images/save_project_as.png|[]]
+After all the above iterations are performed, the user can either save the state of the project or export only relevant data from the peak table. 
+- _Save Project As_- This option is available in the File menu. It saves all peak tables and current settings in an 'emDB' Project file. [[images/save_project_as.png|[]]
