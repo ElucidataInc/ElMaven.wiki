@@ -3,7 +3,6 @@
 - [Guidelines for Peak Picking](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#Guidelines-for-Peak-Picking)
 - [What are Good Peaks](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#What-are-Good-peaks)
 - [What are Bad Peaks](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#What-are-Bad-peaks)
-- [Load Samples](https://github.com/ElucidataInc/ElMaven/wiki/Unlabeled-LCMS-Workflow#load-samples)
 
 ### Guidelines for Peak Picking
 
