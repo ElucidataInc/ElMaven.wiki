@@ -62,14 +62,14 @@ c) Moving Average- This algorithm takes the simple average of all points over ti
 **Peak Filtering**
 [[images/peak_filtering.png]]
 
-- _Isotope Peak Filtering is same as Peak Filtering_- User can check/uncheck this option if parameters in Isotope Peak Filtering should be same as Parent Peak Filtering.
+- _Isotope Peak Filtering is the same as Peak Filtering_- User can check/uncheck this option if parameters in Isotope Peak Filtering should be the same as Parent Peak Filtering.
 
 #### Parent Peak Filtering
 - _Min. Signal Baseline Difference_- Minimum difference between intensity and baseline to detect any signal as a valid peak can be set using this option.
 - _Min. Peak Quality_- 
 
 **EIC (XIC) [BETA]**
-[[images/EIC_XIC.PNG]
+[[images/EIC_XIC.PNG]]
 
 - _EIC Type_- User can select a method to merge EICs over m/z. It consists of two options:
 a) MAX- Merged EIC is created by taking the maximum intensity across the m/z window at a particular scan.
@@ -100,7 +100,7 @@ The above image shows two groups in the EIC window. The highlighted (solid circl
 ![](https://user-images.githubusercontent.com/21240516/28223059-845df24c-68e7-11e7-936d-93aa680fa9e0.png)
 ![](https://user-images.githubusercontent.com/31105033/30319855-a30fd906-97ce-11e7-98b9-903841e13b63.png)
 
-Giving less priority to difference in RTs and intensities results in the two groups being merged into a single group while the peaks that lay close to the baseline are no longer classified as valid peaks.
+Giving less priority to differences in RTs and intensities results in the two groups being merged into a single group while the peaks that lay close to the baseline are no longer classified as valid peaks.
 
 **Group Rank**
 [[images/group_rank.PNG]]
@@ -109,7 +109,7 @@ Giving less priority to difference in RTs and intensities results in the two gro
 a) Group Rank = ((1.1 - Q)^A) * (1 /( log(I + 1))^B)  
 b) Group Rank = ((1.1 - Q)^A) * (1 /( log(I + 1))^B) * (dRT)^(2*C)
 
-The score depends on the following parameters and their respective weights A, B and C:
+The score depends on the following parameters and their respective weights A, B, and C:
 i) Q or Group Quality- This denotes the maximum peak quality of a group. Here peaks are assigned a quality score by a machine learning algorithm in El-MAVEN. Better the quality of the peak higher the rank.  
 ii) I or Group Intensity- This denotes the maximum intensity of a group. Better intensity leads to a higher rank.  
 iii) dRT or RT difference- This denotes the difference between expected RT and group mean RT.
@@ -154,23 +154,23 @@ A compound database file contains a list of metabolites and their properties tha
 
 An Extracted Ion Chromatogram is a graph of Intensity vs. RT for a certain m/z range. EIC window displays the EIC for every compound selected or m/z range provided. The compound name and/or the m/z range is displayed at the top. Following are the different toolbar options available on top of the EIC window:
 
-- [[images/zoom_out.PNG]] Zoom out - The EIC is by default zoomed-in to display the region near the expected RT of a group. This button will zoom out and display the whole RT range for the selected m/z range. Users can zoom into a region by right-dragging the mouse over it. Left-dragging will zoom-out.
-- [[images/bookmark_table.PNG]] Bookmark Group - On clicking this option, user can bookmark a peak group while performing manual curation. When a peak group is bookmarked, a red line appears on the X-axis (RT) showing RT range considered to calculate the area. This can also be done by Shift+Drag on the peak or double-clicking on the peak group of interest. A bookmark table is auto-generated upon using this option.
-- [[images/copy_group_info.PNG]] Copy Group Information to Clipboard - On clicking this option, group information is copied to the clipboard with every row representing a different sample.
-- [[images/history_back.PNG]] History Back - EIC window display history is recorded. Clicking this button will display the previous state of the EIC window.
-- [[images/history_forward.PNG]] History Forward- EIC window display history is recorded. Clicking this button will display the next state of the EIC window if available.
-- [[images/save_as.PNG]] Save As- Export the current EIC display in different formats. Clicking this button drops down the a menu where the user can select the following options:
-- Save EIC image to PDF file - Saves the current EIC window display in a PDF file. 
-- Copy EIC image to clipboard - Current EIC window display is copied to clipboard.
+- Zoom out[[images/zoom_out.PNG]]- The EIC is by default zoomed-in to display the region near the expected RT of a group. This button will zoom out and display the whole RT range for the selected m/z range. Users can zoom in to a region by right-dragging the mouse over it. Left-dragging will zoom-out.
+- Bookmark Group[[images/bookmark_table.PNG]]- On clicking this option, the user can bookmark a peak group while performing manual curation. When a peak group is bookmarked, a red line appears on the X-axis (RT) showing RT range considered to calculate the area. This can also be done by Shift+Drag on the peak or double-clicking on the peak group of interest. A bookmark table is auto-generated upon using this option.
+- Copy Group Information to Clipboard[[images/copy_group_info.PNG]]- On clicking this option, group information is copied to the clipboard with every row representing a different sample.
+- History Back[[images/history_back.PNG]]- EIC window display history is recorded. Clicking this button will display the previous state of the EIC window.
+- History Forward[[images/history_forward.PNG]]- EIC window display history is recorded. Clicking this button will display the next state of the EIC window if available.
+- Save As[[images/save_as.PNG]]- Export the current EIC display in different formats. Clicking this button drops down the a menu where the user can select the following options:
+- Save EIC image to PDF file- Saves the current EIC window display in a PDF file. 
+- Copy EIC image to clipboard- Current EIC window display is copied to clipboard.
 - Print EIC - Current EIC window display can be directly printed out.
-- [[images/auto_zoom.PNG]] Auto Zoom - Auto Zoom is selected by default. It zooms-in and centers the EIC to the expected retention time. The expected retention time is depicted as a vertical-dashed red line.
-- [[images/show_TIC.PNG]] Show TICs - Displays the Total Ion Current. TIC is the sum of all intensities in a scan.
-- [[images/show_barplot.PNG]] Show Bar plot - Displays the peak intensity for a group in every sample. Intensity can be calculated by various methods known as quantitation types in El-MAVEN. Users can change the quantitation type from the drop-down list on the top right or choose to display other parameters like retention time and peak quality.
+-  Auto Zoom[[images/auto_zoom.PNG]]- Auto Zoom is selected by default. It zooms-in and centers the EIC to the expected retention time. The expected retention time is depicted as a vertical-dashed red line.
+- Show TICs[[images/show_TIC.PNG]]- Displays the Total Ion Current. TIC is the sum of all intensities in a scan.
+- Show Bar plot[[images/show_barplot.PNG]]- Displays the peak intensity for a group in every sample. Intensity can be calculated by various methods known as quantitation types in El-MAVEN. Users can change the quantitation type from the drop-down list on the top right or choose to display other parameters like retention time and peak quality.
 [[images/show_barplot2.PNG]]
-- [[images/show_isotope_plot.PNG]] Show Isotope Plot - Displays the isotope plot for a group. Each bar in the plot represents the relative fractions (percentage) of different isotopic species for the selected group in a sample.
+- Show Isotope Plot[[images/show_isotope_plot.PNG]]- Displays the isotope plot for a group. Each bar in the plot represents the relative fractions (percentage) of different isotopic species for the selected group in a sample.
 [[images/show_isotope_plot2.PNG]]
 
-- [[images/show_boxplot.PNG]] Show Box plot - Displays the boxplot for a group. The box plot shows the spread of intensities in the group and where each peak lies in relation to the median. Median of the intensities is the vertical line between the boxes.
+- Show Box plot[[images/show_boxplot.PNG]]- Displays the boxplot for a group. The box plot shows the spread of intensities in the group and where each peak lies in relation to the median. Median of the intensities is the vertical line between the boxes.
 
 Apart from the top menu, there are other features in the EIC window. Right-click anywhere in the window and go to Options.
 [[images/right_click_EIC.png|[]]
@@ -202,11 +202,11 @@ There are three different algorithms for aligning peaks across samples:
 	1. OBI-Warp  
 	2. Poly fit 
 
-- **OBI-Warp**:This is the best of all three algorithms which aligns scan data by taking one of the samples for reference RT values.
+- **OBI-Warp**: This is the best of all three algorithms which align scan data by taking one of the samples for reference RT values.
 
-- _Choose Reference Sample_: This option is for choosing reference sample from the list of samples, which would be used as a reference to perform alignment on other sample groups. 
+- _Choose Reference Sample_: This option is for choosing a reference sample from the list of samples, which would be used as a reference to perform alignment on other sample groups. 
 
-- _Advanced parameters for OBI-Warp_: In case, user wants to look at advanced parameters, check on 'Show advanced Parameters' option. It shows the advance parameters for the OBI-Warp algorithm. The default values set here work well for most chromatographic data.
+- _Advanced parameters for OBI-Warp_: In case, the user wants to look at advanced parameters, check on 'Show advanced Parameters' option. It shows the advanced parameters for the OBI-Warp algorithm. The default values set here work well for most chromatographic data.
 
 - 1. Score: [[images/alignment_score.png]] For scoring there are four options available: 
            i. cor-correlation
@@ -232,15 +232,15 @@ There are three different algorithms for aligning peaks across samples:
 - _Group Selection Criteria for use in alignment_ : 'Group' here refers to a set of peaks across samples that is annotated as a particular ion.
 - 1. Group must contain at least [X] good peak: The value of x is set to filter out groups that do not have at least x good peaks from the alignment process. As there is only one peak per sample for a group, this value should not exceed the number of samples in your project. This option allows the user to discard groups with very few good peaks under the assumption that those could be stray peaks.
 - 2. Limit total number of groups in alignment to: User can change the number of groups being used for alignment in case there are too many groups detected after the peak detection process.
-- 3. Peak Grouping Window: This value controls the number of scans required to get the most accurate peaks. Enter a high number if the reproducibility is low to ensure best results.
+- 3. Peak Grouping Window: This value controls the number of scans required to get the most accurate peaks. Enter a high number if the reproducibility is low to ensure the best results.
 
 - _Peak Selection_ settings_ :
-- 1. Minimum Peak Intensity: The intensity value can be adjusted to only look at high or low intensity peaks in case you have prior information about the concentration of metabolite you are looking for.
+- 1. Minimum Peak Intensity: The intensity value can be adjusted to only look at high or low-intensity peaks in case you have prior information about the concentration of metabolite you are looking for.
 - 2. Minimum peak S/N ratio: This is the minimum signal to noise ratio of your experiment. Increase the value if you see too much noise in the data.
 - 3. Minimum Peak Width: This is the least number of scans to be considered to evaluate the width of any peak. -
 - 4. Peak Detection Algorithm: Select the _Compound Database Search_ algorithm and then choose an appropriate database from the next drop-down menu.
 
-Finally the _Align_ button at the bottom can be clicked to start alignment process. The progress bar informs the user about the status of completion. Alignment can be canceled at any time while the operation is going on, which will roll back all the changes done to scan data. Even after the completion of the alignment, the user can revert back to (unaligned) original state by clicking the _Undo Alignment_ button, which only becomes active once alignment process has been completed, at least once.
+Finally, the _Align_ button at the bottom can be clicked to start alignment process. The progress bar informs the user about the status of completion. Alignment can be canceled at any time while the operation is going on, which will roll back all the changes done to scan data. Even after the completion of the alignment, the user can revert back to the (unaligned) original state by clicking the _Undo Alignment_ button, which only becomes active once the alignment process has been completed, at least once.
 
 #### Isotope Settings [[images/isotopes_settings.PNG]]
 
@@ -269,7 +269,7 @@ The above graphs give a clear indication of how aligned/misaligned the peaks are
 
 ### 8. Peak Detection  
 
-Peak detection algorithm pulls the EICs, detects peaks, and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Click on the _Peaks_ icon [[images/peaks_option_mainmenu.png|[]] on the top to open the settings dialog.
+Peak detection algorithm pulls the EICs, detects peaks, and performs grouping and filtering based on parameters controlled by the user. The algorithm groups identical peaks across samples and calculates the quality score by a machine learning algorithm. Click on the _Peaks_ icon [[images/peaks_option_mainmenu.PNG]] on the top to open the settings dialog.
 
 There are 2 tabs for setting Peak Detection parameters:
 
