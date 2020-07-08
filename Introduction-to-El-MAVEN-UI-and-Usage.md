@@ -17,16 +17,16 @@ Following is the general workflow involved in El-MAVEN:
 - [Export](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#export-options)  
 
 ### 1. El-MAVEN UI
-[[images/El-MAVENUI.png|[]]
+[[images/El-MAVENUI.png|]]
 
 ### 2. Global Settings
 
-Global Settings can be changed from the Options dialog. [[images/options_thumbnail.png|[]]
+Global Settings can be changed from the Options dialog. [[images/options_thumbnail.png|]]
 
 #### Instrumentation
-[[images/Instrumentation.png|[]]
+[[images/Instrumentation.png|]]
 
-- _Polarity/Ionization mode_- Polarity information is required for m/z calculation. User can set the polarity of the metabolites in their experiment from the drop-down list or set it to Auto-detect. The Auto-detect option will automatically detect the polarity of the uploaded files.
+- _Polarity/Ionization mode_- Polarity information is required for m/z calculation. Users can set the polarity of the metabolites in their experiment from the drop-down list or set it to Auto-detect. The Auto-detect option will automatically detect the polarity of the uploaded files.
 
 - _Ionization type_- Ionization methods can affect m/z calculation. Drop-down provides a list of the most commonly used ionization types.
 
@@ -37,29 +37,29 @@ Global Settings can be changed from the Options dialog. [[images/options_thumbna
 - _Filterline_- The drop-down lists different mass ranges and allows the user to process the data in these ranges separately with different parameters. This option is primarily used for polarity-switching experiments.
 
 #### File Import
-[[images/file_import.png|[]]
+[[images/file_import.png|]]
 
-- _Centroid Scans_- Centroid acquisition is an acquisition method where only centroid m/z and intensity are stored. Centroid m/z is calculated based on the average m/z value weighted by the intensity and m/z values are assigned based on a calibration file. User may leave the box unchecked if they already have centroid data.
+- _Centroid Scans_- Centroid acquisition is an acquisition method where only centroid m/z and intensity are stored. Centroid m/z is calculated based on the average m/z value weighted by the intensity and m/z values are assigned based on a calibration file. Users may leave the box unchecked if they already have centroid data.
 
-- _Scan Filter Polarity_- User can choose to import scans based on the polarity of ions in the scan. This is helpful especially in polarity-switching experiments.
+- _Scan Filter Polarity_- Users can choose to import scans based on the polarity of ions in the scan. This is helpful, especially in polarity-switching experiments.
 
-- _Scan Filter MS Level_- User can choose to import only MS1 or MS2 scans. This feature can be used with MS/MS data.
+- _Scan Filter MS Level_- Users can choose to import only MS1 or MS2 scans. This feature can be used with MS/MS data.
 
-- _Scan Filter Minimum Intensity_- User can set a minimum threshold for reading the intensity values. 
+- _Scan Filter Minimum Intensity_- Users can set a minimum threshold for reading the intensity values. 
 
 - _Scan Filter Intensity Minimum Quantile Cutoff_- This option filters out scans with x% of the intensity values below the threshold during import.
 
-- _Enable Multiprocessing_- In order to reduce sample load time, El-MAVEN uses multiprocessing. User can check/uncheck this option based on the type and size of the data.
+- _Enable Multiprocessing_- In order to reduce the sample load time, El-MAVEN uses multiprocessing. Users can check/uncheck this option based on the type and size of the data.
 
 #### Peak Detection
-[[images/peak_detection.png|[]]
+[[images/peak_detection.png|]]
 
 **Peak Detection and Grouping Settings**
 - _EIC Smoothing Algorithm_- Smoothing of data points helps in increasing the signal/noise ratio. There are three algorithms provided for EIC smoothing: 
 a) Savitzky-Golay- This algorithm preserves the original shape and features of the signal better than most other filters ([Learn more](https://www.researchgate.net/publication/270819321_Smoothing_and_Differentiation_of_Data_by_Simplified_Least_Squares_Procedures))
 b) Gaussian- This algorithm reduces noise by averaging over the neighborhood with the central pixel having higher weight but successfully preserves the sharp edges.
 ([Learn more](https://people.csail.mit.edu/asolar/papers/pldi276-chaudhuri.pdf))
-c) Moving Average- This algorithm takes the simple average of all points over time. Least preferred method for smoothing as its signal behaviour is not natural. ([Learn more](https://www.wavemetrics.com/products/igorpro/dataanalysis/signalprocessing/smoothing.htm))  
+c) Moving Average- This algorithm takes the simple average of all points over time. The least preferred method for smoothing as its signal behaviour is not natural. ([Learn more](https://www.wavemetrics.com/products/igorpro/dataanalysis/signalprocessing/smoothing.htm))  
 
 - _EIC Smoothing Window_- User can adjust number of scans used for fitting in the smoothing algorithm.
 
