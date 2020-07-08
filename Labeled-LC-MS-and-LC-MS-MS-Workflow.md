@@ -46,10 +46,9 @@ Global Settings can be changed from the _Options_ dialog [[images/options_thumbn
 
 To know more about the functionality of different tabs and their settings, go to [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#2-Global-Settings). Please be sure to set the desired settings before processing an input file.
 
-### 4. Load Samples
+### 4. Load Samples [[images/load_samples.PNG]]
 
 Load sample files by clicking on _Open_ [[images/open_icon.PNG]]. Navigate to the folder containing the sample files in .mzXML or .mzML files and click Open. A loading bar displays the uploading progress at the bottom.
-[[images/load_samples.PNG]]
 When the samples have loaded, the user should see a sample panel on the left side. If it is not displayed automatically, click on the _Show Samples_ Widget [[images/show_samples_widget.PNG]] option on the toolbar. El-MAVEN automatically assigns a color to every sample. Users can select/deselect any sample by clicking the checkbox on the left of the sample name.
 [[images/AfterUploadingSamples.png]]
 Users can select sample files and mark them as blanks by using the 'Set As a Blank Sample' [[images/set_blank_sample.PNG]] option located in the sample space menu. Clicking the button again will reverse the task. Otherwise, before uploading the samples, the user can rename the blank samples as 'blan' or 'blank'. After uploading, these will be color-coded as black.
