@@ -2,19 +2,19 @@
 *El-MAVEN Workflow. Peak detection, alignment, grouping and scoring are done multiple times for best results. Data from different cohorts can be compared using visualization tools and easily exported to other formats.*  
 
 ### Contents
-- [El-MAVEN UI](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#1-El-MAVEN-UI)
-- [Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#2-Global-Settings)  
-- [Load Sample Files](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#3-Load-sample-files)  
-- [Load Compound Database](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#4-Load-Compound-Database)  
-- [EIC Widget](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#5-EIC-Widget)  
-- [Mass Spectra](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#6-Mass-Spectra)  
-- [Alignment](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#7-Alignment)  
-- [Alignment Visualizations](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#8-Alignment-Visualizations)
-- [Isotope Settings](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#9-Isotope-Settings)  
-- [Peak Detection](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#10-Peak-Detection)  
-- [Peak Table](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#11-Peak-Table)  
-- [Statistical Module](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#12-Statistical-Module)
-- [Export Options](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#13-Export-Options)  
+- [1. El-MAVEN UI](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#1-El-MAVEN-UI)
+- [2. Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#2-Global-Settings)  
+- [3. Load Sample Files](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#3-Load-sample-files)  
+- [4. Load Compound Database](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#4-Load-Compound-Database)  
+- [5. EIC Widget](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#5-EIC-Widget)  
+- [6. Mass Spectra](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#6-Mass-Spectra)  
+- [7. Alignment](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#7-Alignment)  
+- [8. Alignment Visualizations](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#8-Alignment-Visualizations)
+- [9. Isotope Settings](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#9-Isotope-Settings)  
+- [10. Peak Detection](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#10-Peak-Detection)  
+- [11. Peak Table](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#11-Peak-Table)  
+- [12. Statistical Module](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#12-Statistical-Module)
+- [13. Export Options](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#13-Export-Options)  
 
 ### 1. El-MAVEN UI
 [[images/El-MAVENUI.png]]
