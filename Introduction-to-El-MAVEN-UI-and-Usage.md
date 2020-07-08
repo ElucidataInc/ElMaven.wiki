@@ -1,6 +1,6 @@
 Following is the general workflow involved in El-MAVEN:  
 
-[[images/elucidata_elmaven.png|]]  
+[[images/elucidata_elmaven.png]]  
 *El-MAVEN Workflow. Peak detection, alignment, grouping and scoring are done multiple times for best results. Data from different cohorts can be compared using visualization tools and easily exported to other formats.*  
 
 ### Contents  
@@ -17,14 +17,14 @@ Following is the general workflow involved in El-MAVEN:
 - [Export](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#export-options)  
 
 ### 1. El-MAVEN UI
-[[images/El-MAVENUI.png|]]
+[[images/El-MAVENUI.png]]
 
 ### 2. Global Settings
 
-Global Settings can be changed from the Options dialog. [[images/options_thumbnail.png|]]
+Global Settings can be changed from the Options dialog. [[images/options_thumbnail.png]]
 
 #### Instrumentation
-[[images/Instrumentation.png|]]
+[[images/Instrumentation.png]]
 
 - _Polarity/Ionization mode_- Polarity information is required for m/z calculation. Users can set the polarity of the metabolites in their experiment from the drop-down list or set it to Auto-detect. The Auto-detect option will automatically detect the polarity of the uploaded files.
 
