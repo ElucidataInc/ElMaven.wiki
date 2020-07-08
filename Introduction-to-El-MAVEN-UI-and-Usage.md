@@ -1,7 +1,7 @@
 Following is the general workflow involved in El-MAVEN:  
 
 ![](http://i64.tinypic.com/xkzsrt.png)  
-*El-MAVEN Workflow. Peak detection, alignment, grouping and scoring are done multiple times for best results. Data from different cohorts can be compared using visualisation tools and easily exported to other formats.*  
+*El-MAVEN Workflow. Peak detection, alignment, grouping and scoring are done multiple times for best results. Data from different cohorts can be compared using visualization tools and easily exported to other formats.*  
 
 ### Contents  
 - [Global Settings](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#2-global-settings)  
@@ -17,7 +17,7 @@ Following is the general workflow involved in El-MAVEN:
 - [Export](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#export-options)  
 
 ### 1. El-MAVEN UI
-![Important spaces in El-MAVEN UI](https://user-images.githubusercontent.com/images/El-MAVENUI.png "Main Window")
+![[images/El-MAVENUI.png|[]]
 
 ### 2. Global Settings
 
