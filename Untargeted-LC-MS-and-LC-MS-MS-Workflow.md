@@ -72,7 +72,7 @@ Prolonged use of the LC column can lead to a drift in retention time across samp
 [[images/PeaksBeforeAlign.png]]
 [[images/AfterAlignment.png]]
 
-- _Alignment visualization_: Details on alignment visualization and its usage can be found [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#8-Alignment Visualizations).
+- _Alignment visualization_: Details on alignment visualization and its usage can be found [here](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#8-Alignment-Visualizations).
 - Users can run alignment again with different parameters if required (or with a different algorithm). Further details on Alignment settings are available on the [Widgets page](https://github.com/ElucidataInc/ElMaven/wiki/Introduction-to-ElMaven-UI#7-Alignment).
 
 ### 8. Peak Grouping
