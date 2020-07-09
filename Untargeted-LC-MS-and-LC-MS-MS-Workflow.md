@@ -59,6 +59,7 @@ Users can select sample files and mark them as blanks by using the 'Set As a Bla
 - If the user uploads a custom database and the compound database uploaded is shifted to another folder, the status of this database in Library Manager changes to 'Missing'. In this case, the user should re-import the database from the new folder. The figure below shows the Library Manager.
 [[images/lib_manager_import.PNG]]
 -A sample compound database looks like the picture below. The mandatory spaces to be filled include the compound name and either mass or formula. Rest all is optional. In case both mass and formula are provided by the user, the formula will be used to calculate the m/z.
+
 [[images/compound_db.PNG]]
 
 ### 6. Isotope settings [[images/isotopes_settings.PNG]]
