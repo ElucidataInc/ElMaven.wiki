@@ -22,7 +22,7 @@
 
 7. For a particular metabolite, let’s say, if it has n number of groups, then the group which is much closer to the above guidelines should be selected as a good peak. Multiple groups can also be selected in case of ambiguity (if Rt information is not provided).
 
-### What is a 'Good' Peak
+### What is a 'Good' Peak?
 
 [[images/good_peak1.PNG]]
 [[images/good_peak2.PNG]]
